@@ -1,6 +1,6 @@
 # 实时经济走势系统简报
 
-- 更新时间：2026-11-28 12:54:04 UTC
+- 更新时间：2026-11-28 20:52:38 UTC
 - 风险状态：中性
 - 风险提示：本系统只做信息整理、情景推演和风险提示，不构成个性化投资建议。实际交易前应结合你的资金期限、风险承受能力、仓位、税费和本地监管要求。
 
@@ -8,7 +8,7 @@
 - 美元指数5日 +0.11%
 - 美国10年期收益率 4.94%，5日变化 -0.12 个百分点
 - VIX 23.81
-- 美元/人民币5日 -0.34%
+- 美元/人民币5日 -0.48%
 
 ## 跨资产概览
 | 类别 | 推演 | 强势观察 | 弱势观察 | 核心提示 |
@@ -33,16 +33,16 @@
 | A股/港股 | 创业板指 | 2,443.96 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 沪深300 | 4,063.06 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 恒生指数 | 22,694.77 | +2.11% | +1.27% | -1.15% | +23.15% | 震荡/中性 | 中等 |
-| 虚拟货币 | 比特币 | 59,181.97 | -1.14% | -3.31% | -21.87% | +37.37% | 短线偏弱 | 中等 |
-| 虚拟货币 | 以太坊 | 1,646.15 | -0.90% | -3.67% | -26.39% | +49.85% | 短线偏弱 | 中等 |
-| 虚拟货币 | Solana | 70.83 | -1.05% | -1.60% | -21.01% | +54.83% | 短线偏弱 | 中等 |
+| 虚拟货币 | 比特币 | 59,284.29 | -0.97% | -3.15% | -21.73% | +37.37% | 短线偏弱 | 中等 |
+| 虚拟货币 | 以太坊 | 1,644.91 | -0.97% | -3.74% | -26.45% | +49.85% | 短线偏弱 | 中等 |
+| 虚拟货币 | Solana | 70.45 | -1.58% | -2.13% | -21.43% | +54.88% | 短线偏弱 | 中等 |
 | 黄金/贵金属 | 黄金期货 | 3,639.60 | +2.94% | -1.25% | -10.17% | +36.72% | 中性偏弱 | 中等 |
 | 黄金/贵金属 | SPDR黄金ETF | 334.40 | +2.12% | -0.23% | -10.47% | +35.13% | 中性偏弱 | 中等 |
-| 黄金/贵金属 | 白银期货 | 43.17 | +7.78% | -2.60% | -19.25% | +64.69% | 中性偏弱 | 中等 |
+| 黄金/贵金属 | 白银期货 | 43.17 | +7.78% | -2.60% | -19.25% | +64.69% | 短线偏弱 | 中等 |
 | 商品 | WTI原油期货 | 83.08 | -0.72% | -0.16% | -19.17% | +50.87% | 中性偏弱 | 中等 |
 | 宏观变量 | 美元指数 | 104.01 | +0.33% | +0.11% | +1.78% | +5.87% | 中性偏强 | 中等 |
 | 宏观变量 | 美国10年期收益率 | 4.9360% | +1.82% | -2.30% | -2.16% | +20.36% | 中性偏弱 | 中等 |
-| 宏观变量 | 美元/人民币 | 6.6541 | -0.15% | -0.34% | -0.10% | +2.10% | 中性偏弱 | 中等 |
+| 宏观变量 | 美元/人民币 | 6.6449 | -0.29% | -0.48% | -0.24% | +2.27% | 中性偏弱 | 中等 |
 
 ## 黄金观察结论
 - 当前判断：黄金期货 为 **中性偏弱**，置信度 中等。
@@ -58,12 +58,12 @@
 ## 新闻线索
 | 主题 | 情绪均值 | 代表标题 | 来源 |
 | --- | ---: | --- | --- |
-| 全球宏观 | 0.10 | Global markets rally as end of bruising month approaches - Reuters | Reuters |
-| 美股 | 0.10 | Stocks are chasing a rare buy signal as markets brace for a potential Fed hike: Chart of the Day - Yahoo Finance | Yahoo Finance |
+| 全球宏观 | 0.00 | US economy roars ahead in third quarter, inflation remains high in October - Reuters | Reuters |
+| 美股 | 0.20 | Americans Are More Exposed to the Stock Market Than Ever Before - WSJ | WSJ |
 | A股/中国 | 0.40 | China’s Two-Speed Economy Spurs Yawning Gap Between Stocks, Yuan - Bloomberg.com | Bloomberg.com |
-| 虚拟货币 | 0.20 | Crypto ETFs Enter a New Phase in September: Here’s What Investors Should Watch - Bitcoin Foundation | Bitcoin Foundation |
-| 黄金/贵金属 | 0.10 | Fool’s gold: How geopolitical risk is taking some of the shine off the US dollar - CEPR | CEPR |
-| 商品 | 0.20 | Oil prices are again rising – here’s why - CNN | CNN |
+| 虚拟货币 | -0.60 | Bitcoin ETF Outflows vs AI ETF Inflows: Where Is Crypto Liquidity Going? - KuCoin | KuCoin |
+| 黄金/贵金属 | -0.60 | Gold falls 2% as Middle East risks support dollar, keep inflation fears in focus - CNBC | CNBC |
+| 商品 | -0.10 | Oil prices in 2026: How are WTI crude and Brent crude performing so far this year? Why does it matter for investors? - Chase Bank | Chase Bank |
 
 ## 下一步看什么
 - 黄金：美元指数、美债收益率、地缘风险和央行购金新闻是否同向支持。
