@@ -1,6 +1,6 @@
 # 实时经济走势系统简报
 
-- 更新时间：2026-11-28 20:52:38 UTC
+- 更新时间：2026-11-29 01:59:19 UTC
 - 风险状态：中性
 - 风险提示：本系统只做信息整理、情景推演和风险提示，不构成个性化投资建议。实际交易前应结合你的资金期限、风险承受能力、仓位、税费和本地监管要求。
 
@@ -28,17 +28,17 @@
 | 美股 | 纳斯达克综合指数 | 24,129.50 | +2.31% | +1.05% | -9.12% | +43.51% | 中性偏弱 | 中等 |
 | 美股 | 道琼斯工业指数 | 50,774.94 | +1.18% | +3.42% | -3.24% | +26.56% | 中性偏弱 | 中等 |
 | 风险指标 | VIX波动率指数 | 23.81 | -11.16% | -33.66% | +38.43% | +330.40% | 震荡/中性 | 中等 |
-| A股/港股 | 上证指数 | 3,606.49 | +3.73% | +2.06% | -1.23% | +19.81% | 中性偏强 | 中等 |
+| A股/港股 | 上证指数 | 3,606.49 | +3.73% | +2.06% | -1.23% | +19.81% | 震荡/中性 | 中等 |
 | A股/港股 | 深证成指 | 10,814.02 | +7.24% | +5.44% | -2.91% | +40.39% | 震荡/中性 | 中等 |
 | A股/港股 | 创业板指 | 2,443.96 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 沪深300 | 4,063.06 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 恒生指数 | 22,694.77 | +2.11% | +1.27% | -1.15% | +23.15% | 震荡/中性 | 中等 |
-| 虚拟货币 | 比特币 | 59,284.29 | -0.97% | -3.15% | -21.73% | +37.37% | 短线偏弱 | 中等 |
-| 虚拟货币 | 以太坊 | 1,644.91 | -0.97% | -3.74% | -26.45% | +49.85% | 短线偏弱 | 中等 |
-| 虚拟货币 | Solana | 70.45 | -1.58% | -2.13% | -21.43% | +54.88% | 短线偏弱 | 中等 |
+| 虚拟货币 | 比特币 | 59,181.87 | -1.14% | -3.31% | -21.87% | +37.37% | 短线偏弱 | 中等 |
+| 虚拟货币 | 以太坊 | 1,640.96 | -1.21% | -3.97% | -26.62% | +49.84% | 短线偏弱 | 中等 |
+| 虚拟货币 | Solana | 70.42 | -1.62% | -2.17% | -21.47% | +54.88% | 短线偏弱 | 中等 |
 | 黄金/贵金属 | 黄金期货 | 3,639.60 | +2.94% | -1.25% | -10.17% | +36.72% | 中性偏弱 | 中等 |
 | 黄金/贵金属 | SPDR黄金ETF | 334.40 | +2.12% | -0.23% | -10.47% | +35.13% | 中性偏弱 | 中等 |
-| 黄金/贵金属 | 白银期货 | 43.17 | +7.78% | -2.60% | -19.25% | +64.69% | 短线偏弱 | 中等 |
+| 黄金/贵金属 | 白银期货 | 43.17 | +7.78% | -2.60% | -19.25% | +64.69% | 中性偏弱 | 中等 |
 | 商品 | WTI原油期货 | 83.08 | -0.72% | -0.16% | -19.17% | +50.87% | 中性偏弱 | 中等 |
 | 宏观变量 | 美元指数 | 104.01 | +0.33% | +0.11% | +1.78% | +5.87% | 中性偏强 | 中等 |
 | 宏观变量 | 美国10年期收益率 | 4.9360% | +1.82% | -2.30% | -2.16% | +20.36% | 中性偏弱 | 中等 |
@@ -58,12 +58,12 @@
 ## 新闻线索
 | 主题 | 情绪均值 | 代表标题 | 来源 |
 | --- | ---: | --- | --- |
-| 全球宏观 | 0.00 | US economy roars ahead in third quarter, inflation remains high in October - Reuters | Reuters |
-| 美股 | 0.20 | Americans Are More Exposed to the Stock Market Than Ever Before - WSJ | WSJ |
-| A股/中国 | 0.40 | China’s Two-Speed Economy Spurs Yawning Gap Between Stocks, Yuan - Bloomberg.com | Bloomberg.com |
-| 虚拟货币 | -0.60 | Bitcoin ETF Outflows vs AI ETF Inflows: Where Is Crypto Liquidity Going? - KuCoin | KuCoin |
-| 黄金/贵金属 | -0.60 | Gold falls 2% as Middle East risks support dollar, keep inflation fears in focus - CNBC | CNBC |
-| 商品 | -0.10 | Oil prices in 2026: How are WTI crude and Brent crude performing so far this year? Why does it matter for investors? - Chase Bank | Chase Bank |
+| 全球宏观 | - | HTTPError: HTTP Error 503: Service Unavailable | Google News RSS |
+| 美股 | - | HTTPError: HTTP Error 503: Service Unavailable | Google News RSS |
+| A股/中国 | - | HTTPError: HTTP Error 503: Service Unavailable | Google News RSS |
+| 虚拟货币 | - | HTTPError: HTTP Error 503: Service Unavailable | Google News RSS |
+| 黄金/贵金属 | - | HTTPError: HTTP Error 503: Service Unavailable | Google News RSS |
+| 商品 | - | HTTPError: HTTP Error 503: Service Unavailable | Google News RSS |
 
 ## 下一步看什么
 - 黄金：美元指数、美债收益率、地缘风险和央行购金新闻是否同向支持。
