@@ -1,6 +1,6 @@
 # 实时经济走势系统简报
 
-- 更新时间：2026-11-29 10:14:43 UTC
+- 更新时间：2026-11-29 19:10:41 UTC
 - 风险状态：中性
 - 风险提示：本系统只做信息整理、情景推演和风险提示，不构成个性化投资建议。实际交易前应结合你的资金期限、风险承受能力、仓位、税费和本地监管要求。
 
@@ -8,7 +8,7 @@
 - 美元指数5日 +0.11%
 - 美国10年期收益率 4.94%，5日变化 -0.12 个百分点
 - VIX 23.81
-- 美元/人民币5日 -0.34%
+- 美元/人民币5日 -0.48%
 
 ## 跨资产概览
 | 类别 | 推演 | 强势观察 | 弱势观察 | 核心提示 |
@@ -16,7 +16,7 @@
 | 美股 | 中性偏弱 | 道琼斯工业指数、标普500 | 标普500、纳斯达克综合指数 | 美股短线由盈利、利率和风险偏好共同驱动，VIX和10年期收益率是关键风向标。 |
 | 风险指标 | 震荡/中性 | VIX波动率指数 | VIX波动率指数 | 保持跨资产对照，避免只看单一产品价格。 |
 | A股/港股 | 震荡/中性 | 深证成指、上证指数 | 创业板指、沪深300 | 中国资产需要确认政策预期、人民币汇率和成交量，单日反弹不等于趋势反转。 |
-| 虚拟货币 | 短线偏弱 | Solana、比特币 | 比特币、以太坊 | 加密资产受流动性和监管新闻影响大，趋势信号要配合严格仓位控制。 |
+| 虚拟货币 | 中性偏弱 | Solana、比特币 | 比特币、以太坊 | 加密资产受流动性和监管新闻影响大，趋势信号要配合严格仓位控制。 |
 | 黄金/贵金属 | 中性偏弱 | SPDR黄金ETF、黄金期货 | 黄金期货、白银期货 | 黄金最需要同时看美元、美债收益率和避险新闻；趋势强但利率上行时容易震荡。 |
 | 商品 | 中性偏弱 | WTI原油期货 | WTI原油期货 | 保持跨资产对照，避免只看单一产品价格。 |
 | 宏观变量 | 震荡/中性 | 美元指数、美元/人民币 | 美元/人民币、美国10年期收益率 | 宏观变量本身是解释器，方向变化比单点数值更重要。 |
@@ -33,16 +33,16 @@
 | A股/港股 | 创业板指 | 2,443.96 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 沪深300 | 4,063.06 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 恒生指数 | 22,694.77 | +2.11% | +1.27% | -1.15% | +23.15% | 震荡/中性 | 中等 |
-| 虚拟货币 | 比特币 | 58,559.76 | -1.28% | -1.99% | -21.49% | +36.65% | 短线偏弱 | 中等 |
-| 虚拟货币 | 以太坊 | 1,615.57 | -1.85% | -3.70% | -23.83% | +49.48% | 短线偏弱 | 中等 |
-| 虚拟货币 | Solana | 69.45 | -1.43% | -0.27% | -19.47% | +54.68% | 中性偏弱 | 中等 |
+| 虚拟货币 | 比特币 | 60,551.34 | +2.07% | +1.34% | -18.82% | +38.46% | 中性偏弱 | 中等 |
+| 虚拟货币 | 以太坊 | 1,669.71 | +1.44% | -0.48% | -21.28% | +50.39% | 短线偏弱 | 中等 |
+| 虚拟货币 | Solana | 72.52 | +2.93% | +4.14% | -15.91% | +56.42% | 中性偏弱 | 中等 |
 | 黄金/贵金属 | 黄金期货 | 3,668.50 | +3.75% | -0.46% | -9.46% | +37.83% | 中性偏弱 | 中等 |
 | 黄金/贵金属 | SPDR黄金ETF | 334.40 | +2.12% | -0.23% | -10.47% | +35.13% | 中性偏弱 | 中等 |
-| 黄金/贵金属 | 白银期货 | 43.70 | +9.11% | -1.39% | -18.25% | +67.18% | 中性偏弱 | 中等 |
+| 黄金/贵金属 | 白银期货 | 43.70 | +9.11% | -1.39% | -18.25% | +67.18% | 短线偏弱 | 中等 |
 | 商品 | WTI原油期货 | 83.08 | -0.72% | -0.16% | -19.17% | +50.87% | 中性偏弱 | 中等 |
 | 宏观变量 | 美元指数 | 104.01 | +0.33% | +0.11% | +1.78% | +5.87% | 中性偏强 | 中等 |
 | 宏观变量 | 美国10年期收益率 | 4.9360% | +1.82% | -2.30% | -2.16% | +20.36% | 中性偏弱 | 中等 |
-| 宏观变量 | 美元/人民币 | 6.6541 | -0.15% | -0.34% | -0.10% | +2.10% | 中性偏弱 | 中等 |
+| 宏观变量 | 美元/人民币 | 6.6449 | -0.29% | -0.48% | -0.24% | +2.27% | 中性偏弱 | 中等 |
 
 ## 黄金观察结论
 - 当前判断：黄金期货 为 **中性偏弱**，置信度 中等。
@@ -58,12 +58,12 @@
 ## 新闻线索
 | 主题 | 情绪均值 | 代表标题 | 来源 |
 | --- | ---: | --- | --- |
-| 全球宏观 | -0.20 | Core PCE Inflation vs. Softer Data in the Debate Over Fed Rate Hikes - StoneX | StoneX |
-| 美股 | 0.10 | Americans Are More Exposed to the Stock Market Than Ever Before - WSJ | WSJ |
-| A股/中国 | 0.50 | China’s Two-Speed Economy Spurs Yawning Gap Between Stocks, Yuan - Bloomberg.com | Bloomberg.com |
-| 虚拟货币 | 0.10 | Crypto ETFs Enter a New Phase in September: Here’s What Investors Should Watch - Bitcoin Foundation | Bitcoin Foundation |
-| 黄金/贵金属 | 0.10 | Fool’s gold: How geopolitical risk is taking some of the shine off the US dollar - CEPR | CEPR |
-| 商品 | -0.20 | Stocks Settle Sharply Higher as Chipmakers and AI Stocks Rebound - TradingView | TradingView |
+| 全球宏观 | -0.50 | Gold recovers above $3,550 as lower yields and a softer US Dollar offset elevated US inflation data - www.tmgm.com | www.tmgm.com |
+| 美股 | 0.20 | Americans Are More Exposed to the Stock Market Than Ever Before - WSJ | WSJ |
+| A股/中国 | 0.60 | China’s Two-Speed Economy Spurs Yawning Gap Between Stocks, Yuan - Bloomberg.com | Bloomberg.com |
+| 虚拟货币 | -0.60 | What’s Next for Bitcoin? WisdomTree’s Take on Risks, Regulation, and Investing - Morningstar | Morningstar |
+| 黄金/贵金属 | -0.70 | Should you wait until after the September Fed meeting to invest in gold? - CBS News | CBS News |
+| 商品 | 0.00 | OPEC+ fails to make progress on key 2027 decisions as rifts emerge - Reuters | Reuters |
 
 ## 下一步看什么
 - 黄金：美元指数、美债收益率、地缘风险和央行购金新闻是否同向支持。
