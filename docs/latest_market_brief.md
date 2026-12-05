@@ -1,6 +1,6 @@
 # 实时经济走势系统简报
 
-- 更新时间：2026-12-05 10:35:45 UTC
+- 更新时间：2026-12-05 19:13:12 UTC
 - 风险状态：中性
 - 风险提示：本系统只做信息整理、情景推演和风险提示，不构成个性化投资建议。实际交易前应结合你的资金期限、风险承受能力、仓位、税费和本地监管要求。
 
@@ -8,7 +8,7 @@
 - 美元指数5日 +0.86%
 - 美国10年期收益率 5.02%，5日变化 +0.09 个百分点
 - VIX 21.67
-- 美元/人民币5日 +0.08%
+- 美元/人民币5日 -0.14%
 
 ## 跨资产概览
 | 类别 | 推演 | 强势观察 | 弱势观察 | 核心提示 |
@@ -33,16 +33,16 @@
 | A股/港股 | 创业板指 | 2,354.09 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 沪深300 | 4,005.79 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 恒生指数 | 22,272.52 | -1.17% | -1.86% | -10.18% | +16.72% | 短线偏弱 | 中等 |
-| 虚拟货币 | 比特币 | 42,824.76 | -5.59% | -28.07% | -33.22% | +64.39% | 短线偏弱 | 偏低 |
-| 虚拟货币 | 以太坊 | 1,379.85 | -2.30% | -17.03% | -22.00% | +54.42% | 短线偏弱 | 中等 |
-| 虚拟货币 | Solana | 55.90 | -2.92% | -22.86% | -20.34% | +68.50% | 短线偏弱 | 偏低 |
+| 虚拟货币 | 比特币 | 43,307.89 | -4.52% | -27.26% | -32.47% | +63.72% | 短线偏弱 | 偏低 |
+| 虚拟货币 | 以太坊 | 1,325.29 | -6.16% | -20.31% | -25.09% | +56.97% | 短线偏弱 | 偏低 |
+| 虚拟货币 | Solana | 55.87 | -2.97% | -22.91% | -20.39% | +68.52% | 短线偏弱 | 偏低 |
 | 黄金/贵金属 | 黄金期货 | 3,783.30 | +0.33% | +3.95% | -7.11% | +33.81% | 震荡/中性 | 中等 |
 | 黄金/贵金属 | SPDR黄金ETF | 346.91 | +1.19% | +3.74% | -6.87% | +31.35% | 震荡/中性 | 中等 |
 | 黄金/贵金属 | 白银期货 | 45.68 | -0.53% | +5.83% | -12.35% | +60.14% | 中性偏弱 | 中等 |
 | 商品 | WTI原油期货 | 83.15 | -1.43% | +0.08% | -5.64% | +38.54% | 中性偏弱 | 中等 |
 | 宏观变量 | 美元指数 | 104.90 | -0.13% | +0.86% | +3.34% | +5.61% | 中性偏强 | 中等 |
 | 宏观变量 | 美国10年期收益率 | 5.0220% | -1.06% | +1.74% | +2.62% | +20.90% | 震荡/中性 | 中等 |
-| 宏观变量 | 美元/人民币 | 6.6693 | +0.14% | +0.08% | -0.28% | +1.14% | 震荡/中性 | 中等 |
+| 宏观变量 | 美元/人民币 | 6.6548 | -0.08% | -0.14% | -0.50% | +1.03% | 中性偏弱 | 中等 |
 
 ## 黄金观察结论
 - 当前判断：黄金期货 为 **震荡/中性**，置信度 中等。
@@ -58,12 +58,12 @@
 ## 新闻线索
 | 主题 | 情绪均值 | 代表标题 | 来源 |
 | --- | ---: | --- | --- |
-| 全球宏观 | -0.30 | Fed to raise interest rates this month and again early next year - Reuters | Reuters |
-| 美股 | -0.70 | Stock market today: Dow, S&P 500, Nasdaq sink as AI sell-off deepens, bitcoin falls below $50K - Yahoo Finance | Yahoo Finance |
+| 全球宏观 | -0.40 | Week Ahead for FX, Bonds: Fed to Lead Busy Week of Central Bank Decisions - WSJ | WSJ |
+| 美股 | -0.30 | Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off - CNBC | CNBC |
 | A股/中国 | 0.60 | China’s Two-Speed Economy Spurs Yawning Gap Between Stocks, Yuan - Bloomberg.com | Bloomberg.com |
 | 虚拟货币 | 0.20 | 5 Best Cryptos to Buy Now With 100x Potential in 2027 - Bitcoin Foundation | Bitcoin Foundation |
-| 黄金/贵金属 | -0.10 | Gold loses lustre but bullish outlook remains untarnished - Reuters | Reuters |
-| 商品 | -0.50 | Current price of oil as of December 4, 2026 - Fortune | Fortune |
+| 黄金/贵金属 | 0.00 | Gold loses lustre but bullish outlook remains untarnished - Reuters | Reuters |
+| 商品 | -0.40 | Current price of oil as of December 4, 2026 - Fortune | Fortune |
 
 ## 下一步看什么
 - 黄金：美元指数、美债收益率、地缘风险和央行购金新闻是否同向支持。
