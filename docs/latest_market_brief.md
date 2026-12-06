@@ -1,6 +1,6 @@
 # 实时经济走势系统简报
 
-- 更新时间：2026-12-06 10:15:38 UTC
+- 更新时间：2026-12-06 19:14:26 UTC
 - 风险状态：中性
 - 风险提示：本系统只做信息整理、情景推演和风险提示，不构成个性化投资建议。实际交易前应结合你的资金期限、风险承受能力、仓位、税费和本地监管要求。
 
@@ -33,16 +33,16 @@
 | A股/港股 | 创业板指 | 2,354.09 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 沪深300 | 4,005.79 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 恒生指数 | 22,272.52 | -1.17% | -1.86% | -10.18% | +16.72% | 短线偏弱 | 中等 |
-| 虚拟货币 | 比特币 | 44,752.50 | +4.03% | -24.94% | -31.47% | +67.46% | 短线偏弱 | 偏低 |
-| 虚拟货币 | 以太坊 | 1,409.62 | +6.16% | -15.17% | -23.20% | +63.02% | 短线偏弱 | 偏低 |
-| 虚拟货币 | Solana | 59.58 | +5.37% | -17.72% | -18.02% | +72.01% | 短线偏弱 | 中等 |
+| 虚拟货币 | 比特币 | 46,057.45 | +7.06% | -22.75% | -29.47% | +71.64% | 短线偏弱 | 偏低 |
+| 虚拟货币 | 以太坊 | 1,443.30 | +8.69% | -13.14% | -21.37% | +67.43% | 短线偏弱 | 中等 |
+| 虚拟货币 | Solana | 61.56 | +8.87% | -14.99% | -15.30% | +76.90% | 短线偏弱 | 中等 |
 | 黄金/贵金属 | 黄金期货 | 3,783.30 | +0.33% | +3.95% | -7.11% | +33.81% | 中性偏弱 | 中等 |
 | 黄金/贵金属 | SPDR黄金ETF | 346.91 | +1.19% | +3.74% | -6.87% | +31.35% | 中性偏弱 | 中等 |
 | 黄金/贵金属 | 白银期货 | 46.12 | +0.43% | +6.85% | -11.51% | +60.25% | 中性偏弱 | 中等 |
 | 商品 | WTI原油期货 | 83.15 | -1.43% | +0.08% | -5.64% | +38.54% | 中性偏弱 | 中等 |
 | 宏观变量 | 美元指数 | 104.90 | -0.13% | +0.86% | +3.34% | +5.61% | 中性偏强 | 中等 |
 | 宏观变量 | 美国10年期收益率 | 5.0220% | -1.06% | +1.74% | +2.62% | +20.90% | 震荡/中性 | 中等 |
-| 宏观变量 | 美元/人民币 | 6.6693 | +0.14% | +0.08% | -0.28% | +1.14% | 震荡/中性 | 中等 |
+| 宏观变量 | 美元/人民币 | 6.6696 | +0.14% | +0.08% | -0.28% | +1.15% | 震荡/中性 | 中等 |
 
 ## 黄金观察结论
 - 当前判断：黄金期货 为 **中性偏弱**，置信度 中等。
@@ -58,8 +58,8 @@
 ## 新闻线索
 | 主题 | 情绪均值 | 代表标题 | 来源 |
 | --- | ---: | --- | --- |
-| 全球宏观 | -0.50 | Week Ahead for FX, Bonds: Fed to Lead Busy Week of Central Bank Decisions - WSJ | WSJ |
-| 美股 | -0.50 | Next week's Fed meeting, inflation data could be the year's last major catalysts. Here's what's ahead - CNBC | CNBC |
+| 全球宏观 | -0.60 | US Federal Reserve expected to raise rates as inflation bites - Yahoo Finance UK | Yahoo Finance UK |
+| 美股 | -0.40 | Fed Interest Rates, Home Sales, Broadcom, Costco, Toll Brothers, Lululemon, and More to Watch This Week - Barron's | Barron's |
 | A股/中国 | 0.60 | China’s Two-Speed Economy Spurs Yawning Gap Between Stocks, Yuan - Bloomberg.com | Bloomberg.com |
 | 虚拟货币 | 0.20 | 5 Best Cryptos to Buy Now With 100x Potential in 2027 - Bitcoin Foundation | Bitcoin Foundation |
 | 黄金/贵金属 | -0.30 | Gold loses lustre but bullish outlook remains untarnished - Reuters | Reuters |
