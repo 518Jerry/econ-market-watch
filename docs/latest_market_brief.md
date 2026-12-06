@@ -1,6 +1,6 @@
 # 实时经济走势系统简报
 
-- 更新时间：2026-12-05 19:13:12 UTC
+- 更新时间：2026-12-06 01:38:36 UTC
 - 风险状态：中性
 - 风险提示：本系统只做信息整理、情景推演和风险提示，不构成个性化投资建议。实际交易前应结合你的资金期限、风险承受能力、仓位、税费和本地监管要求。
 
@@ -18,7 +18,7 @@
 | A股/港股 | 中性偏弱 | 上证指数、深证成指 | 创业板指、沪深300 | 中国资产需要确认政策预期、人民币汇率和成交量，单日反弹不等于趋势反转。 |
 | 虚拟货币 | 短线偏弱 | 以太坊、Solana | Solana、比特币 | 加密资产受流动性和监管新闻影响大，趋势信号要配合严格仓位控制。 |
 | 黄金/贵金属 | 中性偏弱 | 白银期货、黄金期货 | 黄金期货、SPDR黄金ETF | 黄金最需要同时看美元、美债收益率和避险新闻；趋势强但利率上行时容易震荡。 |
-| 商品 | 中性偏弱 | WTI原油期货 | WTI原油期货 | 保持跨资产对照，避免只看单一产品价格。 |
+| 商品 | 短线偏弱 | WTI原油期货 | WTI原油期货 | 保持跨资产对照，避免只看单一产品价格。 |
 | 宏观变量 | 震荡/中性 | 美国10年期收益率、美元指数 | 美元指数、美元/人民币 | 宏观变量本身是解释器，方向变化比单点数值更重要。 |
 
 ## 重点产品走势
@@ -33,9 +33,9 @@
 | A股/港股 | 创业板指 | 2,354.09 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 沪深300 | 4,005.79 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 恒生指数 | 22,272.52 | -1.17% | -1.86% | -10.18% | +16.72% | 短线偏弱 | 中等 |
-| 虚拟货币 | 比特币 | 43,307.89 | -4.52% | -27.26% | -32.47% | +63.72% | 短线偏弱 | 偏低 |
-| 虚拟货币 | 以太坊 | 1,325.29 | -6.16% | -20.31% | -25.09% | +56.97% | 短线偏弱 | 偏低 |
-| 虚拟货币 | Solana | 55.87 | -2.97% | -22.91% | -20.39% | +68.52% | 短线偏弱 | 偏低 |
+| 虚拟货币 | 比特币 | 43,507.63 | -4.08% | -26.92% | -32.16% | +63.50% | 短线偏弱 | 偏低 |
+| 虚拟货币 | 以太坊 | 1,349.29 | -4.46% | -18.87% | -23.73% | +55.45% | 短线偏弱 | 偏低 |
+| 虚拟货币 | Solana | 58.33 | +1.30% | -19.51% | -16.88% | +68.74% | 短线偏弱 | 中等 |
 | 黄金/贵金属 | 黄金期货 | 3,783.30 | +0.33% | +3.95% | -7.11% | +33.81% | 震荡/中性 | 中等 |
 | 黄金/贵金属 | SPDR黄金ETF | 346.91 | +1.19% | +3.74% | -6.87% | +31.35% | 震荡/中性 | 中等 |
 | 黄金/贵金属 | 白银期货 | 45.68 | -0.53% | +5.83% | -12.35% | +60.14% | 中性偏弱 | 中等 |
@@ -58,12 +58,12 @@
 ## 新闻线索
 | 主题 | 情绪均值 | 代表标题 | 来源 |
 | --- | ---: | --- | --- |
-| 全球宏观 | -0.40 | Week Ahead for FX, Bonds: Fed to Lead Busy Week of Central Bank Decisions - WSJ | WSJ |
-| 美股 | -0.30 | Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off - CNBC | CNBC |
+| 全球宏观 | -0.50 | Week Ahead for FX, Bonds: Fed to Lead Busy Week of Central Bank Decisions - WSJ | WSJ |
+| 美股 | -0.50 | Dow drops nearly 400 points, Nasdaq loses 2% as Nvidia leads tech sell-off - CNBC | CNBC |
 | A股/中国 | 0.60 | China’s Two-Speed Economy Spurs Yawning Gap Between Stocks, Yuan - Bloomberg.com | Bloomberg.com |
 | 虚拟货币 | 0.20 | 5 Best Cryptos to Buy Now With 100x Potential in 2027 - Bitcoin Foundation | Bitcoin Foundation |
 | 黄金/贵金属 | 0.00 | Gold loses lustre but bullish outlook remains untarnished - Reuters | Reuters |
-| 商品 | -0.40 | Current price of oil as of December 4, 2026 - Fortune | Fortune |
+| 商品 | -0.50 | Trump’s OPEC Gamble Could Backfire On American Oil Producers - Forbes | Forbes |
 
 ## 下一步看什么
 - 黄金：美元指数、美债收益率、地缘风险和央行购金新闻是否同向支持。
