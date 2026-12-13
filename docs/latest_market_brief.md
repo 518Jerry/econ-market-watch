@@ -1,6 +1,6 @@
 # 实时经济走势系统简报
 
-- 更新时间：2026-12-12 19:30:50 UTC
+- 更新时间：2026-12-13 08:30:44 UTC
 - 风险状态：风险偏好降温
 - 风险提示：本系统只做信息整理、情景推演和风险提示，不构成个性化投资建议。实际交易前应结合你的资金期限、风险承受能力、仓位、税费和本地监管要求。
 
@@ -8,7 +8,7 @@
 - 美元指数5日 +0.58%
 - 美国10年期收益率 4.88%，5日变化 -0.14 个百分点
 - VIX 23.25
-- 美元/人民币5日 +0.03%
+- 美元/人民币5日 +0.09%
 
 ## 跨资产概览
 | 类别 | 推演 | 强势观察 | 弱势观察 | 核心提示 |
@@ -33,19 +33,19 @@
 | A股/港股 | 创业板指 | 2,316.96 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 沪深300 | 3,989.75 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 恒生指数 | 22,227.41 | -0.88% | -0.20% | -7.42% | +16.44% | 中性偏弱 | 中等 |
-| 虚拟货币 | 比特币 | 47,749.95 | +1.75% | +0.73% | -20.54% | +79.92% | 中性偏弱 | 中等 |
-| 虚拟货币 | 以太坊 | 1,463.42 | +1.02% | +1.48% | -13.01% | +63.33% | 中性偏弱 | 中等 |
-| 虚拟货币 | Solana | 57.54 | +0.47% | -2.88% | -18.05% | +76.76% | 短线偏弱 | 中等 |
-| 黄金/贵金属 | 黄金期货 | 3,743.70 | -0.06% | -1.05% | -6.42% | +31.79% | 震荡/中性 | 中等 |
-| 黄金/贵金属 | SPDR黄金ETF | 340.79 | +0.78% | -1.76% | -6.68% | +32.41% | 震荡/中性 | 中等 |
-| 黄金/贵金属 | 白银期货 | 43.29 | -1.39% | -5.23% | -16.56% | +59.39% | 中性偏弱 | 中等 |
+| 虚拟货币 | 比特币 | 48,389.85 | +1.65% | +2.31% | -20.88% | +80.29% | 中性偏弱 | 中等 |
+| 虚拟货币 | 以太坊 | 1,486.86 | +2.00% | +4.06% | -13.61% | +63.95% | 中性偏弱 | 中等 |
+| 虚拟货币 | Solana | 57.93 | +1.47% | -2.88% | -17.91% | +76.38% | 短线偏弱 | 中等 |
+| 黄金/贵金属 | 黄金期货 | 3,743.70 | -0.06% | -1.05% | -6.42% | +31.79% | 中性偏弱 | 中等 |
+| 黄金/贵金属 | SPDR黄金ETF | 340.79 | +0.78% | -1.76% | -6.68% | +32.41% | 中性偏弱 | 中等 |
+| 黄金/贵金属 | 白银期货 | 43.68 | -0.50% | -4.38% | -15.80% | +59.33% | 短线偏弱 | 中等 |
 | 商品 | WTI原油期货 | 77.20 | -5.75% | -7.16% | -10.78% | +39.34% | 短线偏弱 | 中等 |
 | 宏观变量 | 美元指数 | 105.51 | -0.15% | +0.58% | +2.53% | +5.04% | 中性偏强 | 中等 |
 | 宏观变量 | 美国10年期收益率 | 4.8830% | -0.93% | -2.77% | -2.30% | +18.17% | 中性偏弱 | 中等 |
-| 宏观变量 | 美元/人民币 | 6.6723 | -0.09% | +0.03% | +0.03% | +1.30% | 震荡/中性 | 中等 |
+| 宏观变量 | 美元/人民币 | 6.6762 | -0.03% | +0.09% | +0.09% | +1.27% | 震荡/中性 | 中等 |
 
 ## 黄金观察结论
-- 当前判断：黄金期货 为 **震荡/中性**，置信度 中等。
+- 当前判断：黄金期货 为 **中性偏弱**，置信度 中等。
 - 依据：5日跌幅 -1.05%
 - 依据：约1个月跌幅 -6.42%
 - 依据：价格在20日均线之上
@@ -53,17 +53,17 @@
 - 观察位：60日支撑附近 3,515.40
 - 观察位：60日压力附近 4,424.90
 - 观察位：20日均线 3,716.77
-- 操作含义：黄金处在观察区间，适合看触发条件，不适合只因避险叙事一次性重仓。
+- 操作含义：黄金短线承压信号偏多，适合等待美元/美债收益率回落或价格重新站上20日均线后再评估。
 
 ## 新闻线索
 | 主题 | 情绪均值 | 代表标题 | 来源 |
 | --- | ---: | --- | --- |
-| 全球宏观 | -0.10 | Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss - Reuters | Reuters |
-| 美股 | 0.50 | The stock market is losing its most important asset. Investors should be worried. - Yahoo Finance | Yahoo Finance |
+| 全球宏观 | 0.10 | Gold rebounds as dollar, Treasury yields retreat, on track for weekly loss - CNBC | CNBC |
+| 美股 | 0.40 | BofA says 4 of 10 bear market warning signs are flashing red: Chart of the Day - Yahoo Finance | Yahoo Finance |
 | A股/中国 | 0.60 | China’s Two-Speed Economy Spurs Yawning Gap Between Stocks, Yuan - Bloomberg.com | Bloomberg.com |
-| 虚拟货币 | 0.20 | Bitcoin surge toward $80K points to liquidity-driven momentum shift as ETF flows rebound: Bernstein - The Block | The Block |
-| 黄金/贵金属 | 0.40 | Gold rebounds as dollar, Treasury yields retreat; on track for weekly loss - Reuters | Reuters |
-| 商品 | -0.10 | World oil market to see smaller surplus in 2027, IEA says - Reuters | Reuters |
+| 虚拟货币 | 0.20 | Crypto ETFs Enter a New Phase in September: Here’s What Investors Should Watch - Bitcoin Foundation | Bitcoin Foundation |
+| 黄金/贵金属 | -0.90 | Gold Outlook 2027: Navigating the bends - World Gold Council | World Gold Council |
+| 商品 | -0.30 | Oil Price Forecast 2027: How Far Could Brent Crude Fall? - Morningstar | Morningstar |
 
 ## 下一步看什么
 - 黄金：美元指数、美债收益率、地缘风险和央行购金新闻是否同向支持。
