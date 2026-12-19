@@ -1,7 +1,7 @@
 # 实时经济走势系统简报
 
-- 更新时间：2026-12-19 16:57:49 UTC
-- 风险状态：风险偏好较强
+- 更新时间：2026-12-19 20:13:08 UTC
+- 风险状态：中性
 - 风险提示：本系统只做信息整理、情景推演和风险提示，不构成个性化投资建议。实际交易前应结合你的资金期限、风险承受能力、仓位、税费和本地监管要求。
 
 ## 关键宏观读数
@@ -33,9 +33,9 @@
 | A股/港股 | 创业板指 | 2,338.39 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 沪深300 | 3,990.70 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 恒生指数 | 22,006.64 | +0.61% | -0.99% | -3.66% | +13.99% | 中性偏弱 | 中等 |
-| 虚拟货币 | 比特币 | 47,159.99 | +3.19% | +3.20% | -20.50% | +82.77% | 中性偏弱 | 中等 |
-| 虚拟货币 | 以太坊 | 1,561.14 | +3.06% | +12.85% | -5.16% | +73.98% | 震荡/中性 | 中等 |
-| 虚拟货币 | Solana | 60.17 | +4.29% | +7.84% | -14.60% | +79.89% | 中性偏弱 | 中等 |
+| 虚拟货币 | 比特币 | 46,871.73 | +2.56% | +2.57% | -20.99% | +82.37% | 中性偏弱 | 中等 |
+| 虚拟货币 | 以太坊 | 1,542.51 | +1.83% | +11.50% | -6.29% | +73.39% | 震荡/中性 | 中等 |
+| 虚拟货币 | Solana | 59.63 | +3.36% | +6.88% | -15.37% | +79.18% | 中性偏弱 | 中等 |
 | 黄金/贵金属 | 黄金期货 | 3,677.90 | -1.52% | -1.76% | -1.71% | +33.33% | 中性偏弱 | 中等 |
 | 黄金/贵金属 | SPDR黄金ETF | 333.99 | -1.53% | -2.00% | -2.11% | +31.55% | 中性偏弱 | 中等 |
 | 黄金/贵金属 | 白银期货 | 42.75 | -1.33% | -1.26% | -5.01% | +61.05% | 短线偏弱 | 中等 |
@@ -58,10 +58,10 @@
 | 主题 | 情绪均值 | 代表标题 | 来源 |
 | --- | ---: | --- | --- |
 | 全球宏观 | -0.20 | U.S. Treasury Yields Little Changed, European Bond Yields Fall - WSJ | WSJ |
-| 美股 | 0.80 | Uh-Oh! Wall Street's Biggest Bubble (No, Not AI) Looks to Be Bursting Right Before Investors' Eyes. - Yahoo Finance | Yahoo Finance |
+| 美股 | 0.60 | The stock market just staged a monster rally. Don't believe the hype. - Yahoo Finance | Yahoo Finance |
 | A股/中国 | 0.70 | China stocks surge most in two years as Beijing vows stronger market support - Yahoo Finance | Yahoo Finance |
 | 虚拟货币 | 0.00 | Bitcoin surge toward $80K points to liquidity-driven momentum shift as ETF flows rebound: Bernstein - The Block | The Block |
-| 黄金/贵金属 | -0.40 | Wall Street stampedes to the sidelines ahead of the holidays; Main Street perfectly balanced with PCE on deck - Kitco | Kitco |
+| 黄金/贵金属 | -0.40 | Gold Outlook 2027: Navigating the bends - World Gold Council | World Gold Council |
 | 商品 | -0.20 | What Determines Gas Prices? - Investopedia | Investopedia |
 
 ## 下一步看什么
