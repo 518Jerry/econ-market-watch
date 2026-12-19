@@ -1,7 +1,7 @@
 {
   "version": "1.0",
-  "generated_at": "2026-12-19T00:27:20.246030+00:00",
-  "generated_at_readable": "2026-12-19 00:27:20 UTC",
+  "generated_at": "2026-12-19T06:07:28.628968+00:00",
+  "generated_at_readable": "2026-12-19 06:07:28 UTC",
   "data_sources": [
     {
       "name": "Yahoo Finance chart API",
@@ -1171,7 +1171,7 @@
           "high": 7317.1298828125,
           "low": 7181.06005859375,
           "close": 7301.330078125,
-          "volume": 6803049000.0
+          "volume": 8882850000.0
         }
       ],
       "indicators": {
@@ -1202,7 +1202,7 @@
         "point_count": 127,
         "last_date": "2026-12-18"
       },
-      "fetch_seconds": 0.1
+      "fetch_seconds": 0.15
     },
     {
       "symbol": "^IXIC",
@@ -2356,10 +2356,10 @@
           "date": "2026-12-18",
           "time_utc": "2026-12-18T14:30:00+00:00",
           "open": 24399.76953125,
-          "high": 24897.02734375,
-          "low": 24312.744140625,
+          "high": 24897.029296875,
+          "low": 24312.740234375,
           "close": 24888.1796875,
-          "volume": 12719463000.0
+          "volume": 13357710000.0
         }
       ],
       "indicators": {
@@ -2390,7 +2390,7 @@
         "point_count": 127,
         "last_date": "2026-12-18"
       },
-      "fetch_seconds": 0.1
+      "fetch_seconds": 0.15
     },
     {
       "symbol": "^DJI",
@@ -3547,7 +3547,7 @@
           "high": 49850.109375,
           "low": 49019.62890625,
           "close": 49574.62890625,
-          "volume": 1240573574.0
+          "volume": 1240570000.0
         }
       ],
       "indicators": {
@@ -3578,7 +3578,7 @@
         "point_count": 127,
         "last_date": "2026-12-18"
       },
-      "fetch_seconds": 0.1
+      "fetch_seconds": 0.15
     },
     {
       "symbol": "^VIX",
@@ -4794,7 +4794,7 @@
         "point_count": 130,
         "last_date": "2026-12-18"
       },
-      "fetch_seconds": 0.1
+      "fetch_seconds": 0.16
     },
     {
       "symbol": "000001.SS",
@@ -4808,7 +4808,7 @@
       "exchange": "SHH",
       "display_unit": "",
       "market_time_utc": "2026-12-18T07:00:24+00:00",
-      "regular_market_price": 3616.0419921875,
+      "regular_market_price": 3619.739990234375,
       "points": [
         {
           "date": "2026-06-18",
@@ -5925,37 +5925,45 @@
           "low": 3612.02099609375,
           "close": 3616.0419921875,
           "volume": 390400.0
+        },
+        {
+          "date": "2026-12-18",
+          "time_utc": "2026-12-18T01:30:00+00:00",
+          "open": 3625.946044921875,
+          "high": 3641.237060546875,
+          "low": 3603.73388671875,
+          "close": 3619.739990234375,
+          "volume": 423000.0
         }
       ],
       "indicators": {
-        "latest": 3616.0419921875,
-        "previous": 3622.138916015625,
-        "change_1d": -6.096923828125,
-        "return_1d": -0.16832385420577634,
-        "return_5d": -1.003803631349065,
-        "return_1m": 0.7862676037169836,
-        "return_3m": -6.997461901681823,
-        "return_6m": -11.598610770408857,
-        "change_5d_abs": -36.666015625,
-        "change_1m_abs": 28.2099609375,
-        "sma_20": 3605.7275268554686,
-        "sma_50": 3648.8464990234374,
-        "sma_100": 3774.82421875,
-        "rsi_14": 51.73274537670398,
-        "volatility_20d_ann": 19.021480996857466,
+        "latest": 3619.739990234375,
+        "previous": 3616.0419921875,
+        "change_1d": 3.697998046875,
+        "return_1d": 0.10226645749316088,
+        "return_5d": -0.2578577490357281,
+        "return_1m": 1.1774051705895294,
+        "return_3m": -6.835785170642494,
+        "return_6m": -11.508205801269023,
+        "change_5d_abs": -9.35791015625,
+        "change_1m_abs": 42.123046875,
+        "sma_20": 3610.0248779296876,
+        "sma_50": 3644.965478515625,
+        "sma_100": 3772.25384765625,
+        "rsi_14": 37.050745206909525,
+        "volatility_20d_ann": 18.40563266332756,
         "support_60d": 3476.469970703125,
         "resistance_60d": 3952.1279296875,
-        "drawdown_from_60d_high": -8.503923543957114,
-        "trend_score": -0.7,
+        "drawdown_from_60d_high": -8.410353747820288,
+        "trend_score": 0.1,
         "trend_signals": [
-          "5日跌幅 -1.00%",
           "价格在20日均线之上",
           "20日均线低于50日均线"
         ],
-        "point_count": 124,
-        "last_date": "2026-12-17"
+        "point_count": 125,
+        "last_date": "2026-12-18"
       },
-      "fetch_seconds": 0.09
+      "fetch_seconds": 0.16
     },
     {
       "symbol": "399001.SZ",
@@ -5969,7 +5977,7 @@
       "exchange": "SHZ",
       "display_unit": "",
       "market_time_utc": "2026-12-18T08:29:07+00:00",
-      "regular_market_price": 10813.23046875,
+      "regular_market_price": 10722.5498046875,
       "points": [
         {
           "date": "2026-06-18",
@@ -7086,36 +7094,45 @@
           "low": 10800.9697265625,
           "close": 10813.23046875,
           "volume": 1390000.0
+        },
+        {
+          "date": "2026-12-18",
+          "time_utc": "2026-12-18T01:30:00+00:00",
+          "open": 10909.4697265625,
+          "high": 10917.91015625,
+          "low": 10692.830078125,
+          "close": 10722.5498046875,
+          "volume": 1445200.0
         }
       ],
       "indicators": {
-        "latest": 10813.23046875,
-        "previous": 10806.1904296875,
-        "change_1d": 7.0400390625,
-        "return_1d": 0.06514820471013039,
-        "return_5d": 0.16795453521571968,
-        "return_1m": 1.4430471315507898,
-        "return_3m": -19.731111589560236,
-        "return_6m": -32.546736343357786,
-        "change_5d_abs": 18.130859375,
-        "change_1m_abs": 153.8203125,
-        "sma_20": 10686.35849609375,
-        "sma_50": 11116.05205078125,
-        "sma_100": 12438.68873046875,
-        "rsi_14": 49.97613367974943,
-        "volatility_20d_ann": 37.22092441596749,
+        "latest": 10722.5498046875,
+        "previous": 10813.23046875,
+        "change_1d": -90.6806640625,
+        "return_1d": -0.8386084466114441,
+        "return_5d": 0.3574332189143714,
+        "return_1m": 1.3167057865608678,
+        "return_3m": -19.888725940842566,
+        "return_6m": -33.112405109897466,
+        "change_5d_abs": 38.189453125,
+        "change_1m_abs": 139.349609375,
+        "sma_20": 10709.66650390625,
+        "sma_50": 11077.66583984375,
+        "sma_100": 12404.6811328125,
+        "rsi_14": 34.6447388097333,
+        "volatility_20d_ann": 35.453432640170696,
         "support_60d": 10084.0400390625,
         "resistance_60d": 13730.01953125,
-        "drawdown_from_60d_high": -21.243881378764883,
+        "drawdown_from_60d_high": -21.904336841745888,
         "trend_score": 0.1,
         "trend_signals": [
           "价格在20日均线之上",
           "20日均线低于50日均线"
         ],
-        "point_count": 124,
-        "last_date": "2026-12-17"
+        "point_count": 125,
+        "last_date": "2026-12-18"
       },
-      "fetch_seconds": 0.14
+      "fetch_seconds": 0.16
     },
     {
       "symbol": "399006.SZ",
@@ -7165,7 +7182,7 @@
         "point_count": 1,
         "last_date": "2026-12-18"
       },
-      "fetch_seconds": 0.13
+      "fetch_seconds": 0.15
     },
     {
       "symbol": "000300.SS",
@@ -7215,7 +7232,7 @@
         "point_count": 1,
         "last_date": "2026-12-18"
       },
-      "fetch_seconds": 0.09
+      "fetch_seconds": 0.15
     },
     {
       "symbol": "^HSI",
@@ -7229,7 +7246,7 @@
       "exchange": "HKG",
       "display_unit": "",
       "market_time_utc": "2026-12-18T08:09:08+00:00",
-      "regular_market_price": 21872.669921875,
+      "regular_market_price": 22006.640625,
       "points": [
         {
           "date": "2026-06-18",
@@ -8373,39 +8390,47 @@
           "low": 21757.25,
           "close": 21872.669921875,
           "volume": 2271400000.0
+        },
+        {
+          "date": "2026-12-18",
+          "time_utc": "2026-12-18T01:30:00+00:00",
+          "open": 22043.609375,
+          "high": 22194.419921875,
+          "low": 21929.9296875,
+          "close": 22006.640625,
+          "volume": 3224800000.0
         }
       ],
       "indicators": {
-        "latest": 21872.669921875,
-        "previous": 21956.810546875,
-        "change_1d": -84.140625,
-        "return_1d": -0.38320968712814985,
-        "return_5d": -2.460529758456087,
-        "return_1m": -6.104723502613252,
-        "return_3m": -11.102207154557975,
-        "return_6m": -8.57745820381447,
-        "change_5d_abs": -551.759765625,
-        "change_1m_abs": -1422.080078125,
-        "sma_20": 22368.2818359375,
-        "sma_50": 23203.5134765625,
-        "sma_100": 24211.36525390625,
-        "rsi_14": 29.527938577249728,
-        "volatility_20d_ann": 15.10153154814479,
+        "latest": 22006.640625,
+        "previous": 21872.669921875,
+        "change_1d": 133.970703125,
+        "return_1d": 0.6125027424796148,
+        "return_5d": -0.9932310138611622,
+        "return_1m": -3.6555136940355837,
+        "return_3m": -11.087079881244266,
+        "return_6m": -8.017492628068258,
+        "change_5d_abs": -220.76953125,
+        "change_1m_abs": -834.978515625,
+        "sma_20": 22348.073828125,
+        "sma_50": 23167.9305078125,
+        "sma_100": 24173.3524609375,
+        "rsi_14": 26.84303853199151,
+        "volatility_20d_ann": 13.991934680711966,
         "support_60d": 21872.669921875,
-        "resistance_60d": 24834.119140625,
-        "drawdown_from_60d_high": -11.924921524216659,
-        "trend_score": -2.9,
+        "resistance_60d": 24796.98046875,
+        "drawdown_from_60d_high": -11.252740418400863,
+        "trend_score": -2.1,
         "trend_signals": [
-          "5日跌幅 -2.46%",
-          "约1个月跌幅 -6.10%",
+          "约1个月跌幅 -3.66%",
           "价格在20日均线之下",
           "20日均线低于50日均线",
-          "RSI 29.5，存在超跌修复可能"
+          "RSI 26.8，存在超跌修复可能"
         ],
-        "point_count": 127,
-        "last_date": "2026-12-17"
+        "point_count": 128,
+        "last_date": "2026-12-18"
       },
-      "fetch_seconds": 0.08
+      "fetch_seconds": 0.06
     },
     {
       "symbol": "BTC-USD",
@@ -8418,8 +8443,8 @@
       "currency": "USD",
       "exchange": "CCC",
       "display_unit": "",
-      "market_time_utc": "2026-12-19T00:27:16+00:00",
-      "regular_market_price": 45724.421875,
+      "market_time_utc": "2026-12-19T06:07:03+00:00",
+      "regular_market_price": 47033.0703125,
       "points": [
         {
           "date": "2026-06-19",
@@ -10063,42 +10088,42 @@
           "date": "2026-12-19",
           "time_utc": "2026-12-19T00:00:00+00:00",
           "open": 45702.73046875,
-          "high": 45792.65234375,
-          "low": 45692.0234375,
-          "close": 45724.421875,
-          "volume": 25569269760.0
+          "high": 47140.5625,
+          "low": 45702.73046875,
+          "close": 47033.0703125,
+          "volume": 26952470528.0
         }
       ],
       "indicators": {
-        "latest": 45724.421875,
+        "latest": 47033.0703125,
         "previous": 44772.53515625,
-        "change_1d": 951.88671875,
-        "return_1d": 2.126050525010581,
-        "return_5d": -3.9115715224104397,
-        "return_1m": -23.622526236981834,
-        "return_3m": -43.89696880868603,
-        "return_6m": -28.039313300858314,
-        "change_5d_abs": -1861.3515625,
-        "change_1m_abs": -14141.94921875,
-        "sma_20": 49203.1853515625,
-        "sma_50": 60820.808671875,
-        "sma_100": 71349.6701953125,
-        "rsi_14": 50.93535259589534,
-        "volatility_20d_ann": 81.69165185683178,
+        "change_1d": 2260.53515625,
+        "return_1d": 5.048932673481721,
+        "return_5d": -1.1614881614269268,
+        "return_1m": -21.436577074553608,
+        "return_3m": -42.29128105809538,
+        "return_6m": -25.979774079833263,
+        "change_5d_abs": -552.703125,
+        "change_1m_abs": -12833.30078125,
+        "sma_20": 49268.6177734375,
+        "sma_50": 60846.981640625,
+        "sma_100": 71362.7566796875,
+        "rsi_14": 54.010383460694605,
+        "volatility_20d_ann": 83.88159815641352,
         "support_60d": 43018.3359375,
         "resistance_60d": 84011.96875,
-        "drawdown_from_60d_high": -45.573919341105785,
+        "drawdown_from_60d_high": -44.016226482610556,
         "trend_score": -3.1,
         "trend_signals": [
-          "5日跌幅 -3.91%",
-          "约1个月跌幅 -23.62%",
+          "5日跌幅 -1.16%",
+          "约1个月跌幅 -21.44%",
           "价格在20日均线之下",
           "20日均线低于50日均线"
         ],
         "point_count": 183,
         "last_date": "2026-12-19"
       },
-      "fetch_seconds": 0.09
+      "fetch_seconds": 0.07
     },
     {
       "symbol": "ETH-USD",
@@ -10111,8 +10136,8 @@
       "currency": "USD",
       "exchange": "CCC",
       "display_unit": "",
-      "market_time_utc": "2026-12-19T00:27:17+00:00",
-      "regular_market_price": 1518.8900146484375,
+      "market_time_utc": "2026-12-19T06:07:02+00:00",
+      "regular_market_price": 1565.510009765625,
       "points": [
         {
           "date": "2026-06-19",
@@ -11756,42 +11781,42 @@
           "date": "2026-12-19",
           "time_utc": "2026-12-19T00:00:00+00:00",
           "open": 1514.8109130859375,
-          "high": 1522.2310791015625,
+          "high": 1566.7027587890625,
           "low": 1514.8109130859375,
-          "close": 1518.8900146484375,
-          "volume": 11165328384.0
+          "close": 1565.510009765625,
+          "volume": 12432596992.0
         }
       ],
       "indicators": {
-        "latest": 1518.8900146484375,
+        "latest": 1565.510009765625,
         "previous": 1435.2388916015625,
-        "change_1d": 83.651123046875,
-        "return_1d": 5.828376274944014,
-        "return_5d": 3.359067714316799,
-        "return_1m": -8.560271566009392,
-        "return_3m": -37.2299149047755,
-        "return_6m": -11.22702400507749,
-        "change_5d_abs": 49.3624267578125,
-        "change_1m_abs": -142.1932373046875,
-        "sma_20": 1484.3655883789063,
-        "sma_50": 1765.5703784179686,
-        "sma_100": 2147.633944091797,
-        "rsi_14": 58.240064834926415,
-        "volatility_20d_ann": 73.35720782548974,
+        "change_1d": 130.2711181640625,
+        "return_1d": 9.07661567188267,
+        "return_5d": 6.531515479255079,
+        "return_1m": -5.7536696053688825,
+        "return_3m": -35.303283593474035,
+        "return_6m": -8.50227391289955,
+        "change_5d_abs": 95.982421875,
+        "change_1m_abs": -95.5732421875,
+        "sma_20": 1486.6965881347655,
+        "sma_50": 1766.5027783203125,
+        "sma_100": 2148.1001440429686,
+        "rsi_14": 61.04899026422456,
+        "volatility_20d_ann": 77.73050962259566,
         "support_60d": 1327.8858642578125,
         "resistance_60d": 2470.76611328125,
-        "drawdown_from_60d_high": -38.525544506869295,
+        "drawdown_from_60d_high": -36.63868055537714,
         "trend_score": -0.1,
         "trend_signals": [
-          "5日涨幅 +3.36%",
-          "约1个月跌幅 -8.56%",
+          "5日涨幅 +6.53%",
+          "约1个月跌幅 -5.75%",
           "价格在20日均线之上",
           "20日均线低于50日均线"
         ],
         "point_count": 183,
         "last_date": "2026-12-19"
       },
-      "fetch_seconds": 0.11
+      "fetch_seconds": 0.07
     },
     {
       "symbol": "SOL-USD",
@@ -11804,8 +11829,8 @@
       "currency": "USD",
       "exchange": "CCC",
       "display_unit": "",
-      "market_time_utc": "2026-12-19T00:27:13+00:00",
-      "regular_market_price": 58.040000915527344,
+      "market_time_utc": "2026-12-19T06:07:00+00:00",
+      "regular_market_price": 60.150001525878906,
       "points": [
         {
           "date": "2026-06-19",
@@ -13449,34 +13474,35 @@
           "date": "2026-12-19",
           "time_utc": "2026-12-19T00:00:00+00:00",
           "open": 57.693538665771484,
-          "high": 58.04388427734375,
+          "high": 60.25857925415039,
           "low": 57.693538665771484,
-          "close": 58.040000915527344,
-          "volume": 2915315200.0
+          "close": 60.150001525878906,
+          "volume": 3376817920.0
         }
       ],
       "indicators": {
-        "latest": 58.040000915527344,
+        "latest": 60.150001525878906,
         "previous": 55.987693786621094,
-        "change_1d": 2.05230712890625,
-        "return_1d": 3.6656396970519145,
-        "return_5d": 0.9842736309366718,
-        "return_1m": -18.91621021576032,
-        "return_3m": -44.351038047982605,
-        "return_6m": -16.75344498867911,
-        "change_5d_abs": 0.565704345703125,
-        "change_1m_abs": -13.540275573730469,
-        "sma_20": 61.03398723602295,
-        "sma_50": 72.51231941223145,
-        "sma_100": 90.89633251190186,
-        "rsi_14": 50.96234556745824,
-        "volatility_20d_ann": 78.51177103410438,
+        "change_1d": 4.1623077392578125,
+        "return_1d": 7.434326113022438,
+        "return_5d": 4.655480998891459,
+        "return_1m": -15.96846998082533,
+        "return_3m": -42.327961862041775,
+        "return_6m": -13.727079049450452,
+        "change_5d_abs": 2.6757049560546875,
+        "change_1m_abs": -11.430274963378906,
+        "sma_20": 61.13948726654053,
+        "sma_50": 72.55451942443848,
+        "sma_100": 90.91743251800537,
+        "rsi_14": 54.9606579638252,
+        "volatility_20d_ann": 82.42370088441123,
         "support_60d": 54.15407180786133,
         "resistance_60d": 106.79365539550781,
-        "drawdown_from_60d_high": -45.65220124680857,
-        "trend_score": -2.3,
+        "drawdown_from_60d_high": -43.676427871005274,
+        "trend_score": -1.5,
         "trend_signals": [
-          "约1个月跌幅 -18.92%",
+          "5日涨幅 +4.66%",
+          "约1个月跌幅 -15.97%",
           "价格在20日均线之下",
           "20日均线低于50日均线"
         ],
@@ -13497,17 +13523,8 @@
       "exchange": "CMX",
       "display_unit": "",
       "market_time_utc": "2026-12-18T21:59:56+00:00",
-      "regular_market_price": 3675.10009765625,
+      "regular_market_price": 3677.89990234375,
       "points": [
-        {
-          "date": "2026-06-18",
-          "time_utc": "2026-06-18T04:00:00+00:00",
-          "open": 4275.10009765625,
-          "high": 4350.2001953125,
-          "low": 4220.2998046875,
-          "close": 4245.89990234375,
-          "volume": 139534.0
-        },
         {
           "date": "2026-06-22",
           "time_utc": "2026-06-22T04:00:00+00:00",
@@ -14640,47 +14657,47 @@
           "high": 3739.10009765625,
           "low": 3671.0,
           "close": 3734.60009765625,
-          "volume": 118840.0
+          "volume": 114616.0
         },
         {
           "date": "2026-12-18",
           "time_utc": "2026-12-18T05:00:00+00:00",
-          "open": 3675.699951171875,
+          "open": 3717.5,
           "high": 3731.800048828125,
-          "low": 3644.300048828125,
-          "close": 3675.10009765625,
-          "volume": 102032.0
+          "low": 3644.199951171875,
+          "close": 3677.89990234375,
+          "volume": 114616.0
         }
       ],
       "indicators": {
-        "latest": 3675.10009765625,
+        "latest": 3677.89990234375,
         "previous": 3734.60009765625,
-        "change_1d": -59.5,
-        "return_1d": -1.5932094051339218,
-        "return_5d": -1.8324078962084434,
-        "return_1m": -1.7851841692948511,
-        "return_3m": -16.16824791799093,
-        "return_6m": -13.443553023292342,
-        "change_5d_abs": -68.599853515625,
-        "change_1m_abs": -66.7998046875,
-        "sma_20": 3689.035021972656,
-        "sma_50": 3893.4539990234375,
-        "sma_100": 4134.050998535156,
-        "rsi_14": 50.74103945894568,
-        "volatility_20d_ann": 33.37512451788911,
+        "change_1d": -56.7001953125,
+        "return_1d": -1.5182400747026148,
+        "return_5d": -1.757620794570569,
+        "return_1m": -1.7103610911642364,
+        "return_3m": -16.10438230176181,
+        "return_6m": -12.48721699335319,
+        "change_5d_abs": -65.800048828125,
+        "change_1m_abs": -64.0,
+        "sma_20": 3689.175012207031,
+        "sma_50": 3893.5099951171874,
+        "sma_100": 4134.078996582031,
+        "rsi_14": 50.96845245748646,
+        "volatility_20d_ann": 33.328481081033296,
         "support_60d": 3515.39990234375,
         "resistance_60d": 4321.2001953125,
-        "drawdown_from_60d_high": -14.951866806752411,
+        "drawdown_from_60d_high": -14.887074513848763,
         "trend_score": -2.1,
         "trend_signals": [
-          "5日跌幅 -1.83%",
+          "5日跌幅 -1.76%",
           "价格在20日均线之下",
           "20日均线低于50日均线"
         ],
-        "point_count": 128,
+        "point_count": 127,
         "last_date": "2026-12-18"
       },
-      "fetch_seconds": 0.07
+      "fetch_seconds": 0.16
     },
     {
       "symbol": "GLD",
@@ -15834,10 +15851,10 @@
           "date": "2026-12-18",
           "time_utc": "2026-12-18T14:30:00+00:00",
           "open": 333.29998779296875,
-          "high": 335.510009765625,
-          "low": 332.19000244140625,
+          "high": 335.5299987792969,
+          "low": 332.17999267578125,
           "close": 333.989990234375,
-          "volume": 9554287.0
+          "volume": 9587600.0
         }
       ],
       "indicators": {
@@ -15868,7 +15885,7 @@
         "point_count": 127,
         "last_date": "2026-12-18"
       },
-      "fetch_seconds": 0.11
+      "fetch_seconds": 0.08
     },
     {
       "symbol": "SI=F",
@@ -15882,17 +15899,8 @@
       "exchange": "CMX",
       "display_unit": "",
       "market_time_utc": "2026-12-18T21:59:56+00:00",
-      "regular_market_price": 43.10499954223633,
+      "regular_market_price": 42.74599838256836,
       "points": [
-        {
-          "date": "2026-06-18",
-          "time_utc": "2026-06-18T04:00:00+00:00",
-          "open": 66.25499725341797,
-          "high": 66.25499725341797,
-          "low": 66.25499725341797,
-          "close": 66.25499725341797,
-          "volume": 0.0
-        },
         {
           "date": "2026-06-22",
           "time_utc": "2026-06-22T04:00:00+00:00",
@@ -17025,47 +17033,48 @@
           "high": 43.321998596191406,
           "low": 43.321998596191406,
           "close": 43.321998596191406,
-          "volume": 106.0
+          "volume": 84.0
         },
         {
           "date": "2026-12-18",
           "time_utc": "2026-12-18T05:00:00+00:00",
-          "open": 42.54999923706055,
-          "high": 43.654998779296875,
-          "low": 42.32500076293945,
-          "close": 43.10499954223633,
-          "volume": 31263.0
+          "open": 42.11000061035156,
+          "high": 42.74599838256836,
+          "low": 42.11000061035156,
+          "close": 42.74599838256836,
+          "volume": 84.0
         }
       ],
       "indicators": {
-        "latest": 43.10499954223633,
+        "latest": 42.74599838256836,
         "previous": 43.321998596191406,
-        "change_1d": -0.21699905395507812,
-        "return_1d": -0.5008980679256037,
-        "return_5d": -0.4319511120972175,
-        "return_1m": -4.208984608456712,
-        "return_3m": -34.51575914826166,
-        "return_6m": -34.94075718188544,
-        "change_5d_abs": -0.18700027465820312,
-        "change_1m_abs": -1.8940010070800781,
-        "sma_20": 43.2209493637085,
-        "sma_50": 49.0379598236084,
-        "sma_100": 56.55317993164063,
-        "rsi_14": 50.66628790607463,
-        "volatility_20d_ann": 60.90515698456296,
+        "change_1d": -0.5760002136230469,
+        "return_1d": -1.3295790413364816,
+        "return_5d": -1.261206312102725,
+        "return_1m": -5.006782682381761,
+        "return_3m": -35.06114642712511,
+        "return_6m": -34.76582461602409,
+        "change_5d_abs": -0.5460014343261719,
+        "change_1m_abs": -2.253002166748047,
+        "sma_20": 43.2029993057251,
+        "sma_50": 49.03077980041504,
+        "sma_100": 56.54958992004394,
+        "rsi_14": 49.4024424992214,
+        "volatility_20d_ann": 61.05397409311622,
         "support_60d": 40.051998138427734,
         "resistance_60d": 64.24500274658203,
-        "drawdown_from_60d_high": -32.90528803887458,
-        "trend_score": -2.3,
+        "drawdown_from_60d_high": -33.46408817012225,
+        "trend_score": -3.1,
         "trend_signals": [
-          "约1个月跌幅 -4.21%",
+          "5日跌幅 -1.26%",
+          "约1个月跌幅 -5.01%",
           "价格在20日均线之下",
           "20日均线低于50日均线"
         ],
-        "point_count": 128,
+        "point_count": 127,
         "last_date": "2026-12-18"
       },
-      "fetch_seconds": 0.08
+      "fetch_seconds": 0.06
     },
     {
       "symbol": "CL=F",
@@ -17079,17 +17088,8 @@
       "exchange": "NYM",
       "display_unit": "",
       "market_time_utc": "2026-12-18T21:59:53+00:00",
-      "regular_market_price": 81.05000305175781,
+      "regular_market_price": 81.25,
       "points": [
-        {
-          "date": "2026-06-18",
-          "time_utc": "2026-06-18T04:00:00+00:00",
-          "open": 75.52999877929688,
-          "high": 76.98999786376953,
-          "low": 73.58000183105469,
-          "close": 76.5999984741211,
-          "volume": 97813.0
-        },
         {
           "date": "2026-06-22",
           "time_utc": "2026-06-22T04:00:00+00:00",
@@ -18222,47 +18222,47 @@
           "high": 82.05000305175781,
           "low": 78.58999633789062,
           "close": 81.51000213623047,
-          "volume": 171567.0
+          "volume": 78113.0
         },
         {
           "date": "2026-12-18",
           "time_utc": "2026-12-18T05:00:00+00:00",
-          "open": 78.69000244140625,
-          "high": 81.52999877929688,
-          "low": 79.8499984741211,
-          "close": 81.05000305175781,
-          "volume": 162714.0
+          "open": 81.1500015258789,
+          "high": 82.1500015258789,
+          "low": 80.36000061035156,
+          "close": 81.25,
+          "volume": 78113.0
         }
       ],
       "indicators": {
-        "latest": 81.05000305175781,
+        "latest": 81.25,
         "previous": 81.51000213623047,
-        "change_1d": -0.45999908447265625,
-        "return_1d": -0.5643467947698544,
-        "return_5d": 4.987054735373642,
-        "return_1m": -2.654334647814016,
-        "return_3m": -15.378989262132869,
-        "return_6m": 5.809405569557713,
-        "change_5d_abs": 3.850006103515625,
-        "change_1m_abs": -2.2099990844726562,
-        "sma_20": 81.78850059509277,
-        "sma_50": 89.25620025634765,
-        "sma_100": 89.1462003326416,
-        "rsi_14": 47.119081398767904,
-        "volatility_20d_ann": 42.125993266857584,
+        "change_1d": -0.26000213623046875,
+        "return_1d": -0.3189818788078558,
+        "return_5d": 5.2461181500733645,
+        "return_1m": -2.414126933292282,
+        "return_3m": -15.170180585174087,
+        "return_6m": 8.59395927746922,
+        "change_5d_abs": 4.0500030517578125,
+        "change_1m_abs": -2.0100021362304688,
+        "sma_20": 81.79850044250489,
+        "sma_50": 89.2602001953125,
+        "sma_100": 89.14820030212402,
+        "rsi_14": 47.52474954865717,
+        "volatility_20d_ann": 42.098947495189684,
         "support_60d": 76.08000183105469,
         "resistance_60d": 104.12000274658203,
-        "drawdown_from_60d_high": -22.15712551504091,
+        "drawdown_from_60d_high": -21.96504239655601,
         "trend_score": -0.5,
         "trend_signals": [
-          "5日涨幅 +4.99%",
+          "5日涨幅 +5.25%",
           "价格在20日均线之下",
           "20日均线低于50日均线"
         ],
-        "point_count": 128,
+        "point_count": 127,
         "last_date": "2026-12-18"
       },
-      "fetch_seconds": 0.1
+      "fetch_seconds": 0.06
     },
     {
       "symbol": "DX-Y.NYB",
@@ -18276,17 +18276,8 @@
       "exchange": "NYB",
       "display_unit": "",
       "market_time_utc": "2026-12-18T21:59:58+00:00",
-      "regular_market_price": 106.44100189208984,
+      "regular_market_price": 106.29000091552734,
       "points": [
-        {
-          "date": "2026-06-18",
-          "time_utc": "2026-06-18T04:00:00+00:00",
-          "open": 100.33999633789062,
-          "high": 100.91999816894531,
-          "low": 100.20999908447266,
-          "close": 100.8499984741211,
-          "volume": 0.0
-        },
         {
           "date": "2026-06-22",
           "time_utc": "2026-06-22T04:00:00+00:00",
@@ -19424,41 +19415,41 @@
         {
           "date": "2026-12-18",
           "time_utc": "2026-12-18T05:00:00+00:00",
-          "open": 106.0479965209961,
-          "high": 106.4739990234375,
-          "low": 105.81199645996094,
-          "close": 106.44100189208984,
+          "open": 106.05000305175781,
+          "high": 106.47000122070312,
+          "low": 105.80999755859375,
+          "close": 106.29000091552734,
           "volume": 0.0
         }
       ],
       "indicators": {
-        "latest": 106.44100189208984,
+        "latest": 106.29000091552734,
         "previous": 106.05000305175781,
-        "change_1d": 0.39099884033203125,
-        "return_1d": 0.36869290813805744,
-        "return_5d": 0.8823805677278918,
-        "return_1m": 2.4850772834301704,
-        "return_3m": 5.985264929451839,
-        "return_6m": 5.543880518157307,
-        "change_5d_abs": 0.930999755859375,
-        "change_1m_abs": 2.5810012817382812,
-        "sma_20": 104.97355003356934,
-        "sma_50": 103.38562057495118,
-        "sma_100": 101.7256101989746,
-        "rsi_14": 70.96717836245907,
-        "volatility_20d_ann": 6.310427589463916,
+        "change_1d": 0.23999786376953125,
+        "return_1d": 0.22630632424631703,
+        "return_5d": 0.7392652483219297,
+        "return_1m": 2.339688321678657,
+        "return_3m": 5.834910477491606,
+        "return_6m": 5.216793157379951,
+        "change_5d_abs": 0.779998779296875,
+        "change_1m_abs": 2.4300003051757812,
+        "sma_20": 104.96599998474122,
+        "sma_50": 103.38260055541993,
+        "sma_100": 101.72410018920898,
+        "rsi_14": 70.0422837404773,
+        "volatility_20d_ann": 6.256500603481877,
         "support_60d": 100.97000122070312,
         "resistance_60d": 106.62000274658203,
-        "drawdown_from_60d_high": -0.16788674721538444,
+        "drawdown_from_60d_high": -0.3095121201966644,
         "trend_score": 1.3,
         "trend_signals": [
           "价格在20日均线之上",
           "20日均线高于50日均线"
         ],
-        "point_count": 128,
+        "point_count": 127,
         "last_date": "2026-12-18"
       },
-      "fetch_seconds": 0.1
+      "fetch_seconds": 0.06
     },
     {
       "symbol": "^TNX",
@@ -20655,7 +20646,7 @@
         "point_count": 128,
         "last_date": "2026-12-18"
       },
-      "fetch_seconds": 0.1
+      "fetch_seconds": 0.08
     },
     {
       "symbol": "CNY=X",
@@ -20668,8 +20659,8 @@
       "currency": "CNY",
       "exchange": "CCY",
       "display_unit": "",
-      "market_time_utc": "2026-12-18T22:28:10+00:00",
-      "regular_market_price": 6.7052001953125,
+      "market_time_utc": "2026-12-19T03:30:55+00:00",
+      "regular_market_price": 6.703400135040283,
       "points": [
         {
           "date": "2026-06-18",
@@ -21849,37 +21840,46 @@
           "low": 6.7052001953125,
           "close": 6.7052001953125,
           "volume": 0.0
+        },
+        {
+          "date": "2026-12-19",
+          "time_utc": "2026-12-19T03:30:55+00:00",
+          "open": 6.702499866485596,
+          "high": 6.703400135040283,
+          "low": 6.702499866485596,
+          "close": 6.703400135040283,
+          "volume": 0.0
         }
       ],
       "indicators": {
-        "latest": 6.7052001953125,
-        "previous": 6.710999965667725,
-        "change_1d": -0.005799770355224609,
-        "return_1d": -0.08642185046782158,
-        "return_5d": 0.4058053303997111,
-        "return_1m": 0.563921644405907,
-        "return_3m": 0.14786630811829404,
-        "return_6m": -0.9366751150757247,
-        "change_5d_abs": 0.027100086212158203,
-        "change_1m_abs": 0.037600040435791016,
-        "sma_20": 6.674025058746338,
-        "sma_50": 6.6746700000762935,
-        "sma_100": 6.697693004608154,
-        "rsi_14": 79.59756924700095,
-        "volatility_20d_ann": 1.7682352579190395,
+        "latest": 6.703400135040283,
+        "previous": 6.7052001953125,
+        "change_1d": -0.0018000602722167969,
+        "return_1d": -0.026845734948754973,
+        "return_5d": 0.3788506540275627,
+        "return_1m": 0.5535144825739247,
+        "return_3m": 0.056718538257438667,
+        "return_6m": -0.9632693927057567,
+        "change_5d_abs": 0.025300025939941406,
+        "change_1m_abs": 0.03690004348754883,
+        "sma_20": 6.675345063209534,
+        "sma_50": 6.67489800453186,
+        "sma_100": 6.697218008041382,
+        "rsi_14": 77.59085869986242,
+        "volatility_20d_ann": 1.7106992056260681,
         "support_60d": 6.6479997634887695,
-        "resistance_60d": 6.712800025939941,
-        "drawdown_from_60d_high": -0.11321401796677844,
-        "trend_score": -0.3,
+        "resistance_60d": 6.710999965667725,
+        "drawdown_from_60d_high": -0.11324438483565347,
+        "trend_score": 0.9,
         "trend_signals": [
           "价格在20日均线之上",
-          "20日均线低于50日均线",
-          "RSI 79.6，短线偏热"
+          "20日均线高于50日均线",
+          "RSI 77.6，短线偏热"
         ],
-        "point_count": 131,
-        "last_date": "2026-12-18"
+        "point_count": 132,
+        "last_date": "2026-12-19"
       },
-      "fetch_seconds": 0.08
+      "fetch_seconds": 0.07
     }
   ],
   "news": [
@@ -21889,32 +21889,32 @@
       "status": "ok",
       "source": "Google News RSS",
       "source_url": "https://news.google.com/rss/search?q=Federal+Reserve+inflation+interest+rates+dollar+Treasury+yields+global+markets&hl=en-US&gl=US&ceid=US%3Aen",
-      "sentiment_average": -0.7,
+      "sentiment_average": -0.5,
       "article_count": 10,
       "articles": [
         {
           "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary - Reuters",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
-          "published_utc": "2026-12-18T19:21:40+00:00",
+          "published_utc": "2026-12-18T01:03:00+00:00",
           "source": "Reuters",
           "source_url": "https://www.reuters.com",
           "sentiment": -3
         },
         {
-          "title": "Dollar scales new highs on hawkish Fed projections, fresh US data - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMmctVVFOcHNYcFJuT2F2a2M1ZjVHU192WlF3eFBoZlZhUmdGZklNMlBwYU5OcUJDNERoODFkNVhucS1Va1ZkcW8xY3VqcFh6VlNzd015enA1VmpVZTBYdVZtWnI5eUl0WjZkdGl3bm5lbFdYa3JDWUVDTXZ2TjdHSFNuOHRBZnk3NDAxRDB1Z0h6QnNqbTRIU0RHRWVkbnFVODJXdA?oc=5",
-          "published_utc": "2026-12-16T20:35:59+00:00",
-          "source": "Yahoo Finance",
-          "source_url": "https://finance.yahoo.com",
+          "title": "U.S. Treasury Yields Little Changed, European Bond Yields Fall - WSJ",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOeXZyY1k5YnZLQkNYX0dsU0hkbTg4amlWQTFGbWtrSm1SeTlKbzF2T2FvNThHVFk1RVZOb045ZC16RFkxVGd4UmswaDcxQUZYdHliQUtQenRGYzU0SXQzX1dQN1phSUtwallSVHV2Y2NCQlplVlB5VVdHeTJ0ZUtwX0p0N3kteW5VRXMzS0gtZnZsanlqMV9rTllwMVBBeFNjVG1mRUY4VG9ucTA?oc=5",
+          "published_utc": "2026-12-18T21:34:00+00:00",
+          "source": "WSJ",
+          "source_url": "https://www.wsj.com",
           "sentiment": -1
         },
         {
-          "title": "U.S. Treasury Yields Rise Following Flurry of Economic Data; Eurozone Yields Mixed - WSJ",
-          "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQSFdPcFl3UlZ2NmtySkx5M21RVlU1WDc5OFAxNUplVDZSRFkyeGIwOU9tVDktek9ya1dFU2F5cWVvclN5bjRIU1p2RkNtUVBjYTZjM3pnZmM1bGpJWEpnamVxR2FzRXpPWjFZNWU3bno4S2FsblQzUk5jR2ZqdDJwek9XY1Z2S2l5NWtQREtYcTBob1g2OVZ0TWxqSGJYWDdmU094TXlzLXdranNJalFDV2dUNUxHLUx4RTY0dzRodDQzM0stY213VG1UUUk?oc=5",
-          "published_utc": "2026-12-16T21:26:00+00:00",
-          "source": "WSJ",
-          "source_url": "https://www.wsj.com",
-          "sentiment": 0
+          "title": "Treasury yields edge higher Friday as traders consider equities rebound, consumer sentiment data - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1CQkVVbVo3ODgzYjhOd2JwcGRjaVJqTzVhU3ZKZkJYY3NJYVFYTmptYjZTdks4UUI5TWVsN1VQbm1OSGFRRlViRzYyUEhXTUhMNzluNXpISE54bHMyWmg0eDJuLW94MktrVHR6TmF1QdIBdEFVX3lxTE1OZFlZMVpNYTFkeFBBZExhZVo4MTlaMFlVcWRMSEdlOVFJMGdDS0JqdVZGTzdVNWJrUHJadTdKRVpiQm5ycXYzSzlmUHZQUE5uWEFOOUt1OGxYSGdkc0VfWGR3Zmc5eVRNb0xiTXduWTIzNklo?oc=5",
+          "published_utc": "2026-12-17T09:59:56+00:00",
+          "source": "CNBC",
+          "source_url": "https://www.cnbc.com",
+          "sentiment": 2
         },
         {
           "title": "Is The Market Warning The Fed Is Over-Hiking? - Real Investment Advice",
@@ -21925,11 +21925,11 @@
           "sentiment": -1
         },
         {
-          "title": "Fed 'loosened tremendously' the same week it raised rates, and inflation is 'baked in the cake' – Steve Hanke - Kitco",
-          "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQQm5fTnZ5bFZoY3FBQ2JqSkVWcUZQdGhsQVdjbG1XYVVMa0luOVNaUVRabE8wcmxkN19zRXN4RFdndlVZcjljbFNQVlRMMnpweVEzMWtBeVRQZ1JDMzliSHFkekcxQllwcHJSSlBuYXlvbUkwZTNQU3lPOXFEUmtOQTBDODd4MGdNWUxKUl8yYkN0OW42ZVdycl9kY0p2c19KZE8yRno4X21QSzNUMG5zeVBuUEk3VTJW?oc=5",
-          "published_utc": "2026-12-17T15:18:41+00:00",
-          "source": "Kitco",
-          "source_url": "https://www.kitco.com",
+          "title": "Dollar scales new highs on hawkish Fed projections, fresh US data - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPMmctVVFOcHNYcFJuT2F2a2M1ZjVHU192WlF3eFBoZlZhUmdGZklNMlBwYU5OcUJDNERoODFkNVhucS1Va1ZkcW8xY3VqcFh6VlNzd015enA1VmpVZTBYdVZtWnI5eUl0WjZkdGl3bm5lbFdYa3JDWUVDTXZ2TjdHSFNuOHRBZnk3NDAxRDB1Z0h6QnNqbTRIU0RHRWVkbnFVODJXdA?oc=5",
+          "published_utc": "2026-12-16T20:35:59+00:00",
+          "source": "Yahoo Finance",
+          "source_url": "https://finance.yahoo.com",
           "sentiment": -1
         },
         {
@@ -21973,7 +21973,7 @@
           "sentiment": 0
         }
       ],
-      "fetch_seconds": 0.65
+      "fetch_seconds": 0.48
     },
     {
       "name": "美股",
@@ -21981,32 +21981,16 @@
       "status": "ok",
       "source": "Google News RSS",
       "source_url": "https://news.google.com/rss/search?q=US+stocks+S%26P+500+Nasdaq+earnings+Federal+Reserve+market+outlook&hl=en-US&gl=US&ceid=US%3Aen",
-      "sentiment_average": 0.9,
+      "sentiment_average": 1.0,
       "article_count": 10,
       "articles": [
         {
-          "title": "I'm Betting Big On A Major Market Rotation: 2027 S&P 500 Sector Outlook (NYSEARCA:XLF) - Seeking Alpha",
-          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNbXZGcEhNRDBCNnZNZHlaUEgzN1BXc3FqTWhmc0FBVUJXUHJpUUZmT1B6R2R1YktGWUo0bGpSMUhmMTJ0T2ZRTkpuQTdobElnbUpsR0ZOc0VQTER5WVpSUm1FWU9DSDNyNUhJX2twZ1otYVVEWEt2bzVlYzZNajJVdDhfU3ZHOW52RUxkUTlhZ1JlSkZTWnRELXlLaGxUbDhJbHgyeWd3Tlh4cXlBNzh2VGdFWEY?oc=5",
-          "published_utc": "2026-12-18T22:49:20+00:00",
-          "source": "Seeking Alpha",
-          "source_url": "https://seekingalpha.com",
-          "sentiment": 0
-        },
-        {
-          "title": "Stock Market Rallies, Triggers This Shift Ahead Of Holiday Week; PCE Inflation Data Due - Investor's Business Daily",
-          "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPTVJZZVYyRXY4ZnFNZVpGWE43clhzWTI5QkdZREhRd1hXS2ExbDNBLW8yclk3OEEzZzFHT0staXBnVGFGal92TWtDbnFhX0lLMWx2NnRLZXIwM0Q2YV9ZVmU2S0pMeEtfUnB3MkR4aWc5S2RPd1lPU3MtZ2VsVUdCSGJOWWQ2alEzVWdxeXpIR2VTd0p3aDlMajduMXFhZm4xS0dYMEcyOHNKOFBLakw3ZE5zMUZVQ0lGeEVnLUZXY2tmQ3o1T3ZVRFNLa3c2ci1mUkE?oc=5",
-          "published_utc": "2026-12-18T22:38:00+00:00",
-          "source": "Investor's Business Daily",
-          "source_url": "https://investors.com",
-          "sentiment": -1
-        },
-        {
-          "title": "Stock market today: Dow, S&P 500, Nasdaq futures mixed after Micron earnings - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQemlnRFB4TE5XcGo1S1ZZa0tYc3Z2RWFCZk4xOWlYZUxuOE9HYVE5ZGtHX1RkWk9qc0FXNHRYN3pObzdzZVhRSzB5TVBOUFp5aG52WkVqQXdpZllkYUFqbkFkMS0zTHg3MzFlT052bU02aGhFenFwTFdWU0JWMUhKdzE3Rmt5dEJUdDdOOE90LUNodG5lbElZR2sxaXdtNlUwdW11ckJjR05uLTNqbFhOU2FkU0RfUEk?oc=5",
-          "published_utc": "2026-12-18T14:13:21+00:00",
-          "source": "Yahoo Finance",
-          "source_url": "https://finance.yahoo.com",
-          "sentiment": 0
+          "title": "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
+          "published_utc": "2026-12-19T00:26:16+00:00",
+          "source": "Reuters",
+          "source_url": "https://www.reuters.com",
+          "sentiment": 2
         },
         {
           "title": "US Stock Rally Fades as Micron Tempers AI Optimism: Markets Wrap - Bloomberg",
@@ -22017,12 +22001,12 @@
           "sentiment": 1
         },
         {
-          "title": "Stock Market Today: Major Indexes Extend Gains Even as Micron Shares Slide — Live Updates - WSJ",
-          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ3hnXzFNaDJCQ0d0bmRBQmF5LUNBdGY0MEIzVGZpNHg5SWlBcFVuSl9Fa3VzNkpwTHN2alpsUnFLMnY2TVRRbGh3TVdLbW1nUXM5aVZHeGljWFd3cWhLS3RONDNKUnlUZFJpZldJYW9IMUZFTTdnSDV2T2E5OFVjR1pwRC0tcGM?oc=5",
-          "published_utc": "2026-12-18T23:13:00+00:00",
-          "source": "WSJ",
-          "source_url": "https://www.wsj.com",
-          "sentiment": 2
+          "title": "The stock market just staged a monster rally. Don't believe the hype - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPZEN1RWdCTWhNX0ExQU1vMWkwM0pxR1dsQjJGU0NiOXJsV3BHblJPMmRTTkZkNnZtTWUzRWwzbjVWc2NSQkNUbk4tSmRrdkFnNkttUGplRDRXNFNnd1pfTXE2V2VidG5ha3I3QVN2SG45bWxxWGNKMHVDbjVCMEk5QnJ5dkw5cW9MdDFMd1NicHVfT3ZTQjhKQmFDZTN4WGVNX0M3aWUwZEtxeW4wX3lWd1BTTW5wcWNUOXZxb3YxWkg?oc=5",
+          "published_utc": "2026-12-18T10:49:26+00:00",
+          "source": "Yahoo Finance",
+          "source_url": "https://finance.yahoo.com",
+          "sentiment": 1
         },
         {
           "title": "Markets News, Dec. 18, 2026: Stocks Soar for 3rd Straight Day as Rally Picks up Momentum; Major Indexes Post Solid Weekly Gains - Investopedia",
@@ -22033,12 +22017,20 @@
           "sentiment": 3
         },
         {
-          "title": "Stocks close higher for third day but Micron weighs on chip rally - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOZk4tZkxOY3IxdlFSRjk5M2w2ZnlYRzY1ZGlhUkZmajFLcTV5bjFwcnZCYmlLUmduWjZoUUY2Rm9teVBMZXFBdi1FdnNvNkdCZkc1bUt3R2w1NXBPRVVhaUh0T1AyVW9SV2N5MjRlV2pGODlTNjB1eGtEbEVGalpLOUduLXBBTGZoTlpTajhESlNsTVYzYXRSWnZZR3JWYWFpM21naS1UakZOdGc1eUtMeGFpQURyUQ?oc=5",
-          "published_utc": "2026-12-18T21:44:11+00:00",
-          "source": "Reuters",
-          "source_url": "https://www.reuters.com",
+          "title": "Stock Market News, Dec. 18, 2026: Dow, S&P 500 Extend Gains - WSJ",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOQ3hnXzFNaDJCQ0d0bmRBQmF5LUNBdGY0MEIzVGZpNHg5SWlBcFVuSl9Fa3VzNkpwTHN2alpsUnFLMnY2TVRRbGh3TVdLbW1nUXM5aVZHeGljWFd3cWhLS3RONDNKUnlUZFJpZldJYW9IMUZFTTdnSDV2T2E5OFVjR1pwRC0tcGM?oc=5",
+          "published_utc": "2026-12-19T00:00:00+00:00",
+          "source": "WSJ",
+          "source_url": "https://www.wsj.com",
           "sentiment": 2
+        },
+        {
+          "title": "The Tug of War Between A.I. and Interest Rates in Your 401(k) - The New York Times",
+          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbTBxRUFSWFlqWlZkTHlEOXZIQ3hyN05PN19Fbi10RVV1QXpKRjUyVkpZYXpKbTR1SXhETWhpUHdBdFRWOWtjNFIyMl9GRHZId0x5emZubWRxWFZBczV1ekxDbVFETzJQOUY1dEczamI4X1l3R0YyWjhCcXl5aXRUYS13RUJCRm55bzdSRw?oc=5",
+          "published_utc": "2026-12-18T10:02:41+00:00",
+          "source": "The New York Times",
+          "source_url": "https://www.nytimes.com",
+          "sentiment": -1
         },
         {
           "title": "Stock Market Investors Just Got Bad News About President Trump's Economy Ahead of 2027 - The Motley Fool",
@@ -22051,21 +22043,29 @@
         {
           "title": "Dow pops 1,000 points, Nasdaq gains 4% as tech sector leads market rebound - CNBC",
           "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE13SVRXMUs1NExncFRkUHgzTXo2NzdpcDRyWl9ITFo1ZkNDZHA4bERabFpFbzFvMXlLb2UwRXNEOGNFb1pGUDVhNXEzTFkxdGRxcnhYNEFmel9BeWg5dENWRVNTQ19zb3Bvam1VVENRTXlFT2wzSU9z?oc=5",
-          "published_utc": "2026-12-18T21:18:53+00:00",
+          "published_utc": "2026-12-17T21:27:00+00:00",
           "source": "CNBC",
           "source_url": "https://www.cnbc.com",
           "sentiment": 3
         },
         {
-          "title": "The Tug of War Between A.I. and Interest Rates in Your 401(k) - The New York Times",
-          "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxPbTBxRUFSWFlqWlZkTHlEOXZIQ3hyN05PN19Fbi10RVV1QXpKRjUyVkpZYXpKbTR1SXhETWhpUHdBdFRWOWtjNFIyMl9GRHZId0x5emZubWRxWFZBczV1ekxDbVFETzJQOUY1dEczamI4X1l3R0YyWjhCcXl5aXRUYS13RUJCRm55bzdSRw?oc=5",
-          "published_utc": "2026-12-18T21:26:27+00:00",
-          "source": "The New York Times",
-          "source_url": "https://www.nytimes.com",
+          "title": "Stock Market Rallies, Triggers This Shift Ahead Of Holiday Week; PCE Inflation Data Due - Investor's Business Daily",
+          "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNYXJocTZpOVliMGFPbm9na0ZEV0hnaUcwT3VlZzV1VUZtSW1hbzBVOHpYTXRDbjJybmFEQWNJQnZmWUxreGJaOXlwYUtzYmlfaGRoV3hDRUczZDdjZzd6dVdRZmJibEVCQTFiWWlGdmVxQlZpYm1zQlp2NEJXMk5IZWxtbktaV1RiY3ljS3hvZ3A5NVl3dVF6aTR6dFN4LXdvMmp5Q00yR0YxaVZSWC0zMnpLZ3VuVmtVQ3lra21fdXh4YkQ0Q2FqUnpLVElESTZlczRSSEg3dw?oc=5",
+          "published_utc": "2026-12-18T22:38:00+00:00",
+          "source": "Investor's Business Daily",
+          "source_url": "https://www.investors.com",
           "sentiment": -1
+        },
+        {
+          "title": "The Triple Threat That Could Trip Up Stocks in 2027 - Barron's",
+          "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxOb3JlYVZQWnZKM0FZbklSQkZIRko1Vi0zUGY2bGNfX2xmb0RpQ2VUUVlZWVNtcWVNZDRfbzFTNXI5enJSZENGWU5DaWVuRjN6RmhDNjl3b2xlSmNaR3ZMSERtY2t6a1p2cHdyZGowMV9aV1o2QUVwZVpsTVdlUVRKWEx3cTlNVktVTWc?oc=5",
+          "published_utc": "2026-12-18T16:52:00+00:00",
+          "source": "Barron's",
+          "source_url": "https://www.barrons.com",
+          "sentiment": 0
         }
       ],
-      "fetch_seconds": 0.59
+      "fetch_seconds": 0.51
     },
     {
       "name": "A股/中国",
@@ -22127,7 +22127,7 @@
         {
           "title": "Why China Can’t Sort Out Its Property Market Mess - Bloomberg",
           "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxPWmpMSXVMVEgzcjNucGo4U3NLS2I5WFp0dVU2VDRwSjdXUENTaWliNmFkOEpsQ0RMbGZPUG9JUERxeW5maHFmMlZTb3ZxZENrcHpWVG9TV1Q5SzFpWE9CMGNGRjN1dmpVTzVUMUIyTmdXdjlfVUJTa2QyMzdvRVplRWFwWWxrdHZMaHJCb2VTQW1NTUhkanBHZE1sMEZ5RHZvZVJNQXhBeWxHV1VDTS1heG5hbExhSmZzREtNMEt2T3BnYVdJRU4w?oc=5",
-          "published_utc": "1970-01-01T00:00:00+00:00",
+          "published_utc": "2026-09-30T07:00:00+00:00",
           "source": "Bloomberg",
           "source_url": "https://www.bloomberg.com",
           "sentiment": 0
@@ -22157,7 +22157,7 @@
           "sentiment": 0
         }
       ],
-      "fetch_seconds": 0.6
+      "fetch_seconds": 0.48
     },
     {
       "name": "虚拟货币",
@@ -22201,20 +22201,20 @@
           "sentiment": 0
         },
         {
-          "title": "Bitcoin Etfs Explained: Meaning, Uses and Risks - CoinDCX",
-          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lNUZZdmNjNHd4cmVIa0pZeFpQaGZqZU44Qm00VC1lbHJKc2NuVXJqTEF2aEtwZXE2eWZaYUo5Y2txUDA3NHNXVk0yekRHZ3dBR2V6QUJMeUdfRFZlMlk2blMzT1lNWF9uckxtNTlVdw?oc=5",
-          "published_utc": "2026-12-10T08:50:38+00:00",
-          "source": "CoinDCX",
-          "source_url": "https://coindcx.com",
-          "sentiment": -1
-        },
-        {
           "title": "Morgan Stanley files for bitcoin, solana ETFs in digital assets push - Reuters",
           "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNbjBuZWhOVFJ6NmZoLVdkLTV0b2JjRmg2S2ZCS3h0LWV6RlN3cmtQMFpkRFlSUndycGg1Ynh0MjllY01JVkxKNmFqVFpvOU9seHV3N2d0UzJDWTBBZnZOVTNKcEJTMWJMRnFpYWpoZnQ5ZE1Melp0Z0o1cEpiQVBWTEttTQ?oc=5",
           "published_utc": "2026-01-06T08:00:00+00:00",
           "source": "Reuters",
           "source_url": "https://www.reuters.com",
           "sentiment": 0
+        },
+        {
+          "title": "Bitcoin Etfs Explained: Meaning, Uses and Risks - CoinDCX",
+          "link": "https://news.google.com/rss/articles/CBMib0FVX3lxTE1lNUZZdmNjNHd4cmVIa0pZeFpQaGZqZU44Qm00VC1lbHJKc2NuVXJqTEF2aEtwZXE2eWZaYUo5Y2txUDA3NHNXVk0yekRHZ3dBR2V6QUJMeUdfRFZlMlk2blMzT1lNWF9uckxtNTlVdw?oc=5",
+          "published_utc": "2026-12-10T08:50:38+00:00",
+          "source": "CoinDCX",
+          "source_url": "https://coindcx.com",
+          "sentiment": -1
         },
         {
           "title": "Crypto Market 2025: Year-End Review & Expert Insights - TradingView",
@@ -22249,7 +22249,7 @@
           "sentiment": 0
         }
       ],
-      "fetch_seconds": 0.45
+      "fetch_seconds": 0.34
     },
     {
       "name": "黄金/贵金属",
@@ -22257,13 +22257,13 @@
       "status": "ok",
       "source": "Google News RSS",
       "source_url": "https://news.google.com/rss/search?q=gold+price+dollar+Treasury+yields+inflation+geopolitics+central+banks&hl=en-US&gl=US&ceid=US%3Aen",
-      "sentiment_average": -0.4,
+      "sentiment_average": -0.3,
       "article_count": 10,
       "articles": [
         {
           "title": "Gold set for second weekly fall as hawkish Fed keeps investors wary - Reuters",
           "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQeUh4SGdqRjJuanZJczF1eUVYcllTbmRRdk9qREZDeTJOSWoxNWM2QlV1aHFpMHY4S2FaYmtnR2l3MEFxNWFiSnFPWElDdFJob29YWFlyQmZOZnhiOG9BOVRjVGNnX2g2ZktybnVZZ0NqaFpEaE1OcUUtWVdZeWhHaDc4R1JPTmdGeXlRNzlPYi1odzh6UlQwZ3k0cEpUazUwTTRR?oc=5",
-          "published_utc": "2026-12-18T19:21:40+00:00",
+          "published_utc": "2026-12-18T01:03:00+00:00",
           "source": "Reuters",
           "source_url": "https://www.reuters.com",
           "sentiment": -3
@@ -22274,14 +22274,6 @@
           "published_utc": "2026-12-18T22:32:58+00:00",
           "source": "Kitco",
           "source_url": "https://www.kitco.com",
-          "sentiment": 0
-        },
-        {
-          "title": "Gold Prices Today: What Investors Need to Know About Gold’s Latest Move - 24/7 Wall St.",
-          "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPLWZTbXFMN3JyOXIwQmdTZEpPR0RGUVJIUTlMNFBFel9MY2VtcHN2a0RvNl9heV9VTDhuSGhUVW4tck9zR2VzWTUwOEtLWXo2cl9KN2FYc3VkcXFPQlRrbU9jeE82M1h6RWdLbUx5cjZMSy0zZUhEdlhTS2VUVjZ1b3F5NHhKbmQtSGlFamZtN3NSWEtrN2FnbUM1Q3JsZjJEV2FkcjBuN05kTXZpNm4zM051a1E4QQ?oc=5",
-          "published_utc": "2026-12-17T14:25:00+00:00",
-          "source": "24/7 Wall St.",
-          "source_url": "https://247wallst.com",
           "sentiment": 0
         },
         {
@@ -22339,9 +22331,17 @@
           "source": "World Gold Council",
           "source_url": "https://www.gold.org",
           "sentiment": 0
+        },
+        {
+          "title": "Gold loses lustre but bullish outlook remains untarnished - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaFFLeHY1WEREa1J0cXN1YjRIWnNBLUEzWHZ1QUlSWHlSRFhwTC1DeWR3bmJzQjFxdHpsYkpmWnNnM0hMVUxwWVhXWW5ZcmItZXVXTVhaajdSSmRvcjRHeG1SbmthbDkzWmgyQTVobmVTQnBITTdYbGRKQ0pPZW13SllGVVFuY2NCYjVwQ0FZZXo5NHIwYkxTbXFVLXdKcmgwbG1UTFB5Y3lxWU0?oc=5",
+          "published_utc": "2026-11-30T08:00:00+00:00",
+          "source": "Reuters",
+          "source_url": "https://www.reuters.com",
+          "sentiment": 1
         }
       ],
-      "fetch_seconds": 0.54
+      "fetch_seconds": 0.49
     },
     {
       "name": "商品",
@@ -22433,39 +22433,38 @@
           "sentiment": -1
         }
       ],
-      "fetch_seconds": 0.54
+      "fetch_seconds": 0.47
     }
   ],
   "outlook": {
     "macro": {
-      "dxy_5d": 0.8823805677278918,
-      "dxy_1m": 2.4850772834301704,
+      "dxy_5d": 0.7392652483219297,
+      "dxy_1m": 2.339688321678657,
       "tnx": 4.979000091552734,
       "tnx_5d_abs": 0.09600019454956055,
       "vix": 17.389999389648438,
-      "cny_5d": 0.4058053303997111,
+      "cny_5d": 0.3788506540275627,
       "spx_5d": 3.327971996852308,
-      "btc_5d": -3.9115715224104397,
+      "btc_5d": -1.1614881614269268,
       "risk_regime": "中性",
       "notes": [
-        "美元指数5日 +0.88%",
+        "美元指数5日 +0.74%",
         "美国10年期收益率 4.98%，5日变化 +0.10 个百分点",
         "VIX 17.39",
-        "美元/人民币5日 +0.41%"
+        "美元/人民币5日 +0.38%"
       ]
     },
     "assets": {
       "^GSPC": {
-        "bias": "震荡/中性",
-        "score": 0.7,
+        "bias": "中性偏强",
+        "score": 1.19,
         "confidence": "中等",
         "confidence_value": 62.0,
-        "news_score": 0.34,
+        "news_score": 0.48,
         "why": [
           "5日涨幅 +3.33%",
           "价格在20日均线之上",
-          "20日均线低于50日均线",
-          "美元走强压制全球流动性"
+          "20日均线低于50日均线"
         ],
         "watch": [
           "60日支撑附近 6,893.46",
@@ -22475,16 +22474,15 @@
         "action_note": "美股判断重点看盈利预期、利率和VIX；指数偏强时也要防止高估值板块回撤。"
       },
       "^IXIC": {
-        "bias": "震荡/中性",
-        "score": 0.7,
+        "bias": "中性偏强",
+        "score": 1.19,
         "confidence": "中等",
         "confidence_value": 62.0,
-        "news_score": 0.34,
+        "news_score": 0.48,
         "why": [
           "5日涨幅 +5.51%",
           "价格在20日均线之上",
-          "20日均线低于50日均线",
-          "美元走强压制全球流动性"
+          "20日均线低于50日均线"
         ],
         "watch": [
           "60日支撑附近 22,617.73",
@@ -22495,15 +22493,14 @@
       },
       "^DJI": {
         "bias": "震荡/中性",
-        "score": -0.7,
+        "score": -0.21,
         "confidence": "中等",
         "confidence_value": 62.0,
-        "news_score": 0.34,
+        "news_score": 0.48,
         "why": [
           "5日涨幅 +1.19%",
           "价格在20日均线之下",
-          "20日均线低于50日均线",
-          "美元走强压制全球流动性"
+          "20日均线低于50日均线"
         ],
         "watch": [
           "60日支撑附近 47,713.51",
@@ -22514,10 +22511,10 @@
       },
       "^VIX": {
         "bias": "中性偏弱",
-        "score": -2.32,
+        "score": -2.2,
         "confidence": "中等",
-        "confidence_value": 58.0,
-        "news_score": -0.7,
+        "confidence_value": 53.0,
+        "news_score": -0.5,
         "why": [
           "5日跌幅 -25.20%",
           "约1个月跌幅 -38.85%",
@@ -22531,54 +22528,46 @@
         "action_note": "适合把它作为组合里的观察变量，结合趋势、宏观和新闻触发条件再行动。"
       },
       "000001.SS": {
-        "bias": "中性偏弱",
-        "score": -1.35,
+        "bias": "震荡/中性",
+        "score": 0.38,
         "confidence": "中等",
         "confidence_value": 62.0,
-        "news_score": 0.42,
+        "news_score": 0.46,
         "why": [
-          "5日跌幅 -1.00%",
           "价格在20日均线之上",
-          "20日均线低于50日均线",
-          "人民币短线承压",
-          "强美元环境不利于外资风险偏好"
+          "20日均线低于50日均线"
         ],
         "watch": [
           "60日支撑附近 3,476.47",
           "60日压力附近 3,952.13",
-          "20日均线 3,605.73"
+          "20日均线 3,610.02"
         ],
         "action_note": "中国资产重点看政策、地产信用、人民币汇率和成交量；缺少量能时反弹更容易反复。"
       },
       "399001.SZ": {
         "bias": "震荡/中性",
-        "score": -0.55,
+        "score": 0.38,
         "confidence": "中等",
         "confidence_value": 62.0,
-        "news_score": 0.42,
+        "news_score": 0.46,
         "why": [
           "价格在20日均线之上",
-          "20日均线低于50日均线",
-          "人民币短线承压",
-          "强美元环境不利于外资风险偏好"
+          "20日均线低于50日均线"
         ],
         "watch": [
           "60日支撑附近 10,084.04",
           "60日压力附近 13,730.02",
-          "20日均线 10,686.36"
+          "20日均线 10,709.67"
         ],
         "action_note": "中国资产重点看政策、地产信用、人民币汇率和成交量；缺少量能时反弹更容易反复。"
       },
       "399006.SZ": {
         "bias": "震荡/中性",
-        "score": -0.65,
+        "score": 0.28,
         "confidence": "中等",
         "confidence_value": 55.0,
-        "news_score": 0.42,
-        "why": [
-          "人民币短线承压",
-          "强美元环境不利于外资风险偏好"
-        ],
+        "news_score": 0.46,
+        "why": [],
         "watch": [
           "60日支撑附近 2,338.39",
           "60日压力附近 2,338.39"
@@ -22587,14 +22576,11 @@
       },
       "000300.SS": {
         "bias": "震荡/中性",
-        "score": -0.65,
+        "score": 0.28,
         "confidence": "中等",
         "confidence_value": 55.0,
-        "news_score": 0.42,
-        "why": [
-          "人民币短线承压",
-          "强美元环境不利于外资风险偏好"
-        ],
+        "news_score": 0.46,
+        "why": [],
         "watch": [
           "60日支撑附近 3,990.70",
           "60日压力附近 3,990.70"
@@ -22602,112 +22588,105 @@
         "action_note": "中国资产重点看政策、地产信用、人民币汇率和成交量；缺少量能时反弹更容易反复。"
       },
       "^HSI": {
-        "bias": "短线偏弱",
-        "score": -3.55,
+        "bias": "中性偏弱",
+        "score": -1.82,
         "confidence": "中等",
         "confidence_value": 62.0,
-        "news_score": 0.42,
+        "news_score": 0.46,
         "why": [
-          "5日跌幅 -2.46%",
-          "约1个月跌幅 -6.10%",
+          "约1个月跌幅 -3.66%",
           "价格在20日均线之下",
-          "人民币短线承压",
-          "强美元环境不利于外资风险偏好"
+          "20日均线低于50日均线"
         ],
         "watch": [
           "60日支撑附近 21,872.67",
-          "60日压力附近 24,834.12",
-          "20日均线 22,368.28"
+          "60日压力附近 24,796.98",
+          "20日均线 22,348.07"
         ],
         "action_note": "中国资产重点看政策、地产信用、人民币汇率和成交量；缺少量能时反弹更容易反复。"
       },
       "BTC-USD": {
         "bias": "短线偏弱",
-        "score": -3.54,
+        "score": -3.11,
         "confidence": "中等",
         "confidence_value": 53.0,
-        "news_score": -0.06,
+        "news_score": -0.02,
         "why": [
-          "5日跌幅 -3.91%",
-          "约1个月跌幅 -23.62%",
-          "价格在20日均线之下",
-          "美元走强压制全球流动性"
+          "5日跌幅 -1.16%",
+          "约1个月跌幅 -21.44%",
+          "价格在20日均线之下"
         ],
         "watch": [
           "60日支撑附近 43,018.34",
           "60日压力附近 84,011.97",
-          "20日均线 49,203.19"
+          "20日均线 49,268.62"
         ],
         "action_note": "虚拟货币波动大，适合把仓位上限、止损和持有周期先定清楚；不宜用短线新闻追涨。"
       },
       "ETH-USD": {
         "bias": "震荡/中性",
-        "score": -0.54,
+        "score": -0.11,
         "confidence": "中等",
         "confidence_value": 53.0,
-        "news_score": -0.06,
+        "news_score": -0.02,
         "why": [
-          "5日涨幅 +3.36%",
-          "约1个月跌幅 -8.56%",
-          "价格在20日均线之上",
-          "美元走强压制全球流动性"
+          "5日涨幅 +6.53%",
+          "约1个月跌幅 -5.75%",
+          "价格在20日均线之上"
         ],
         "watch": [
           "60日支撑附近 1,327.89",
           "60日压力附近 2,470.77",
-          "20日均线 1,484.37"
+          "20日均线 1,486.70"
         ],
         "action_note": "虚拟货币波动大，适合把仓位上限、止损和持有周期先定清楚；不宜用短线新闻追涨。"
       },
       "SOL-USD": {
-        "bias": "短线偏弱",
-        "score": -2.74,
+        "bias": "中性偏弱",
+        "score": -1.51,
         "confidence": "中等",
         "confidence_value": 53.0,
-        "news_score": -0.06,
+        "news_score": -0.02,
         "why": [
-          "约1个月跌幅 -18.92%",
-          "价格在20日均线之下",
-          "20日均线低于50日均线",
-          "美元走强压制全球流动性"
+          "5日涨幅 +4.66%",
+          "约1个月跌幅 -15.97%",
+          "价格在20日均线之下"
         ],
         "watch": [
           "60日支撑附近 54.15",
           "60日压力附近 106.79",
-          "20日均线 61.03"
+          "20日均线 61.14"
         ],
         "action_note": "虚拟货币波动大，适合把仓位上限、止损和持有周期先定清楚；不宜用短线新闻追涨。"
       },
       "GC=F": {
-        "bias": "短线偏弱",
-        "score": -3.19,
+        "bias": "中性偏弱",
+        "score": -2.31,
         "confidence": "中等",
         "confidence_value": 62.0,
-        "news_score": -0.48,
+        "news_score": -0.35,
         "why": [
-          "5日跌幅 -1.83%",
+          "5日跌幅 -1.76%",
           "价格在20日均线之下",
-          "20日均线低于50日均线",
-          "美元指数走强压制黄金"
+          "20日均线低于50日均线"
         ],
         "watch": [
           "60日支撑附近 3,515.40",
           "60日压力附近 4,321.20",
-          "20日均线 3,689.04"
+          "20日均线 3,689.18"
         ],
         "action_note": "黄金短线承压信号偏多，适合等待美元/美债收益率回落或价格重新站上20日均线后再评估。"
       },
       "GLD": {
-        "bias": "短线偏弱",
-        "score": -3.19,
+        "bias": "中性偏弱",
+        "score": -2.31,
         "confidence": "中等",
         "confidence_value": 62.0,
-        "news_score": -0.48,
+        "news_score": -0.35,
         "why": [
           "5日跌幅 -2.00%",
           "价格在20日均线之下",
-          "20日均线低于50日均线",
-          "美元指数走强压制黄金"
+          "20日均线低于50日均线"
         ],
         "watch": [
           "60日支撑附近 322.87",
@@ -22718,47 +22697,46 @@
       },
       "SI=F": {
         "bias": "短线偏弱",
-        "score": -3.38,
+        "score": -3.31,
         "confidence": "中等",
         "confidence_value": 53.0,
-        "news_score": -0.48,
+        "news_score": -0.35,
         "why": [
-          "约1个月跌幅 -4.21%",
-          "价格在20日均线之下",
-          "20日均线低于50日均线",
-          "美元指数走强压制黄金"
+          "5日跌幅 -1.26%",
+          "约1个月跌幅 -5.01%",
+          "价格在20日均线之下"
         ],
         "watch": [
           "60日支撑附近 40.05",
           "60日压力附近 64.25",
-          "20日均线 43.22"
+          "20日均线 43.20"
         ],
         "action_note": "黄金短线承压信号偏多，适合等待美元/美债收益率回落或价格重新站上20日均线后再评估。"
       },
       "CL=F": {
         "bias": "震荡/中性",
-        "score": -0.7,
+        "score": -0.67,
         "confidence": "中等",
         "confidence_value": 62.0,
-        "news_score": -0.33,
+        "news_score": -0.28,
         "why": [
-          "5日涨幅 +4.99%",
+          "5日涨幅 +5.25%",
           "价格在20日均线之下",
           "20日均线低于50日均线"
         ],
         "watch": [
           "60日支撑附近 76.08",
           "60日压力附近 104.12",
-          "20日均线 81.79"
+          "20日均线 81.80"
         ],
         "action_note": "适合把它作为组合里的观察变量，结合趋势、宏观和新闻触发条件再行动。"
       },
       "DX-Y.NYB": {
-        "bias": "震荡/中性",
-        "score": 0.88,
+        "bias": "中性偏强",
+        "score": 1.0,
         "confidence": "中等",
-        "confidence_value": 67.0,
-        "news_score": -0.7,
+        "confidence_value": 62.0,
+        "news_score": -0.5,
         "why": [
           "价格在20日均线之上",
           "20日均线高于50日均线"
@@ -22772,10 +22750,10 @@
       },
       "^TNX": {
         "bias": "震荡/中性",
-        "score": 0.48,
+        "score": 0.6,
         "confidence": "中等",
-        "confidence_value": 67.0,
-        "news_score": -0.7,
+        "confidence_value": 62.0,
+        "news_score": -0.5,
         "why": [
           "5日涨幅 +1.97%",
           "价格在20日均线之上",
@@ -22790,19 +22768,19 @@
       },
       "CNY=X": {
         "bias": "震荡/中性",
-        "score": -0.72,
+        "score": 0.6,
         "confidence": "中等",
-        "confidence_value": 62.0,
-        "news_score": -0.7,
+        "confidence_value": 57.0,
+        "news_score": -0.5,
         "why": [
           "价格在20日均线之上",
-          "20日均线低于50日均线",
-          "RSI 79.6，短线偏热"
+          "20日均线高于50日均线",
+          "RSI 77.6，短线偏热"
         ],
         "watch": [
           "60日支撑附近 6.6480",
-          "60日压力附近 6.7128",
-          "20日均线 6.6740"
+          "60日压力附近 6.7110",
+          "20日均线 6.6753"
         ],
         "action_note": "美元/人民币是解释其他资产的重要变量，重点看方向变化，不直接等同于买卖信号。"
       }
@@ -22812,7 +22790,7 @@
     {
       "category": "美股",
       "bias": "震荡/中性",
-      "average_score": 0.23,
+      "average_score": 0.72,
       "leaders": [
         "纳斯达克综合指数",
         "标普500"
@@ -22826,7 +22804,7 @@
     {
       "category": "风险指标",
       "bias": "中性偏弱",
-      "average_score": -2.32,
+      "average_score": -2.2,
       "leaders": [
         "VIX波动率指数"
       ],
@@ -22837,8 +22815,8 @@
     },
     {
       "category": "A股/港股",
-      "bias": "中性偏弱",
-      "average_score": -1.35,
+      "bias": "震荡/中性",
+      "average_score": -0.1,
       "leaders": [
         "深证成指",
         "上证指数"
@@ -22852,7 +22830,7 @@
     {
       "category": "虚拟货币",
       "bias": "中性偏弱",
-      "average_score": -2.27,
+      "average_score": -1.58,
       "leaders": [
         "以太坊",
         "Solana"
@@ -22866,7 +22844,7 @@
     {
       "category": "黄金/贵金属",
       "bias": "短线偏弱",
-      "average_score": -3.25,
+      "average_score": -2.64,
       "leaders": [
         "白银期货",
         "黄金期货"
@@ -22880,7 +22858,7 @@
     {
       "category": "商品",
       "bias": "震荡/中性",
-      "average_score": -0.7,
+      "average_score": -0.67,
       "leaders": [
         "WTI原油期货"
       ],
@@ -22892,7 +22870,7 @@
     {
       "category": "宏观变量",
       "bias": "震荡/中性",
-      "average_score": 0.21,
+      "average_score": 0.73,
       "leaders": [
         "美国10年期收益率",
         "美元指数"
