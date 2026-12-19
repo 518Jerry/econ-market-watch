@@ -1,7 +1,7 @@
 # 实时经济走势系统简报
 
-- 更新时间：2026-12-19 06:07:28 UTC
-- 风险状态：中性
+- 更新时间：2026-12-19 12:04:37 UTC
+- 风险状态：风险偏好较强
 - 风险提示：本系统只做信息整理、情景推演和风险提示，不构成个性化投资建议。实际交易前应结合你的资金期限、风险承受能力、仓位、税费和本地监管要求。
 
 ## 关键宏观读数
@@ -33,9 +33,9 @@
 | A股/港股 | 创业板指 | 2,338.39 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 沪深300 | 3,990.70 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 恒生指数 | 22,006.64 | +0.61% | -0.99% | -3.66% | +13.99% | 中性偏弱 | 中等 |
-| 虚拟货币 | 比特币 | 47,033.07 | +5.05% | -1.16% | -21.44% | +83.88% | 短线偏弱 | 中等 |
-| 虚拟货币 | 以太坊 | 1,565.51 | +9.08% | +6.53% | -5.75% | +77.73% | 震荡/中性 | 中等 |
-| 虚拟货币 | Solana | 60.15 | +7.43% | +4.66% | -15.97% | +82.42% | 中性偏弱 | 中等 |
+| 虚拟货币 | 比特币 | 47,100.94 | +3.06% | +3.07% | -20.60% | +82.68% | 中性偏弱 | 中等 |
+| 虚拟货币 | 以太坊 | 1,561.78 | +3.10% | +12.89% | -5.12% | +74.01% | 震荡/中性 | 中等 |
+| 虚拟货币 | Solana | 60.31 | +4.53% | +8.09% | -14.40% | +80.10% | 中性偏弱 | 中等 |
 | 黄金/贵金属 | 黄金期货 | 3,677.90 | -1.52% | -1.76% | -1.71% | +33.33% | 中性偏弱 | 中等 |
 | 黄金/贵金属 | SPDR黄金ETF | 333.99 | -1.53% | -2.00% | -2.11% | +31.55% | 中性偏弱 | 中等 |
 | 黄金/贵金属 | 白银期货 | 42.75 | -1.33% | -1.26% | -5.01% | +61.05% | 短线偏弱 | 中等 |
@@ -57,11 +57,11 @@
 ## 新闻线索
 | 主题 | 情绪均值 | 代表标题 | 来源 |
 | --- | ---: | --- | --- |
-| 全球宏观 | -0.50 | Gold set for second weekly fall as hawkish Fed keeps investors wary - Reuters | Reuters |
-| 美股 | 1.00 | Stocks close higher for third day but Micron weighs on chip rally - Reuters | Reuters |
+| 全球宏观 | -0.40 | Gold set for second weekly fall as hawkish Fed keeps investors wary - Reuters | Reuters |
+| 美股 | 1.10 | The stock market just staged a monster rally. Don't believe the hype - Yahoo Finance | Yahoo Finance |
 | A股/中国 | 0.70 | China stocks surge most in two years as Beijing vows stronger market support - Yahoo Finance | Yahoo Finance |
-| 虚拟货币 | 0.10 | Bitcoin surge toward $80K points to liquidity-driven momentum shift as ETF flows rebound: Bernstein - The Block | The Block |
-| 黄金/贵金属 | -0.30 | Gold set for second weekly fall as hawkish Fed keeps investors wary - Reuters | Reuters |
+| 虚拟货币 | 0.00 | Bitcoin surge toward $80K points to liquidity-driven momentum shift as ETF flows rebound: Bernstein - The Block | The Block |
+| 黄金/贵金属 | -0.40 | Gold Outlook 2027: Navigating the bends - World Gold Council | World Gold Council |
 | 商品 | -0.20 | What Determines Gas Prices? - Investopedia | Investopedia |
 
 ## 下一步看什么
