@@ -1,7 +1,7 @@
 window.MARKET_SNAPSHOT = {
   "version": "1.0",
-  "generated_at": "2026-12-25T17:40:24.112714+00:00",
-  "generated_at_readable": "2026-12-25 17:40:24 UTC",
+  "generated_at": "2026-12-25T22:46:50.125916+00:00",
+  "generated_at_readable": "2026-12-25 22:46:50 UTC",
   "data_sources": [
     {
       "name": "Yahoo Finance chart API",
@@ -1212,7 +1212,7 @@ window.MARKET_SNAPSHOT = {
         "point_count": 128,
         "last_date": "2026-12-24"
       },
-      "fetch_seconds": 0.1
+      "fetch_seconds": 0.19
     },
     {
       "symbol": "^IXIC",
@@ -2410,7 +2410,7 @@ window.MARKET_SNAPSHOT = {
         "point_count": 128,
         "last_date": "2026-12-24"
       },
-      "fetch_seconds": 0.14
+      "fetch_seconds": 0.2
     },
     {
       "symbol": "^DJI",
@@ -3607,7 +3607,7 @@ window.MARKET_SNAPSHOT = {
         "point_count": 128,
         "last_date": "2026-12-24"
       },
-      "fetch_seconds": 0.1
+      "fetch_seconds": 0.22
     },
     {
       "symbol": "^VIX",
@@ -4823,7 +4823,7 @@ window.MARKET_SNAPSHOT = {
         "point_count": 130,
         "last_date": "2026-12-24"
       },
-      "fetch_seconds": 0.09
+      "fetch_seconds": 0.21
     },
     {
       "symbol": "000001.SS",
@@ -5993,7 +5993,7 @@ window.MARKET_SNAPSHOT = {
         "point_count": 125,
         "last_date": "2026-12-24"
       },
-      "fetch_seconds": 0.09
+      "fetch_seconds": 0.22
     },
     {
       "symbol": "399001.SZ",
@@ -7164,7 +7164,7 @@ window.MARKET_SNAPSHOT = {
         "point_count": 125,
         "last_date": "2026-12-24"
       },
-      "fetch_seconds": 0.09
+      "fetch_seconds": 0.27
     },
     {
       "symbol": "399006.SZ",
@@ -7214,7 +7214,7 @@ window.MARKET_SNAPSHOT = {
         "point_count": 1,
         "last_date": "2026-12-25"
       },
-      "fetch_seconds": 0.1
+      "fetch_seconds": 0.19
     },
     {
       "symbol": "000300.SS",
@@ -7264,7 +7264,7 @@ window.MARKET_SNAPSHOT = {
         "point_count": 1,
         "last_date": "2026-12-25"
       },
-      "fetch_seconds": 0.08
+      "fetch_seconds": 0.19
     },
     {
       "symbol": "^HSI",
@@ -8471,7 +8471,7 @@ window.MARKET_SNAPSHOT = {
         "point_count": 129,
         "last_date": "2026-12-24"
       },
-      "fetch_seconds": 0.09
+      "fetch_seconds": 0.14
     },
     {
       "symbol": "BTC-USD",
@@ -8484,8 +8484,8 @@ window.MARKET_SNAPSHOT = {
       "currency": "USD",
       "exchange": "CCC",
       "display_unit": "",
-      "market_time_utc": "2026-12-25T17:40:19+00:00",
-      "regular_market_price": 49334.921875,
+      "market_time_utc": "2026-12-25T22:46:48+00:00",
+      "regular_market_price": 49832.25,
       "points": [
         {
           "date": "2026-06-25",
@@ -10140,40 +10140,40 @@ window.MARKET_SNAPSHOT = {
           "open": 49192.8125,
           "high": 50582.83984375,
           "low": 49099.42578125,
-          "close": 49334.921875,
-          "volume": 30416797696.0
+          "close": 49832.25,
+          "volume": 26572417024.0
         }
       ],
       "indicators": {
-        "latest": 49334.921875,
+        "latest": 49832.25,
         "previous": 49187.49609375,
-        "change_1d": 147.42578125,
-        "return_1d": 0.29972206954591574,
-        "return_5d": 6.310763786592943,
-        "return_1m": 8.767157877186516,
-        "return_3m": -39.14842270235517,
-        "return_6m": -17.39193311369034,
-        "change_5d_abs": 2928.59375,
-        "change_1m_abs": 3976.6328125,
-        "sma_20": 46843.1044921875,
-        "sma_50": 56594.197578125,
-        "sma_100": 69291.1087890625,
-        "rsi_14": 57.6448931210791,
-        "volatility_20d_ann": 60.34152606025855,
+        "change_1d": 644.75390625,
+        "return_1d": 1.3108085539079273,
+        "return_5d": 7.382445484098521,
+        "return_1m": 9.863601626012052,
+        "return_3m": -38.53499919441068,
+        "return_6m": -16.559190029216907,
+        "change_5d_abs": 3425.921875,
+        "change_1m_abs": 4473.9609375,
+        "sma_20": 46867.9708984375,
+        "sma_50": 56604.144140625,
+        "sma_100": 69296.0820703125,
+        "rsi_14": 58.94329164640107,
+        "volatility_20d_ann": 60.34698825801961,
         "support_60d": 43018.3359375,
         "resistance_60d": 81267.5859375,
-        "drawdown_from_60d_high": -39.29323566601114,
+        "drawdown_from_60d_high": -38.68127196700022,
         "trend_score": 1.9,
         "trend_signals": [
-          "5日涨幅 +6.31%",
-          "约1个月涨幅 +8.77%",
+          "5日涨幅 +7.38%",
+          "约1个月涨幅 +9.86%",
           "价格在20日均线之上",
           "20日均线低于50日均线"
         ],
         "point_count": 184,
         "last_date": "2026-12-25"
       },
-      "fetch_seconds": 0.06
+      "fetch_seconds": 0.18
     },
     {
       "symbol": "ETH-USD",
@@ -10186,8 +10186,8 @@ window.MARKET_SNAPSHOT = {
       "currency": "USD",
       "exchange": "CCC",
       "display_unit": "",
-      "market_time_utc": "2026-12-25T17:40:16+00:00",
-      "regular_market_price": 1568.449951171875,
+      "market_time_utc": "2026-12-25T22:46:45+00:00",
+      "regular_market_price": 1588.47998046875,
       "points": [
         {
           "date": "2026-06-25",
@@ -11842,40 +11842,40 @@ window.MARKET_SNAPSHOT = {
           "open": 1560.1011962890625,
           "high": 1621.776611328125,
           "low": 1555.71484375,
-          "close": 1568.449951171875,
-          "volume": 10344025088.0
+          "close": 1588.47998046875,
+          "volume": 8968407040.0
         }
       ],
       "indicators": {
-        "latest": 1568.449951171875,
+        "latest": 1588.47998046875,
         "previous": 1559.9957275390625,
-        "change_1d": 8.4542236328125,
-        "return_1d": 0.541938896598726,
-        "return_5d": 1.8369862177685992,
-        "return_1m": 11.052470817998383,
-        "return_3m": -34.211449844094034,
-        "return_6m": 0.23218699649847352,
-        "change_5d_abs": 28.29248046875,
-        "change_1m_abs": 156.099609375,
-        "sma_20": 1474.7192443847657,
-        "sma_50": 1662.3185009765625,
-        "sma_100": 2082.616435546875,
-        "rsi_14": 61.1284103598982,
-        "volatility_20d_ann": 56.79648286189214,
+        "change_1d": 28.4842529296875,
+        "return_1d": 1.8259186500864555,
+        "return_5d": 3.1375044880030734,
+        "return_1m": 12.47067625216789,
+        "return_3m": -33.371291325782906,
+        "return_6m": 1.51221103585637,
+        "change_5d_abs": 48.322509765625,
+        "change_1m_abs": 176.129638671875,
+        "sma_20": 1475.7207458496093,
+        "sma_50": 1662.7191015625,
+        "sma_100": 2082.8167358398437,
+        "rsi_14": 62.52276547478435,
+        "volatility_20d_ann": 56.87310547475756,
         "support_60d": 1327.8858642578125,
         "resistance_60d": 2422.311767578125,
-        "drawdown_from_60d_high": -35.249872779999656,
+        "drawdown_from_60d_high": -34.422975533948566,
         "trend_score": 1.9,
         "trend_signals": [
-          "5日涨幅 +1.84%",
-          "约1个月涨幅 +11.05%",
+          "5日涨幅 +3.14%",
+          "约1个月涨幅 +12.47%",
           "价格在20日均线之上",
           "20日均线低于50日均线"
         ],
         "point_count": 184,
         "last_date": "2026-12-25"
       },
-      "fetch_seconds": 0.1
+      "fetch_seconds": 0.17
     },
     {
       "symbol": "SOL-USD",
@@ -11888,8 +11888,8 @@ window.MARKET_SNAPSHOT = {
       "currency": "USD",
       "exchange": "CCC",
       "display_unit": "",
-      "market_time_utc": "2026-12-25T17:40:20+00:00",
-      "regular_market_price": 60.810001373291016,
+      "market_time_utc": "2026-12-25T22:46:45+00:00",
+      "regular_market_price": 61.31999969482422,
       "points": [
         {
           "date": "2026-06-25",
@@ -13544,40 +13544,40 @@ window.MARKET_SNAPSHOT = {
           "open": 61.25815200805664,
           "high": 62.55230712890625,
           "low": 60.785789489746094,
-          "close": 60.810001373291016,
-          "volume": 2222355200.0
+          "close": 61.31999969482422,
+          "volume": 1939627904.0
         }
       ],
       "indicators": {
-        "latest": 60.810001373291016,
+        "latest": 61.31999969482422,
         "previous": 61.25762939453125,
-        "change_1d": -0.4476280212402344,
-        "return_1d": -0.7307302382814629,
-        "return_5d": 2.2998930730018463,
-        "return_1m": 5.604940100362277,
-        "return_3m": -40.83471166892154,
-        "return_6m": -10.009883628572014,
-        "change_5d_abs": 1.3671226501464844,
-        "change_1m_abs": 3.227466583251953,
-        "sma_20": 58.50485038757324,
-        "sma_50": 67.78426567077636,
-        "sma_100": 88.08495601654053,
-        "rsi_14": 59.55024118430321,
-        "volatility_20d_ann": 57.353212945321545,
+        "change_1d": 0.06237030029296875,
+        "return_1d": 0.10181637929747023,
+        "return_5d": 3.1578567727555518,
+        "return_1m": 6.490622405583446,
+        "return_3m": -40.33850714564503,
+        "return_6m": -9.2551589571767,
+        "change_5d_abs": 1.8771209716796875,
+        "change_1m_abs": 3.7374649047851562,
+        "sma_20": 58.530350303649904,
+        "sma_50": 67.79446563720703,
+        "sma_100": 88.09005599975586,
+        "rsi_14": 61.15965362471185,
+        "volatility_20d_ann": 57.20646705537526,
         "support_60d": 54.15407180786133,
         "resistance_60d": 102.3074951171875,
-        "drawdown_from_60d_high": -40.561538229787985,
+        "drawdown_from_60d_high": -40.06304266897983,
         "trend_score": 1.9,
         "trend_signals": [
-          "5日涨幅 +2.30%",
-          "约1个月涨幅 +5.60%",
+          "5日涨幅 +3.16%",
+          "约1个月涨幅 +6.49%",
           "价格在20日均线之上",
           "20日均线低于50日均线"
         ],
         "point_count": 184,
         "last_date": "2026-12-25"
       },
-      "fetch_seconds": 0.07
+      "fetch_seconds": 0.17
     },
     {
       "symbol": "GC=F",
@@ -14774,7 +14774,7 @@ window.MARKET_SNAPSHOT = {
         "point_count": 128,
         "last_date": "2026-12-24"
       },
-      "fetch_seconds": 0.06
+      "fetch_seconds": 0.14
     },
     {
       "symbol": "GLD",
@@ -15971,7 +15971,7 @@ window.MARKET_SNAPSHOT = {
         "point_count": 128,
         "last_date": "2026-12-24"
       },
-      "fetch_seconds": 0.07
+      "fetch_seconds": 0.17
     },
     {
       "symbol": "SI=F",
@@ -17169,7 +17169,7 @@ window.MARKET_SNAPSHOT = {
         "point_count": 128,
         "last_date": "2026-12-24"
       },
-      "fetch_seconds": 0.07
+      "fetch_seconds": 0.18
     },
     {
       "symbol": "CL=F",
@@ -18365,7 +18365,7 @@ window.MARKET_SNAPSHOT = {
         "point_count": 128,
         "last_date": "2026-12-24"
       },
-      "fetch_seconds": 0.08
+      "fetch_seconds": 0.14
     },
     {
       "symbol": "DX-Y.NYB",
@@ -19561,7 +19561,7 @@ window.MARKET_SNAPSHOT = {
         "point_count": 128,
         "last_date": "2026-12-24"
       },
-      "fetch_seconds": 0.09
+      "fetch_seconds": 0.17
     },
     {
       "symbol": "^TNX",
@@ -20767,7 +20767,7 @@ window.MARKET_SNAPSHOT = {
         "point_count": 129,
         "last_date": "2026-12-24"
       },
-      "fetch_seconds": 0.06
+      "fetch_seconds": 0.14
     },
     {
       "symbol": "CNY=X",
@@ -20780,8 +20780,8 @@ window.MARKET_SNAPSHOT = {
       "currency": "CNY",
       "exchange": "CCY",
       "display_unit": "",
-      "market_time_utc": "2026-12-25T17:08:45+00:00",
-      "regular_market_price": 6.670199871063232,
+      "market_time_utc": "2026-12-25T21:32:26+00:00",
+      "regular_market_price": 6.671299934387207,
       "points": [
         {
           "date": "2026-06-24",
@@ -21968,29 +21968,29 @@ window.MARKET_SNAPSHOT = {
           "open": 6.669300079345703,
           "high": 6.686600208282471,
           "low": 6.668799877166748,
-          "close": 6.670199871063232,
+          "close": 6.671299934387207,
           "volume": 0.0
         }
       ],
       "indicators": {
-        "latest": 6.670199871063232,
+        "latest": 6.671299934387207,
         "previous": 6.7052001953125,
-        "change_1d": -0.03500032424926758,
-        "return_1d": -0.5219877591982391,
-        "return_5d": -0.5219877591982391,
-        "return_1m": 0.09303476439099789,
-        "return_3m": -0.5975902395299659,
-        "return_6m": -1.7643606990109695,
-        "change_5d_abs": -0.03500032424926758,
-        "change_1m_abs": 0.006199836730957031,
-        "sma_20": 6.6819100856781,
-        "sma_50": 6.675300025939942,
-        "sma_100": 6.695054016113281,
-        "rsi_14": 50.05505998640624,
-        "volatility_20d_ann": 2.479614939434587,
+        "change_1d": -0.03390026092529297,
+        "return_1d": -0.5055816372043886,
+        "return_5d": -0.5055816372043886,
+        "return_1m": 0.10954231718671714,
+        "return_3m": -0.5811965860554213,
+        "return_6m": -1.7481594717627447,
+        "change_5d_abs": -0.03390026092529297,
+        "change_1m_abs": 0.007299900054931641,
+        "sma_20": 6.681965088844299,
+        "sma_50": 6.675322027206421,
+        "sma_100": 6.695065016746521,
+        "rsi_14": 50.670983433429704,
+        "volatility_20d_ann": 2.433647822540357,
         "support_60d": 6.6479997634887695,
         "resistance_60d": 6.710999965667725,
-        "drawdown_from_60d_high": -0.6079584981853348,
+        "drawdown_from_60d_high": -0.5915665546657123,
         "trend_score": -0.1,
         "trend_signals": [
           "价格在20日均线之下",
@@ -21999,7 +21999,7 @@ window.MARKET_SNAPSHOT = {
         "point_count": 132,
         "last_date": "2026-12-25"
       },
-      "fetch_seconds": 0.06
+      "fetch_seconds": 0.22
     }
   ],
   "news": [
@@ -22009,16 +22009,16 @@ window.MARKET_SNAPSHOT = {
       "status": "ok",
       "source": "Google News RSS",
       "source_url": "https://news.google.com/rss/search?q=Federal+Reserve+inflation+interest+rates+dollar+Treasury+yields+global+markets&hl=en-US&gl=US&ceid=US%3Aen",
-      "sentiment_average": -0.3,
+      "sentiment_average": -0.2,
       "article_count": 10,
       "articles": [
         {
-          "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
-          "published_utc": "2026-12-23T22:00:38+00:00",
+          "title": "Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSTV0bERUNHV5QVIxUUswY01oa2dLVGxHSlVUUHR5VXgzRGZLRTJhbERqM0tCSVJrWjVTY2ZnWXRJZW10UUlyVW1DY1M3M0ZwcmpfNWFZUGlvNU0yMVpTeDV1YmVtQWFCODYyd3pEN2dTdHFVVE13UzZHZi10QTlTaU9rYw?oc=5",
+          "published_utc": "2026-12-24T20:36:53+00:00",
           "source": "Reuters",
           "source_url": "https://www.reuters.com",
-          "sentiment": -1
+          "sentiment": 2
         },
         {
           "title": "10-year Treasury yield rises to 5.02% as inflation remains elevated - CNBC",
@@ -22026,6 +22026,14 @@ window.MARKET_SNAPSHOT = {
           "published_utc": "2026-12-23T10:06:04+00:00",
           "source": "CNBC",
           "source_url": "https://www.cnbc.com",
+          "sentiment": 0
+        },
+        {
+          "title": "Treasury, European Bond Yields Climb After U.S. PCE Data - WSJ",
+          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTHJfODJ2TDBuaDdZeXB0T0VSWDNyQmNQeHJlTmU5b2o3S2cyZk8wR2Y3ZVN3bElCYUpta0pKbm4yQWM5dVpRZ1ZRUjQ1RGdTVzFRV0pBbVJjN2FSOEZtZ3NXTjFOSHhWLXc1UUtxbFZza1VWaTduU2xseDJlVjRKYkIycTJIZTFZTGo1ODZrMnRXVG5kNWxnT0E2WFl1Y284UVV3OVZzVUJabmJ0WlVBNGV3?oc=5",
+          "published_utc": "2026-12-23T15:03:00+00:00",
+          "source": "WSJ",
+          "source_url": "https://www.wsj.com",
           "sentiment": 0
         },
         {
@@ -22037,20 +22045,12 @@ window.MARKET_SNAPSHOT = {
           "sentiment": -1
         },
         {
-          "title": "Donald Trump Just Told the Fed, \"There Is No Inflation,\" but Economists Have Linked 2 of the 3 Biggest Inflation Drivers to the President - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMilgFBVV95cUxPTEFfcTd2Nk1nTlJITHRCS01lWk4zVEo5b0JVOXJMcll6T3MxNjRDc3RHU2c5cFQ2NzJ6WDg1LXZIZ3dzTGlHZ2VfaWIyNG1HT0Z0SHJjRGFiV2poY1ZwQ1ljSzMtUVBtZUJ3VWxOOVBGTmI2cjhGS1h5SG9oNDN2V0dVMXNXdE9mdXdCMmFiR3dJMFhCcEE?oc=5",
-          "published_utc": "2026-12-25T09:26:02+00:00",
+          "title": "Fed’s preferred inflation gauge hits 3-year high: ‘Doesn’t appear to be improving’ - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxQTWdrWm5YamRnS1B4Mkh4emo1RkZiTVc2QmpTUURrSGtMaGZNNDhNU2U0Z2hqLWk2dFJRTTZTZlhGR0NvUjNsblJNaTdkQ0xjT0pPSkR0ZnNfcjRESGxiQnFaMFNKdDExcC14b3FhdUppZjZKenA3NURiQ3hSUWUzeUsyMU01dFp4cHp5bVd2QlpQRllpNk42SGxzWElaTFdx?oc=5",
+          "published_utc": "2026-12-23T15:42:47+00:00",
           "source": "Yahoo Finance",
           "source_url": "https://finance.yahoo.com",
           "sentiment": -1
-        },
-        {
-          "title": "Treasury, European Bond Yields Climb After U.S. PCE Data - WSJ",
-          "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOTHJfODJ2TDBuaDdZeXB0T0VSWDNyQmNQeHJlTmU5b2o3S2cyZk8wR2Y3ZVN3bElCYUpta0pKbm4yQWM5dVpRZ1ZRUjQ1RGdTVzFRV0pBbVJjN2FSOEZtZ3NXTjFOSHhWLXc1UUtxbFZza1VWaTduU2xseDJlVjRKYkIycTJIZTFZTGo1ODZrMnRXVG5kNWxnT0E2WFl1Y284UVV3OVZzVUJabmJ0WlVBNGV3?oc=5",
-          "published_utc": "2026-12-23T15:03:00+00:00",
-          "source": "WSJ",
-          "source_url": "https://www.wsj.com",
-          "sentiment": 0
         },
         {
           "title": "Federal Reserve gets set for a bumpy 2027 - mpamag.com",
@@ -22061,11 +22061,11 @@ window.MARKET_SNAPSHOT = {
           "sentiment": 0
         },
         {
-          "title": "Euro finds small relief ahead of this week's US inflation print - Kitco",
-          "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOOExXSEczS0xfeEtYZE1KUW80WTMydDVfTnpiSXVxbmF5cmVLQU5fRkJEQlJuZVplQ244TFFGY2VPZ2tXRG5kZGJUMnlaN1p4d0V6bG54N0tRcXBPc0hKV0pHX01wbEhzWWpoalU3WkEtTURpZTl5RDJoVWZ2QmdIUlhZQTkwekU4WWw3RGJmVkJpX0YxNDV3czF6eDQzVHdyU3BwcXZwQzM?oc=5",
-          "published_utc": "2026-12-22T13:38:28+00:00",
-          "source": "Kitco",
-          "source_url": "https://www.kitco.com",
+          "title": "Benchmark Treasury yield steady above 5% ahead of inflation update - MarketWatch",
+          "link": "https://news.google.com/rss/articles/CBMiugJBVV95cUxNaEdEdlRWdHJLeWt2dm9zeVRGUVBkNUwxZWhYQk1tT1dNWFpDVmhwYVVSd04zMTNMYXdiR01XZWVoTmxSTDhuSWFEajdZNEZMQ24zWDZBemwtak9QWmRHZWZYbVZycWdxa2Nud20tZVJwMDZrRjlHRFpPSS0yeXc5VnRfUXdtSzFzWUFiVlFnMWRtSWZEMkpmcDlzQl9BSmR1ejJmM0FOLWxoUl9DajFZbGZ4SDZ1VXlqdXYyVXNkd0dmZWg2OWI2ZHl4UjdIZFpDU3VfVEpnSjJSeUVLaVQ1eHJCRkdIV3lwNDNnSFdfcTZJdFUxOFl0ODBNX0hHTnpyZGhNb19ORW8tWjJjQ292OGtHRDhfR1FmR2lGMk4wYy1kRmd3eGc1UE5zSUx3eEpvUTE0c2VHQVNxZw?oc=5",
+          "published_utc": "2026-12-23T10:00:00+00:00",
+          "source": "MarketWatch",
+          "source_url": "https://www.marketwatch.com",
           "sentiment": -1
         },
         {
@@ -22077,12 +22077,12 @@ window.MARKET_SNAPSHOT = {
           "sentiment": -1
         },
         {
-          "title": "Dollar gains as inflation, growth data back Fed hike bets - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPWlZzZGxpOENaekJiaExsSTJXMDJHclFyYy10UHR5WDRpMTgtb2pobGcwTmFRSGU0aThZOV9EVlJlS3FNa0ZXd1prSnlRZDk2VzY4SWlXRVlydXI5Yi01WTNGN0JZS2ZLYjBzcEpkT3RLeGZrY291eEdObXVOT3llVllqZlpMeHc3WU5QZkhVQW1VdTFlOGg0d2xJVWtKbVQ1YzVQXzJsZjdUZkE?oc=5",
-          "published_utc": "2026-12-23T08:22:59+00:00",
+          "title": "Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters",
+          "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNVDRRWHVwVV9YWWJHc1FpQ0JiMWx2M1hSS2xIbkc5dVdqaDYzeGc4XzRMUVozMTBpZWdGc0E3TWVCdEtzSkpNZ3VDNTJBandZZzNPOC0zanc5MVNkc3VGZFI0aTdELU9TVTNreE5vVUY0MUZzWnNIMjI1SHRFcEwtdEc1a0FZYjVnb05RMnhaS3g3R2c5?oc=5",
+          "published_utc": "2026-12-23T22:00:38+00:00",
           "source": "Reuters",
           "source_url": "https://www.reuters.com",
-          "sentiment": 1
+          "sentiment": -1
         },
         {
           "title": "Dollar may wrong-foot bears again in 2027, investors say - Reuters",
@@ -22093,7 +22093,7 @@ window.MARKET_SNAPSHOT = {
           "sentiment": 1
         }
       ],
-      "fetch_seconds": 0.56
+      "fetch_seconds": 0.76
     },
     {
       "name": "美股",
@@ -22101,7 +22101,7 @@ window.MARKET_SNAPSHOT = {
       "status": "ok",
       "source": "Google News RSS",
       "source_url": "https://news.google.com/rss/search?q=US+stocks+S%26P+500+Nasdaq+earnings+Federal+Reserve+market+outlook&hl=en-US&gl=US&ceid=US%3Aen",
-      "sentiment_average": 0.2,
+      "sentiment_average": 0.5,
       "article_count": 10,
       "articles": [
         {
@@ -22169,23 +22169,23 @@ window.MARKET_SNAPSHOT = {
           "sentiment": 0
         },
         {
-          "title": "Jim Cramer on 4 Stocks to Buy and 1 to Avoid After the Fed Hike - Yahoo Finance",
-          "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxNdTZDbU5QMmFzaE1NMXc3OUJqNkdtZHRTdHdERHZxbEp5M0x4RFFDMnFEM2pkTGVla0N3ekZjczlodXRTcnBsb1dEU1EtTVpFU0FqODEzSDlxWTZFaThWa1NRMmZQV1FWX0pKaE1Db2x0c19rcFo1UWNkYzRqVGdyNkdUaHN2cnE1emllNkZpVkVBZw?oc=5",
-          "published_utc": "2026-12-23T15:14:58+00:00",
+          "title": "S&P 500 Gains For Second Straight Week As Investors Brace For Year-End Rally — SPCX, MRNA, ANT, BE, VKTX In Focus - Yahoo Finance",
+          "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQRFFIUFhyQ3RRUnpkbTNIYWNYMDlMbEVKZDF3UUxkdVJ2MHBRakdtMnVlQlBxaU9obmhLb2hVNFdMaGdwdTFDbDR6NlRLOU9wR1Z6b1oyVzk5eHBCZFAtTzgwbTRxbFUwNkNlMGp6c0phQ3RLcjdUd0tTSGNnTHlOSTF0MFVFSzgxWXBVa0o2eWpiSHNGbHJR?oc=5",
+          "published_utc": "2026-12-24T23:48:01+00:00",
           "source": "Yahoo Finance",
           "source_url": "https://finance.yahoo.com",
-          "sentiment": 0
+          "sentiment": 3
         },
         {
-          "title": "Stock Market News From Dec. 23, 2026: Dow, S&P 500, Nasdaq Rise Ahead of Christmas - Barron's",
-          "link": "https://news.google.com/rss/articles/CBMidkFVX3lxTE05WkVjaU1uOXE5ZXlncmlzSkh6YzhKQVlTemlWVENJdDYzd3loNkhFbWc4WmYxd2Y2bFJPNUhtX3dCbHdoMHU3RWF3VVlZRW8tZk85RnJiWVcwU0p5eVZpMkN5QkhlSWNrQmhhSzRINnMxWDN0U2c?oc=5",
-          "published_utc": "2026-12-23T23:29:00+00:00",
-          "source": "Barron's",
-          "source_url": "https://www.barrons.com",
+          "title": "Stocks Rode an Earnings Boom in 2026. What’s Next? - Morningstar",
+          "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxOVDBFTVVrdG9IZ1d3WjJSRjB2X2RTOUpfSzhBVzBrN3o3REo0TXFkdmQxWTgzbWF1YXJVU3BuNXFCMUFwNHU2R0hkT09iYUNnR0psbC1SVFIxRXp0UWVEOVZYcTkzUFZNWVFxWjNaNzM2RC15dTdVeWd5VDZKNzVpckhQWnE1M00?oc=5",
+          "published_utc": "2026-12-22T16:28:38+00:00",
+          "source": "Morningstar",
+          "source_url": "https://www.morningstar.com",
           "sentiment": 0
         }
       ],
-      "fetch_seconds": 0.52
+      "fetch_seconds": 0.74
     },
     {
       "name": "A股/中国",
@@ -22193,7 +22193,7 @@ window.MARKET_SNAPSHOT = {
       "status": "ok",
       "source": "Google News RSS",
       "source_url": "https://news.google.com/rss/search?q=China+A+shares+stimulus+property+yuan+economy+market&hl=en-US&gl=US&ceid=US%3Aen",
-      "sentiment_average": 0.7,
+      "sentiment_average": 0.8,
       "article_count": 10,
       "articles": [
         {
@@ -22226,6 +22226,14 @@ window.MARKET_SNAPSHOT = {
           "published_utc": "2026-12-01T08:00:00+00:00",
           "source": "The Economic Times",
           "source_url": "https://m.economictimes.com",
+          "sentiment": 1
+        },
+        {
+          "title": "China launches 'mini stimulus' targeting affordable homes, infrastructure - Nikkei Asia",
+          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPaXVKdEUzd1p0N3lKSHozT1JKR2ZubjduTnJzU1JpMWhaSndiOHlSSlNYYkhRSXhKdmlpbkdkcGxRbVpXNE5aUmdfZ2QxNFo3bDFydzRFWjF1RENYUC0za0JWZThKTktXRjVaOXNsemd4SFZsWEd2dHdZaXlkOTVXdk5zcDVSUS1BOGtZZ3oyc2E0bHFZYWdWMmNNTExvc3pDWkdvREViYVY5Y0tFdDBYbFBraUdpZnB0SUE5d2dJYURZTGc4MUVjLQ?oc=5",
+          "published_utc": "2026-09-29T07:00:00+00:00",
+          "source": "Nikkei Asia",
+          "source_url": "https://asia.nikkei.com",
           "sentiment": 1
         },
         {
@@ -22267,17 +22275,9 @@ window.MARKET_SNAPSHOT = {
           "source": "Reuters",
           "source_url": "https://www.reuters.com",
           "sentiment": 1
-        },
-        {
-          "title": "China’s Property Rebalancing: The Long Road to a New Development Model - Asia Society",
-          "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQTVRaN3dMYndpdXRvbjd2aHlQSk9DOGpxbldveEljcHpLOXZPdDFRTWFTYklGaGpRX2pmd05aa0IzNWU2X210NEJYTWtpZEhYbERMMTdiWnlJY25tcWZ1ZHJKWEZuTW5aNWRWS1N4OGlxLUx0VEFjWnJiS2ZHWXRJeHo4eERiMmJybVIyWUo2VVBPOTU2RmZOc3ppRjhsUzB5aUE?oc=5",
-          "published_utc": "2026-05-14T07:00:00+00:00",
-          "source": "Asia Society",
-          "source_url": "https://asiasociety.org",
-          "sentiment": 0
         }
       ],
-      "fetch_seconds": 0.48
+      "fetch_seconds": 0.75
     },
     {
       "name": "虚拟货币",
@@ -22353,23 +22353,23 @@ window.MARKET_SNAPSHOT = {
           "sentiment": -1
         },
         {
-          "title": "Crypto Market 2025: Year-End Review & Expert Insights - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQXN2eFFGM1pyOE1MYmU1bm9PYkVmZ1Y1cGNiY1JXN2ZPN1RLcWJOWTI1aTM5aEhxZDBxaXZERlZpYTFYeW1WbGFvUWZneVl0czR2OUxYSXZVaUNoU1NOY3BoR2JwdHNpZzNwUXNxVW5RM0JFUnZYN1BOWHZyVTBrcFRhakM5bVpnN1JxTlFGaC1faTZtMjhReE5WSEV3VGhHZy0wWlo1anZveXRJcHBtcg?oc=5",
-          "published_utc": "2026-01-04T08:00:00+00:00",
-          "source": "TradingView",
-          "source_url": "https://www.tradingview.com",
-          "sentiment": 0
-        },
-        {
           "title": "Thailand Establishes Regulatory Framework for Domestic Crypto ETFs - Lexology",
           "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxQaEhnQk1FMGVBaGVsTWtZZGJUYTZzTXRQNXFsSFdjMzRESFJPVFJNN1Zib0VvRnY0NUdwbTZ4bzJWVTVFeEF0N2JPeFNDTUhWTTVnXzRvYVFZS1ZWSnc2aUR1b0RJbWdKLW9YajROd0w3S0VYU0hNMlVpOFVlVDFDZTZlSHFlSDRKQlZz?oc=5",
           "published_utc": "2026-11-02T08:00:00+00:00",
           "source": "Lexology",
           "source_url": "https://www.lexology.com",
           "sentiment": 0
+        },
+        {
+          "title": "Crypto Market 2025: Year-End Review & Expert Insights - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOQXN2eFFGM1pyOE1MYmU1bm9PYkVmZ1Y1cGNiY1JXN2ZPN1RLcWJOWTI1aTM5aEhxZDBxaXZERlZpYTFYeW1WbGFvUWZneVl0czR2OUxYSXZVaUNoU1NOY3BoR2JwdHNpZzNwUXNxVW5RM0JFUnZYN1BOWHZyVTBrcFRhakM5bVpnN1JxTlFGaC1faTZtMjhReE5WSEV3VGhHZy0wWlo1anZveXRJcHBtcg?oc=5",
+          "published_utc": "2026-01-04T08:00:00+00:00",
+          "source": "TradingView",
+          "source_url": "https://www.tradingview.com",
+          "sentiment": 0
         }
       ],
-      "fetch_seconds": 0.42
+      "fetch_seconds": 0.73
     },
     {
       "name": "黄金/贵金属",
@@ -22377,9 +22377,81 @@ window.MARKET_SNAPSHOT = {
       "status": "ok",
       "source": "Google News RSS",
       "source_url": "https://news.google.com/rss/search?q=gold+price+dollar+Treasury+yields+inflation+geopolitics+central+banks&hl=en-US&gl=US&ceid=US%3Aen",
-      "sentiment_average": -0.8,
+      "sentiment_average": -0.6,
       "article_count": 10,
       "articles": [
+        {
+          "title": "Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com",
+          "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPVWhNNkdXeHh1a1V4UU9XTHE4aThLazFwUm9hOXBkdWdSNEJkMEgxd1VyYXlKUjVfLTNBeGNnOGNPZmxDX0NkRlVYVmhuS2lyU1pSeW0xUkNZNnZoUDZzSVA2emdyeHdwWXY5ekd5WU9ORFZ5SXk3UU96TndwMDdsbTBkNXdvMmR2czYyQ0pVbEF0Mmc3RWgwcVg5ZmtaQ3NCZzlBdUJTZjJtX2dnSkt6cnMxeF8?oc=5",
+          "published_utc": "2026-12-24T18:56:41+00:00",
+          "source": "Bloomberg.com",
+          "source_url": "https://www.bloomberg.com",
+          "sentiment": 0
+        },
+        {
+          "title": "Gold heads for third straight weekly loss on Fed rate hike concerns - CNBC",
+          "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPT1Q5MHIycmMtdDdYcWY5RVNBNlhMWmlRWWdDMmZ4UW5YMVlNc3FoWnZCVjVUajFuWm0yQml0MWFxRWtZQWZSWXVDejh4S1B1QV9rTGtDa3VRdHVHVWV2WHFDdloxaFhkSzRuMDRXT1pralVCekVQREQwWUU3bGxlbl9n0gGHAUFVX3lxTFBUVWEtb01HaTVoOFhaeTZjSHlHUjRhcFNtbGVIWUgyeENqc3JnVjNEOGdzWDlZYzFldEEyckRweEViMXMxOUY5RGtFc090SG9uRzdXVWoxUXc5emZiaFlWTWpsT2N4ZW5tVXd3cDRuZ19zbzUzTXVVY05zWlF1MDZLTk9TZUVQSQ?oc=5",
+          "published_utc": "2026-12-24T04:29:00+00:00",
+          "source": "CNBC",
+          "source_url": "https://www.cnbc.com",
+          "sentiment": 0
+        },
+        {
+          "title": "Gold prices rise as dollar retreats, investors assess U.S. inflation outlook By Investing.com - Investing.com",
+          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxOS29tclNmQnNlaHNzR1lDMEtuWVR3LWcyTi1jU2RyM3RsSExuV2JfTEpZVDhQcFFmSkdxUWRlWVFmX25EbV91aVVSTF9JTzAwWFpUNS1lSWw1UVMzWHdSOExFMFhBcTdfVG9BeFg2aFFLRFhpQWZoWjdPb0FITmtTOHU1VENhZWZLb1k2U21jNkNUYmJ3SHAwUkxSWVlXQjRPWUV0SlppTlRZSHdHR3ZldnptUEMtU3lWWXB1OW03OGRaQ3J6TkVWcl9HaS1kLXc?oc=5",
+          "published_utc": "2026-12-24T03:40:07+00:00",
+          "source": "Investing.com",
+          "source_url": "https://www.investing.com",
+          "sentiment": -1
+        },
+        {
+          "title": "What to Expect from Gold in 2027 - Morningstar",
+          "link": "https://news.google.com/rss/articles/CBMidEFVX3lxTE1Zb00xZG5fUTNOQjFfRmRQTllJWkI4Y1IyanIwbTBwN05FRmhDLVc2TGJ1UlJtZl9ScFhVT2FadTg4bFlfS0g4QnJvcW4wb3JTNk1SX0FwSXAxV2hiYVFtQnBGaHh6cEM3cVpmQlhTelowZVhL?oc=5",
+          "published_utc": "2026-12-23T08:08:43+00:00",
+          "source": "Morningstar",
+          "source_url": "https://global.morningstar.com",
+          "sentiment": 0
+        },
+        {
+          "title": "All that glitter is still gold: Gold lost lustre in 2026, but China’s betting big on its enduring value to - The Economic Times",
+          "link": "https://news.google.com/rss/articles/CBMipwJBVV95cUxNcXp5UGtKMVlDLTRPUXVyNTdVNVpuVGJCanVtU2poY1RrcHZiZXFJVDREQzlYWUlSb0JDSTJXZ1FMb3ltTzJZQm9BWUhnZXA2LXp6Wk1vRjRnalBtWGZDcDJ2WlhGN1hBbTlsOE9qLUhGQTFNLU5uSWNQMF94S0V0d3FsYUhzVjZJWnJnLWJHQ1NqR0NCeGV5c19fUk43eE9rcUZjVnUwcWdqTFZma3JBcVZtbFVZUFBLd0xvaFpIQW5hWlFiN1FzTmxCVzdyOFNTeDNXQ2dTWGdnVm9QekpvRTZROGZSQk9zTUdvSDFHSFg3V1RVUHJJd296Z2NQNk9UdDk4dFJFM3gyQ2VIRTJkYUM2V1FRY2gzYjBnX0RuSTIzMlQxYVBJ0gGsAkFVX3lxTE9KR2hQel83TE0xVWxmNkpFTlJtQVNmdTd5M1M3QnJGZ3ZZTTd1ekhlUFZhUG5TS0hVczRZbFVnWktWYkJtcjQ3YjN5aV9zTXd6MEVscnR4NGM5WGFzcDVVazVaS2RMc3RnZ3c0Q1FpanA3VTZMZ2lkSGVnUHdla28wSjNuMkxhbmdzMFpZT1h5Z2h1N3o4SVFSR1dJeWJCWi01QzA3ejNNVGhveUxQaTBId2paUk05WFRiUThVQ19NZ0k1dXl2d3I2YXZ2ZzBFdzUxdE1wak9XZXJxay11RzN4QUpNV016ZHhUWHhJdEk0VzR5b2F0UENXejZDLXVwdjdRbzdzMnlTWmdTdVc2aGxjbFJWamoweEIxY0NEMFhsdUJ6Q0FuOEFJYzlYaw?oc=5",
+          "published_utc": "2026-12-25T17:03:35+00:00",
+          "source": "The Economic Times",
+          "source_url": "https://m.economictimes.com",
+          "sentiment": 0
+        },
+        {
+          "title": "Gold holds steady ahead of key US inflation data - Kitco",
+          "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxQYkRiR0VMbk0yYktHV1BrTi1FZm9UaVpDcnBtNDNDUkFMTVlYdkFwcF9YaE9fdm5kSlY5Yk4xdXJuOUk5VFR4cVpfNndPa1lsTkx5akNFZHBIQmlEQldoOV9GRlVTM1hNTmFPZzB2aVBZenRsTnR4S1F2bmM2RU5ESlFqUXJsLWdlUmVMTFAxSzNDdGRHQmhjbHJwRWM?oc=5",
+          "published_utc": "2026-12-23T12:56:51+00:00",
+          "source": "Kitco",
+          "source_url": "https://www.kitco.com",
+          "sentiment": -1
+        },
+        {
+          "title": "Gold Investors Face an Unexpected Inflation Twist - TradingView",
+          "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQX3N5azB4RWxtMGhOVi1ROGhfVFRLWnhoSGJreVRZWTUzRGV4WV9EWEdyNElJTEp6VWl4MFNGWEJGUXN5OUVQTXdudzUtTVlDZjdmZjhrVWhHeVphZFE5cTg0UXN6RXVrLTZoYmd0Uk1xV0M4Q1diT3FJb0JkcEcxUllhU21JQlVscDRxUmxpRVRzLU5VdEY4NjBXaVZ6N21KN3BPakRNOVBaYW02LXc?oc=5",
+          "published_utc": "2026-12-23T14:21:34+00:00",
+          "source": "TradingView",
+          "source_url": "https://www.tradingview.com",
+          "sentiment": -1
+        },
+        {
+          "title": "Gold price falls as US rate-hike bets persist despite soft inflation data - Mining.com",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxQSWVtLV9McUhvTGxSc2xiSWoteTJoOU1UZEE5Qmttb2hNTlh0SEFLdVV1Q3pEWHl5ZjZmN01Va1Q0UUpTNkI4SGhDSkZvNkkyYUI4V19qZ25jbC1Qd2xqcFpqVE5aY3l3Sksxa0hlZGkyYWF2UmZaSmROa0VzZVo0ZFFoTFJpNkVTUUFlRXctbHFkWVUwTHgzY29yUlZKeTQ0V2lj?oc=5",
+          "published_utc": "2026-12-24T05:04:47+00:00",
+          "source": "Mining.com",
+          "source_url": "https://www.mining.com",
+          "sentiment": -3
+        },
+        {
+          "title": "Gold Forecast: Fade Rallies as Real Yields Remain Positive - FXEmpire",
+          "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxOci1faUpGUDV3cURlTmlFX05uaXZUSWg2OWhRMGpLSXdnLWNKVXUtMWR6YmZzemVlcm1PU1c3c19xVzJSRDQ2c3FNM1VhTkRyUWdRQmJpNnFZMEY1dnBNeGdjQXRiTlFSVkd1T1pfUGUzcnNNOTBuVHZkbkdicDEyMU9SblpvWDN2N0NqRkdoYmZnN2ZZazNHb3dWMXI1dHh2dmdPSTZXSklRZlYt?oc=5",
+          "published_utc": "2026-12-24T13:58:49+00:00",
+          "source": "FXEmpire",
+          "source_url": "https://www.fxempire.com",
+          "sentiment": 0
+        },
         {
           "title": "Gold Outlook 2027: Navigating the bends - World Gold Council",
           "link": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE5Pay1CTDItcVd3djlUWVFVclVYNUVRSkhNeko1QXdvVW8wYkdWd3BGUG1lVjFLcXFQQ0tEdVJGTDluMWpCQlRYRThpamlqdFBYazZUaXhuX2xLSS02MWtiN0h5eElsUQ?oc=5",
@@ -22387,81 +22459,9 @@ window.MARKET_SNAPSHOT = {
           "source": "World Gold Council",
           "source_url": "https://www.gold.org",
           "sentiment": 0
-        },
-        {
-          "title": "Gold loses lustre but bullish outlook remains untarnished - Reuters",
-          "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOaFFLeHY1WEREa1J0cXN1YjRIWnNBLUEzWHZ1QUlSWHlSRFhwTC1DeWR3bmJzQjFxdHpsYkpmWnNnM0hMVUxwWVhXWW5ZcmItZXVXTVhaajdSSmRvcjRHeG1SbmthbDkzWmgyQTVobmVTQnBITTdYbGRKQ0pPZW13SllGVVFuY2NCYjVwQ0FZZXo5NHIwYkxTbXFVLXdKcmgwbG1UTFB5Y3lxWU0?oc=5",
-          "published_utc": "2026-11-30T08:00:00+00:00",
-          "source": "Reuters",
-          "source_url": "https://www.reuters.com",
-          "sentiment": 1
-        },
-        {
-          "title": "Central bank gold reserves: sanctions risk and the dollar | CEO Magazine Poland - CEO Magazyn",
-          "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE0zVzhSSDVuNWhqUHhaeVhLckNIb3N2bm80eEtZSTAwODQ5X3V4Nm9nczVuZ2JXX2hjaTNrRlZ5QV9LbDg3bVczblFpLXh2Rk55dHB1cWV2NkloNEZsXy1nZmtadkRhT3VOenNhbnN0UGhpSnVWY08wMVFIZnk?oc=5",
-          "published_utc": "2026-12-19T18:40:31+00:00",
-          "source": "CEO Magazyn",
-          "source_url": "https://ceo.com.pl",
-          "sentiment": -2
-        },
-        {
-          "title": "Gold prices in 2027 may swing 15% lower or rise 20%, says World Gold Council - The Financial Express",
-          "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxNMTRISHYzQkJZbEdlQWx3ck4xU1V4NlgydzA0Z0VPSjg0dU1JUUJsdHoyOUhCLTlha2xSbS1UZ2FsQTNQbEFaZzA0QnRQTEk2MVdyTTcwZXhUSDBvQm0wcHV1b1ZMVi1ITUZWVlB4MzJ5Znh6ekhZRms5blZRd05HcWJEZmFlQ1VveDhXN3NBREdmRlVPVVpueWVzTUpEMk1RLWR1VTZPeDNSQmpLMkh2YU5aZklOZGNiODY1cW5WaFo3NlVjbnM1ZlpWSdIB0gFBVV95cUxOQ2xxVlBoejFCN2VJQ1NRaWpLeTZMQnRpemVPaVVBaFo3VzVPMUZGdDlHcTI2aUxQR05ReGZmemUyRG9nQWwtdWJ4WFJabFNPSGdWdklPMThhdEMwRHFmbWxLOXc1VTV0RWtHcE1YbXZpNmJNNDdpNGw0RG5leDlYZXBvQS1wT3BENlJmNllDd3B3UHFkWVJGNUtDQnZLNDJ6dVU4dUlCTzBPYnhCazdXSWgyZGFxOHRmM2JNNVd3NW1jeHRZZzdCN21HcWp4dGIyaXc?oc=5",
-          "published_utc": "2026-12-22T01:37:00+00:00",
-          "source": "The Financial Express",
-          "source_url": "https://www.financialexpress.com",
-          "sentiment": -1
-        },
-        {
-          "title": "Gold price forecast 2027: How stronger dollar, US Fed rates, geopolitical risks and inflation could shape your returns - Livemint",
-          "link": "https://news.google.com/rss/articles/CBMikAJBVV95cUxQcVRIQ3c0Z3pabXVuVEtTLW10cHR2Q1dvV045Um9sZDREUVNXWHRUMFNLRDVodlVISFRBb0lROTY3bDN3ZkxYaXF1OU5hcm9zbGxZYW94Z3ZzOC1tZDNhMXNsLTdCajBidmRpVFh1eXZQVWJvX3ktMjlRWms2ZHlEWV84bnpzSWdrQjNnM2tFTHRXcUZJSjR0RldoaHkya190SnVxX1FOaVRSMWJJeWRWTDRBdWJXdkxYT2Y2T3ZHQUVOZXhnUzg2SjV1aDhPeUt2X2xscjdwUktRUlRBRlFUQkEwdlhkdzAyYTl4a1Zjb0JGeEdaY1p3dWl1SDA3ZTNjT3poWEprdVdlQmU5eEFNSdIBlgJBVV95cUxPZEgzOENpUGM3enUxVnIyaFBTbE9Yck5DYXRMdU1KN2t3d2lHRFhRUDdJdGVFV2hCSFBLTnN4OThLUzhrZ0JLU2NLTWpqTzFoWlRHYnZpakV2Mjl1WjhDMmhkMkJERnRyTEs2UUw0YW95STRpRWVjY2xwc25NQk1pVG43TElmX2dVRG5xUzBiamsyTTBocnJieHl3TnJQV0JuRExBZFZUMERTYm1qZHlEZVM0dkpsakh4dkc5UW5nUnpMWXNuTGpVbEdoWlBDaGpFTkpsM0wxZHNhNm1mZlcwZzhGLW9lUl90dkY2VXlPVWFkaHFFM3VDeWJaZlpGbHJXQXBFUDlmRlNnb2VTRm96QjNrS1phdw?oc=5",
-          "published_utc": "2026-12-12T08:00:00+00:00",
-          "source": "Livemint",
-          "source_url": "https://www.livemint.com",
-          "sentiment": -3
-        },
-        {
-          "title": "Gold falls 2% as Middle East risks support dollar, keep inflation fears in focus - CNBC",
-          "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxPM1E4TS1OeUx4dHNCdlVaSU5OUlk2ZWVya1czY1RNZGlmd0syam9FVElWdFowRnh6eHdOWV85ZzBfZFF1dFVVV2FSakY5MTBtLU5NVFNPeGt6TlNuTlc2Vkh3Z2VJajBzWFh2Wlkyb0pyVzkyNlZwaXNiRFloSi1zSUhPUmFPQ0daZUU1bWRqVjNSQUt5aUtsT0V1cTk5MEhN0gGmAUFVX3lxTE1raXQ5b2tXZjNyVkdDWDdTSVhxV2NCRmhDOUhOeEFXT2N5VVBGTnRydUtZTkRhN1RqbVB6bDB5NTlhU3hQSzc4cjhtc3h5bzUtdnFueUF3UW9Vd1pQT3QwbEtwNV9WTXZmZUtXVDlUbElVbjFTbWRCWFhmS0EwbTFWTGtmTTcwU2hPU0JRM1ZEU09tTmJxaTNrRWFEdGh1QzFEWlZDdHc?oc=5",
-          "published_utc": "2026-05-03T07:00:00+00:00",
-          "source": "CNBC",
-          "source_url": "https://www.cnbc.com",
-          "sentiment": -3
-        },
-        {
-          "title": "Should you wait until after the September Fed meeting to invest in gold? - CBS News",
-          "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPejMwNkJndHBPcGxydkhVMW9abVhZdjVDNjl3d3BvN0lmYlFGc1d2dWl4VERuYy1pcjlTajYwUFZrTE9wWW5Bb0tXTGZ3clBVZ2YwQklKZXdYVF9BQXRJX3I5MEFsY0xiTWExVXBHb0RBd2k1V3N2MmNPS3NsWnRlRHVRZEpyOVFJVFdrbGw0RkI?oc=5",
-          "published_utc": "2026-09-09T07:00:00+00:00",
-          "source": "CBS News",
-          "source_url": "https://www.cbsnews.com",
-          "sentiment": 0
-        },
-        {
-          "title": "Gold, Geopolitics and Ghana - Business & Financial Times",
-          "link": "https://news.google.com/rss/articles/CBMia0FVX3lxTFB3NGlJaUhRbVNBMUxaTXhoUmRXUWFTWGsyMWRnN21UZ0V1U19hdXQ1aGM1UUUxOHozZW5HRjBCOVBUQk13RjVkVmRqdnoyaEhjNFh0YnhBMnpZaFpRTE91SmxqZ0RES09laGpj?oc=5",
-          "published_utc": "2026-12-22T10:41:37+00:00",
-          "source": "Business & Financial Times",
-          "source_url": "https://thebftonline.com",
-          "sentiment": 0
-        },
-        {
-          "title": "Gold’s road back to $5,589 runs through 5 macro forces for OANDA:XAUUSD by currencynerd - TradingView",
-          "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPUUFOMkpBQXJGUTRnQlZNUUlOSGtvTkhheFdYVkxTRWpseGdnM1ZZTmNUbnBqeC1nbEhPVHB3RmtrU1ZIN0NfS1A3bWxuSUdEbHlBTERHWG95aXFzWlp6MGtjSnhYR3RwLTdxRi1TQWdoQUZva1FYOExyVWdWTTRuM1l0bHBGOWItMmdpaGtKTDNVTWhpekNQdmEtenZiYnZnN3ZyeE9kcw?oc=5",
-          "published_utc": "2026-09-19T07:00:00+00:00",
-          "source": "TradingView",
-          "source_url": "https://www.tradingview.com",
-          "sentiment": 0
-        },
-        {
-          "title": "Gold rally pauses despite geopolitical tensions as investors favor dollar, yields: Experts - Anadolu Ajansı",
-          "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPNEhtNy13SWxJVVhZZTZkTkV1UkNvQjJ2X00wSzc4a1JXRkxVS3hYSjZQZVcyYWdESEtva2ltM0NlMWx1SHFJUW9FQlpkUFk3cFRqR3BaSWVTSXhKUWdmSVBUd2wxSnNQTFJUMFJhSkUtakNjSnF2LTQ0ZkUyeGVkOWR3M1pkM3VQbUc1M0pZUjJwQVdDeExoT1RpMWIwREtHM2xUUl8wM2Q1WHV6SU1IODVEdWpKbFNxWTJJVlJJcG1ESjRmTUE4Qg?oc=5",
-          "published_utc": "2026-03-15T07:00:00+00:00",
-          "source": "Anadolu Ajansı",
-          "source_url": "https://www.aa.com.tr",
-          "sentiment": 0
         }
       ],
-      "fetch_seconds": 0.52
+      "fetch_seconds": 0.76
     },
     {
       "name": "商品",
@@ -22469,9 +22469,33 @@ window.MARKET_SNAPSHOT = {
       "status": "ok",
       "source": "Google News RSS",
       "source_url": "https://news.google.com/rss/search?q=oil+price+OPEC+demand+inflation+commodities+market&hl=en-US&gl=US&ceid=US%3Aen",
-      "sentiment_average": -0.1,
+      "sentiment_average": -0.3,
       "article_count": 10,
       "articles": [
+        {
+          "title": "Oil prices: WTI vs. Brent, drivers and stock impact - Opening Bell Daily",
+          "link": "https://news.google.com/rss/articles/CBMiXkFVX3lxTE8zTTJhaHJNVks5NjB6eU5TdGUwNEZ3SVZZNWU0Ql9VcHdjTm9URmNMeEdUYXM5MnNwNFBjYmV2dFhHTnAzd0hIckdqQkZNempHV2hneXVWOVExVmJPRkE?oc=5",
+          "published_utc": "2026-12-23T08:13:35+00:00",
+          "source": "Opening Bell Daily",
+          "source_url": "https://www.openingbelldailynews.com",
+          "sentiment": 0
+        },
+        {
+          "title": "How long can we \"look through\" the Iran war commodity shock? - Federal Reserve Bank of Minneapolis",
+          "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPamtKN3lGRkFiTFllSWU5bVQ5bm1mU3ZJY2ZxaW04WUw0V1FrbS1CbXdSdElQTWNRbHR4UzBxd0g5M2tzcXFjMm5FNUFDZnRzbGFJbEtyd0Z3MWpfZFBtbXRxUXVLb1VQbG11cVlla0NNa3lEUlZ5NnRpUUdpNEhOMUhMRk9nU3pGTlhoQjl5RVdrdVNaLUhWWG5yaFlpWkdiZ0NJ?oc=5",
+          "published_utc": "2026-05-07T07:00:00+00:00",
+          "source": "Federal Reserve Bank of Minneapolis",
+          "source_url": "https://www.minneapolisfed.org",
+          "sentiment": -1
+        },
+        {
+          "title": "Oil prices in 2026: How are WTI crude and Brent crude performing so far this year? Why does it matter for investors? - Chase Bank",
+          "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNVnFoQVc0XzZERlVDYUU0R0hPNXVXaF9WRmFucDZNTnYzOGlBSWR5d3N3dnVGWVpqaVJFcGtsSjBHeWpySHZULWpIalMzZjVPNkpIbzRGXzQwenNleWdvaUEwUGhNb2l2cDctczFRRzBDdVI4MzdwdUw5ZU44d29HR1JSRzN4MVlGaVA2aHV2ZXNNd3NoMTcxU3R1NndjNVNTblMyRlNIWTNuVFF0cDhYRVZYU0RxNllFaTc4d2ZyOA?oc=5",
+          "published_utc": "2026-10-07T07:00:00+00:00",
+          "source": "Chase Bank",
+          "source_url": "https://www.chase.com",
+          "sentiment": 0
+        },
         {
           "title": "Crude Calculations: Why the Iran War Hasn’t Yet Caused an Oil Shock - Council on Foreign Relations",
           "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNZm5aRFZkUm5oU0tERzVnU0IxZHprYkVDQS1aeklGRkNhS1hxc0hfdUlKbk4wbXRDWkZjNWp6Y1J3cHl5NS1vNEFvX1cwOUNmU0Z0SnRSOXlsMWpYa2xqQ2xGdmVNcXllZ1BiendRUDJuTXRyX3hWYVUyOVZlZWRPRDFTZDkyZ1JUci16NzBrY21hcE1NSDRZdlZB?oc=5",
@@ -22486,14 +22510,6 @@ window.MARKET_SNAPSHOT = {
           "published_utc": "2026-12-15T08:00:00+00:00",
           "source": "Investopedia",
           "source_url": "https://www.investopedia.com",
-          "sentiment": 0
-        },
-        {
-          "title": "Oil prices and the stock market: Do energy prices move markets? - Chase Bank",
-          "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNWXZQSmFjTUctRmZpVjUyc3BzMXhXV3loX1JTcTZrVG1YMTRmaTNzeWMzcmM3RjVCeEFZZWc4SEpyVkJSZkpBSmtuVDYzT01STkwtSnd4NUtXXzg5VlZFXzZkUEFHWDZoRHZfR1I1R1pRbEg5RU80OHV2X1hyX3ZzUzhvcVItc1dzM1hxRjJBdkREY0UzaFhvRlVVdTFMcXh2b05CWkRXRzN3dHdDWTlTT2ItVnFEMFpRODFBX2tfMEltNUVQWFo4WF9CSWZaT2c?oc=5",
-          "published_utc": "2026-07-10T07:00:00+00:00",
-          "source": "Chase Bank",
-          "source_url": "https://www.chase.com",
           "sentiment": 0
         },
         {
@@ -22513,14 +22529,6 @@ window.MARKET_SNAPSHOT = {
           "sentiment": 0
         },
         {
-          "title": "A century and a half of oil supply management: OPEC’s endurance in a changing energy world - World Bank Blogs",
-          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUJyUWZ6eWZYSDF4QTV2NHFLVDVNNGxWTkNuWExselNRUVJuUTRCUWVueEk5TGltcTJvVzlldVlMVlNKQklpbTVpUE5YMTRMUjhRZ3A2aTNHM3VPQzRHZHRKeXE3TW1mNXFoYnpXdzl4aVdrMWczR1FfRVhKR05kVFhUdmFYSFp1SVBqM2MzQlh4Z0h1VXNqeEtBYVZMR0dKb3g1T0dPNzVnLWpLYkFwUg?oc=5",
-          "published_utc": "2026-01-15T08:00:00+00:00",
-          "source": "World Bank Blogs",
-          "source_url": "https://blogs.worldbank.org",
-          "sentiment": 0
-        },
-        {
           "title": "The Underlying Conflicts Surrounding Crude Oil Prices - Moomoo",
           "link": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPU0xRNUNBRl9FNnh3Xy0ybjRYbU93VHFpMFptbnNoVlNUOVhXbUp3WFJ2TlNWd0tuZElkVF95V09UNXllTjVGQWVLVmlEOFZmRXlQcmtyMHpEMWg3U3U3VUNmcmRveGU5Q1I5THNINnJIOS14b0phZWpxOFRNNHU3UzNjTkl1aHQ1YlRmaFNn?oc=5",
           "published_utc": "2026-07-09T07:00:00+00:00",
@@ -22529,12 +22537,12 @@ window.MARKET_SNAPSHOT = {
           "sentiment": 0
         },
         {
-          "title": "Oil price today: OPEC cuts 2026 demand growth view as Saudi output falls - Invezz",
-          "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSmsxM0Zzc08xQXNfYmxaN2hNMWpVaHVNejdhc01wdzBMRmtUU0hzSkV3djVYTXM1VjE3aXFwOUduNHN1NFFqaThKX0dRRTYxY3RMakJzUnQ1UFhFZHRSXzU0V3oxQkZId3FZWUp4ZVpNNlNXTV92UnR0b2toVWJON21RR1FTZHFnaDNsTnNIdDhocUxQeXFwQlRERFFndHVoRy1yVHFOWUFobWxiQktN?oc=5",
-          "published_utc": "2026-12-14T15:09:47+00:00",
-          "source": "Invezz",
-          "source_url": "https://invezz.com",
-          "sentiment": 1
+          "title": "A century and a half of oil supply management: OPEC’s endurance in a changing energy world - World Bank Blogs",
+          "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPbUJyUWZ6eWZYSDF4QTV2NHFLVDVNNGxWTkNuWExselNRUVJuUTRCUWVueEk5TGltcTJvVzlldVlMVlNKQklpbTVpUE5YMTRMUjhRZ3A2aTNHM3VPQzRHZHRKeXE3TW1mNXFoYnpXdzl4aVdrMWczR1FfRVhKR05kVFhUdmFYSFp1SVBqM2MzQlh4Z0h1VXNqeEtBYVZMR0dKb3g1T0dPNzVnLWpLYkFwUg?oc=5",
+          "published_utc": "2026-01-15T08:00:00+00:00",
+          "source": "World Bank Blogs",
+          "source_url": "https://blogs.worldbank.org",
+          "sentiment": 0
         },
         {
           "title": "Lessons from the destabilization of inflation in the 1970s - Federal Reserve Bank of Dallas",
@@ -22543,17 +22551,9 @@ window.MARKET_SNAPSHOT = {
           "source": "Federal Reserve Bank of Dallas",
           "source_url": "https://www.dallasfed.org",
           "sentiment": -1
-        },
-        {
-          "title": "The Commodities Feed: Persian Gulf disruptions hitting upstream oil production - ING THINK Economic and financial analysis | ING THINK",
-          "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQLVVZc2xRYUpHbnhTQ1B2YWlnNHBfM3ZpSXVqZ21HcFBGdm9sN25ZWVVEb3dfUGJ3aFR1cUJ3Y3JXOVQwaGFOV3g4TU5MTWdIbmFZUnA5MmVEN2dVdDB6SWxQM2VnWjliZlh2NnVZZnR6M2VzWWJRR00tMjVFaTFpWWo4WVlqY0I2SmhXaUt3R1FQZTMxdWx2clM4bksyM0lJbnJNeUJRTmUtSzRyNDNIM0FxdmVOSUhWaHRyV1JyVEg?oc=5",
-          "published_utc": "2026-03-03T08:00:00+00:00",
-          "source": "ING THINK Economic and financial analysis | ING THINK",
-          "source_url": "https://think.ing.com",
-          "sentiment": 0
         }
       ],
-      "fetch_seconds": 0.45
+      "fetch_seconds": 0.75
     }
   ],
   "outlook": {
@@ -22563,24 +22563,24 @@ window.MARKET_SNAPSHOT = {
       "tnx": 5.0279998779296875,
       "tnx_5d_abs": 0.05699968338012695,
       "vix": 14.819999694824219,
-      "cny_5d": -0.5219877591982391,
+      "cny_5d": -0.5055816372043886,
       "spx_5d": 3.2561219873995073,
-      "btc_5d": 6.310763786592943,
+      "btc_5d": 7.382445484098521,
       "risk_regime": "风险偏好较强",
       "notes": [
         "美元指数5日 +0.01%",
         "美国10年期收益率 5.03%，5日变化 +0.06 个百分点",
         "VIX 14.82",
-        "美元/人民币5日 -0.52%"
+        "美元/人民币5日 -0.51%"
       ]
     },
     "assets": {
       "^GSPC": {
         "bias": "中性偏强",
-        "score": 1.91,
+        "score": 2.05,
         "confidence": "中等",
         "confidence_value": 62.0,
-        "news_score": 0.03,
+        "news_score": 0.26,
         "why": [
           "5日涨幅 +3.26%",
           "约1个月涨幅 +3.19%",
@@ -22595,10 +22595,10 @@ window.MARKET_SNAPSHOT = {
       },
       "^IXIC": {
         "bias": "中性偏强",
-        "score": 1.91,
+        "score": 2.05,
         "confidence": "中等",
         "confidence_value": 62.0,
-        "news_score": 0.03,
+        "news_score": 0.26,
         "why": [
           "5日涨幅 +3.14%",
           "约1个月涨幅 +6.12%",
@@ -22612,11 +22612,11 @@ window.MARKET_SNAPSHOT = {
         "action_note": "美股判断重点看盈利预期、利率和VIX；指数偏强时也要防止高估值板块回撤。"
       },
       "^DJI": {
-        "bias": "震荡/中性",
-        "score": 0.92,
+        "bias": "中性偏强",
+        "score": 1.05,
         "confidence": "中等",
         "confidence_value": 62.0,
-        "news_score": 0.03,
+        "news_score": 0.26,
         "why": [
           "5日涨幅 +3.20%",
           "价格在20日均线之上",
@@ -22631,10 +22631,10 @@ window.MARKET_SNAPSHOT = {
       },
       "^VIX": {
         "bias": "短线偏弱",
-        "score": -3.28,
+        "score": -3.22,
         "confidence": "中等",
         "confidence_value": 53.0,
-        "news_score": -0.3,
+        "news_score": -0.2,
         "why": [
           "5日跌幅 -27.28%",
           "约1个月跌幅 -47.61%",
@@ -22649,10 +22649,10 @@ window.MARKET_SNAPSHOT = {
       },
       "000001.SS": {
         "bias": "震荡/中性",
-        "score": -0.0,
+        "score": 0.06,
         "confidence": "中等",
-        "confidence_value": 62.0,
-        "news_score": 0.5,
+        "confidence_value": 67.0,
+        "news_score": 0.6,
         "why": [
           "约1个月涨幅 +3.09%",
           "价格在20日均线之下",
@@ -22667,10 +22667,10 @@ window.MARKET_SNAPSHOT = {
       },
       "399001.SZ": {
         "bias": "震荡/中性",
-        "score": -0.8,
+        "score": -0.74,
         "confidence": "中等",
-        "confidence_value": 62.0,
-        "news_score": 0.5,
+        "confidence_value": 67.0,
+        "news_score": 0.6,
         "why": [
           "5日跌幅 -3.10%",
           "约1个月涨幅 +3.88%",
@@ -22685,10 +22685,10 @@ window.MARKET_SNAPSHOT = {
       },
       "399006.SZ": {
         "bias": "震荡/中性",
-        "score": 0.3,
+        "score": 0.36,
         "confidence": "中等",
-        "confidence_value": 55.0,
-        "news_score": 0.5,
+        "confidence_value": 60.0,
+        "news_score": 0.6,
         "why": [],
         "watch": [
           "60日支撑附近 2,189.33",
@@ -22698,10 +22698,10 @@ window.MARKET_SNAPSHOT = {
       },
       "000300.SS": {
         "bias": "震荡/中性",
-        "score": 0.3,
+        "score": 0.36,
         "confidence": "中等",
-        "confidence_value": 55.0,
-        "news_score": 0.5,
+        "confidence_value": 60.0,
+        "news_score": 0.6,
         "why": [],
         "watch": [
           "60日支撑附近 3,902.84",
@@ -22711,10 +22711,10 @@ window.MARKET_SNAPSHOT = {
       },
       "^HSI": {
         "bias": "中性偏强",
-        "score": 2.2,
+        "score": 2.26,
         "confidence": "中等",
-        "confidence_value": 62.0,
-        "news_score": 0.5,
+        "confidence_value": 67.0,
+        "news_score": 0.6,
         "why": [
           "5日涨幅 +3.77%",
           "约1个月涨幅 +3.33%",
@@ -22729,64 +22729,64 @@ window.MARKET_SNAPSHOT = {
       },
       "BTC-USD": {
         "bias": "中性偏强",
-        "score": 1.86,
+        "score": 1.88,
         "confidence": "中等",
         "confidence_value": 53.0,
-        "news_score": -0.06,
+        "news_score": -0.04,
         "why": [
-          "5日涨幅 +6.31%",
-          "约1个月涨幅 +8.77%",
+          "5日涨幅 +7.38%",
+          "约1个月涨幅 +9.86%",
           "价格在20日均线之上"
         ],
         "watch": [
           "60日支撑附近 43,018.34",
           "60日压力附近 81,267.59",
-          "20日均线 46,843.10"
+          "20日均线 46,867.97"
         ],
         "action_note": "虚拟货币波动大，适合把仓位上限、止损和持有周期先定清楚；不宜用短线新闻追涨。"
       },
       "ETH-USD": {
         "bias": "中性偏强",
-        "score": 1.86,
+        "score": 1.88,
         "confidence": "中等",
         "confidence_value": 53.0,
-        "news_score": -0.06,
+        "news_score": -0.04,
         "why": [
-          "5日涨幅 +1.84%",
-          "约1个月涨幅 +11.05%",
+          "5日涨幅 +3.14%",
+          "约1个月涨幅 +12.47%",
           "价格在20日均线之上"
         ],
         "watch": [
           "60日支撑附近 1,327.89",
           "60日压力附近 2,422.31",
-          "20日均线 1,474.72"
+          "20日均线 1,475.72"
         ],
         "action_note": "虚拟货币波动大，适合把仓位上限、止损和持有周期先定清楚；不宜用短线新闻追涨。"
       },
       "SOL-USD": {
         "bias": "中性偏强",
-        "score": 1.86,
+        "score": 1.88,
         "confidence": "中等",
         "confidence_value": 53.0,
-        "news_score": -0.06,
+        "news_score": -0.04,
         "why": [
-          "5日涨幅 +2.30%",
-          "约1个月涨幅 +5.60%",
+          "5日涨幅 +3.16%",
+          "约1个月涨幅 +6.49%",
           "价格在20日均线之上"
         ],
         "watch": [
           "60日支撑附近 54.15",
           "60日压力附近 102.31",
-          "20日均线 58.50"
+          "20日均线 58.53"
         ],
         "action_note": "虚拟货币波动大，适合把仓位上限、止损和持有周期先定清楚；不宜用短线新闻追涨。"
       },
       "GC=F": {
         "bias": "中性偏弱",
-        "score": -2.5,
+        "score": -2.4,
         "confidence": "中等",
-        "confidence_value": 67.0,
-        "news_score": -0.68,
+        "confidence_value": 62.0,
+        "news_score": -0.5,
         "why": [
           "5日跌幅 -2.35%",
           "价格在20日均线之下",
@@ -22801,10 +22801,10 @@ window.MARKET_SNAPSHOT = {
       },
       "GLD": {
         "bias": "中性偏弱",
-        "score": -2.5,
+        "score": -2.4,
         "confidence": "中等",
-        "confidence_value": 67.0,
-        "news_score": -0.68,
+        "confidence_value": 62.0,
+        "news_score": -0.5,
         "why": [
           "5日跌幅 -1.99%",
           "价格在20日均线之下",
@@ -22819,10 +22819,10 @@ window.MARKET_SNAPSHOT = {
       },
       "SI=F": {
         "bias": "中性偏弱",
-        "score": -1.51,
+        "score": -1.4,
         "confidence": "中等",
-        "confidence_value": 67.0,
-        "news_score": -0.68,
+        "confidence_value": 62.0,
+        "news_score": -0.5,
         "why": [
           "5日跌幅 -2.07%",
           "约1个月涨幅 +4.08%",
@@ -22837,10 +22837,10 @@ window.MARKET_SNAPSHOT = {
       },
       "CL=F": {
         "bias": "中性偏弱",
-        "score": -1.39,
+        "score": -1.47,
         "confidence": "中等",
         "confidence_value": 62.0,
-        "news_score": -0.15,
+        "news_score": -0.27,
         "why": [
           "价格在20日均线之下",
           "20日均线低于50日均线"
@@ -22854,10 +22854,10 @@ window.MARKET_SNAPSHOT = {
       },
       "DX-Y.NYB": {
         "bias": "中性偏强",
-        "score": 1.12,
+        "score": 1.18,
         "confidence": "中等",
         "confidence_value": 62.0,
-        "news_score": -0.3,
+        "news_score": -0.2,
         "why": [
           "价格在20日均线之上",
           "20日均线高于50日均线"
@@ -22871,10 +22871,10 @@ window.MARKET_SNAPSHOT = {
       },
       "^TNX": {
         "bias": "震荡/中性",
-        "score": 0.72,
+        "score": 0.78,
         "confidence": "中等",
         "confidence_value": 62.0,
-        "news_score": -0.3,
+        "news_score": -0.2,
         "why": [
           "5日涨幅 +1.15%",
           "价格在20日均线之上",
@@ -22889,10 +22889,10 @@ window.MARKET_SNAPSHOT = {
       },
       "CNY=X": {
         "bias": "震荡/中性",
-        "score": -0.28,
+        "score": -0.22,
         "confidence": "中等",
         "confidence_value": 62.0,
-        "news_score": -0.3,
+        "news_score": -0.2,
         "why": [
           "价格在20日均线之下",
           "20日均线高于50日均线"
@@ -22900,7 +22900,7 @@ window.MARKET_SNAPSHOT = {
         "watch": [
           "60日支撑附近 6.6480",
           "60日压力附近 6.7110",
-          "20日均线 6.6819"
+          "20日均线 6.6820"
         ],
         "action_note": "美元/人民币是解释其他资产的重要变量，重点看方向变化，不直接等同于买卖信号。"
       }
@@ -22910,7 +22910,7 @@ window.MARKET_SNAPSHOT = {
     {
       "category": "美股",
       "bias": "中性偏强",
-      "average_score": 1.58,
+      "average_score": 1.72,
       "leaders": [
         "标普500",
         "道琼斯工业指数"
@@ -22924,7 +22924,7 @@ window.MARKET_SNAPSHOT = {
     {
       "category": "风险指标",
       "bias": "短线偏弱",
-      "average_score": -3.28,
+      "average_score": -3.22,
       "leaders": [
         "VIX波动率指数"
       ],
@@ -22936,7 +22936,7 @@ window.MARKET_SNAPSHOT = {
     {
       "category": "A股/港股",
       "bias": "震荡/中性",
-      "average_score": 0.4,
+      "average_score": 0.46,
       "leaders": [
         "恒生指数",
         "上证指数"
@@ -22950,7 +22950,7 @@ window.MARKET_SNAPSHOT = {
     {
       "category": "虚拟货币",
       "bias": "中性偏强",
-      "average_score": 1.86,
+      "average_score": 1.88,
       "leaders": [
         "比特币",
         "Solana"
@@ -22964,7 +22964,7 @@ window.MARKET_SNAPSHOT = {
     {
       "category": "黄金/贵金属",
       "bias": "中性偏弱",
-      "average_score": -2.17,
+      "average_score": -2.07,
       "leaders": [
         "SPDR黄金ETF",
         "白银期货"
@@ -22978,7 +22978,7 @@ window.MARKET_SNAPSHOT = {
     {
       "category": "商品",
       "bias": "中性偏弱",
-      "average_score": -1.39,
+      "average_score": -1.47,
       "leaders": [
         "WTI原油期货"
       ],
@@ -22990,7 +22990,7 @@ window.MARKET_SNAPSHOT = {
     {
       "category": "宏观变量",
       "bias": "震荡/中性",
-      "average_score": 0.52,
+      "average_score": 0.58,
       "leaders": [
         "美国10年期收益率",
         "美元指数"

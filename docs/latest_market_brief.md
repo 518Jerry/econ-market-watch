@@ -1,6 +1,6 @@
 # 实时经济走势系统简报
 
-- 更新时间：2026-12-25 17:40:24 UTC
+- 更新时间：2026-12-25 22:46:50 UTC
 - 风险状态：风险偏好较强
 - 风险提示：本系统只做信息整理、情景推演和风险提示，不构成个性化投资建议。实际交易前应结合你的资金期限、风险承受能力、仓位、税费和本地监管要求。
 
@@ -8,7 +8,7 @@
 - 美元指数5日 +0.01%
 - 美国10年期收益率 5.03%，5日变化 +0.06 个百分点
 - VIX 14.82
-- 美元/人民币5日 -0.52%
+- 美元/人民币5日 -0.51%
 
 ## 跨资产概览
 | 类别 | 推演 | 强势观察 | 弱势观察 | 核心提示 |
@@ -26,23 +26,23 @@
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | 美股 | 标普500 | 7,430.93 | +0.71% | +3.26% | +3.19% | +21.08% | 中性偏强 | 中等 |
 | 美股 | 纳斯达克综合指数 | 25,187.15 | +0.63% | +3.14% | +6.12% | +26.85% | 中性偏强 | 中等 |
-| 美股 | 道琼斯工业指数 | 50,539.15 | +0.86% | +3.20% | +1.04% | +18.12% | 震荡/中性 | 中等 |
+| 美股 | 道琼斯工业指数 | 50,539.15 | +0.86% | +3.20% | +1.04% | +18.12% | 中性偏强 | 中等 |
 | 风险指标 | VIX波动率指数 | 14.82 | -5.48% | -27.28% | -47.61% | +168.06% | 短线偏弱 | 中等 |
 | A股/港股 | 上证指数 | 3,583.72 | +0.14% | -0.89% | +3.09% | +17.09% | 震荡/中性 | 中等 |
 | A股/港股 | 深证成指 | 10,478.06 | +0.39% | -3.10% | +3.88% | +34.32% | 震荡/中性 | 中等 |
 | A股/港股 | 创业板指 | 2,189.33 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 沪深300 | 3,902.84 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 恒生指数 | 22,697.41 | +0.46% | +3.77% | +3.33% | +14.19% | 中性偏强 | 中等 |
-| 虚拟货币 | 比特币 | 49,334.92 | +0.30% | +6.31% | +8.77% | +60.34% | 中性偏强 | 中等 |
-| 虚拟货币 | 以太坊 | 1,568.45 | +0.54% | +1.84% | +11.05% | +56.80% | 中性偏强 | 中等 |
-| 虚拟货币 | Solana | 60.81 | -0.73% | +2.30% | +5.60% | +57.35% | 中性偏强 | 中等 |
+| 虚拟货币 | 比特币 | 49,832.25 | +1.31% | +7.38% | +9.86% | +60.35% | 中性偏强 | 中等 |
+| 虚拟货币 | 以太坊 | 1,588.48 | +1.83% | +3.14% | +12.47% | +56.87% | 中性偏强 | 中等 |
+| 虚拟货币 | Solana | 61.32 | +0.10% | +3.16% | +6.49% | +57.21% | 中性偏强 | 中等 |
 | 黄金/贵金属 | 黄金期货 | 3,646.70 | +0.78% | -2.35% | +2.38% | +23.89% | 中性偏弱 | 中等 |
 | 黄金/贵金属 | SPDR黄金ETF | 332.44 | +0.34% | -1.99% | +2.15% | +25.03% | 中性偏弱 | 中等 |
 | 黄金/贵金属 | 白银期货 | 42.42 | +2.32% | -2.07% | +4.08% | +48.82% | 中性偏弱 | 中等 |
 | 商品 | WTI原油期货 | 80.93 | -0.44% | -0.71% | -1.37% | +40.73% | 中性偏弱 | 中等 |
 | 宏观变量 | 美元指数 | 106.06 | -0.29% | +0.01% | +2.17% | +5.88% | 中性偏强 | 中等 |
 | 宏观变量 | 美国10年期收益率 | 5.0280% | 0.00% | +1.15% | +2.53% | +15.70% | 震荡/中性 | 中等 |
-| 宏观变量 | 美元/人民币 | 6.6702 | -0.52% | -0.52% | +0.09% | +2.48% | 震荡/中性 | 中等 |
+| 宏观变量 | 美元/人民币 | 6.6713 | -0.51% | -0.51% | +0.11% | +2.43% | 震荡/中性 | 中等 |
 
 ## 黄金观察结论
 - 当前判断：黄金期货 为 **中性偏弱**，置信度 中等。
@@ -57,12 +57,12 @@
 ## 新闻线索
 | 主题 | 情绪均值 | 代表标题 | 来源 |
 | --- | ---: | --- | --- |
-| 全球宏观 | -0.30 | Sticky US inflation keeps Fed on track for 2027 rate hikes - Reuters | Reuters |
-| 美股 | 0.20 | Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end - CNBC | CNBC |
-| A股/中国 | 0.70 | China’s Two-Speed Economy Spurs Yawning Gap Between Stocks, Yuan - Bloomberg.com | Bloomberg.com |
+| 全球宏观 | -0.20 | Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters | Reuters |
+| 美股 | 0.50 | Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end - CNBC | CNBC |
+| A股/中国 | 0.80 | China’s Two-Speed Economy Spurs Yawning Gap Between Stocks, Yuan - Bloomberg.com | Bloomberg.com |
 | 虚拟货币 | 0.00 | Bitcoin surge toward $80K points to liquidity-driven momentum shift as ETF flows rebound: Bernstein - The Block | The Block |
-| 黄金/贵金属 | -0.80 | Gold Outlook 2027: Navigating the bends - World Gold Council | World Gold Council |
-| 商品 | -0.10 | Crude Calculations: Why the Iran War Hasn’t Yet Caused an Oil Shock - Council on Foreign Relations | Council on Foreign Relations |
+| 黄金/贵金属 | -0.60 | Gold Holds Gain as Inflation Data Offers Clues to Fed Rate Path - Bloomberg.com | Bloomberg.com |
+| 商品 | -0.30 | Oil prices: WTI vs. Brent, drivers and stock impact - Opening Bell Daily | Opening Bell Daily |
 
 ## 下一步看什么
 - 黄金：美元指数、美债收益率、地缘风险和央行购金新闻是否同向支持。
