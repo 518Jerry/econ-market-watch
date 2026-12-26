@@ -1,6 +1,6 @@
 # 实时经济走势系统简报
 
-- 更新时间：2026-12-26 02:55:41 UTC
+- 更新时间：2026-12-26 09:46:28 UTC
 - 风险状态：风险偏好较强
 - 风险提示：本系统只做信息整理、情景推演和风险提示，不构成个性化投资建议。实际交易前应结合你的资金期限、风险承受能力、仓位、税费和本地监管要求。
 
@@ -8,7 +8,7 @@
 - 美元指数5日 +0.01%
 - 美国10年期收益率 5.03%，5日变化 +0.06 个百分点
 - VIX 14.82
-- 美元/人民币5日 -0.51%
+- 美元/人民币5日 -0.37%
 
 ## 跨资产概览
 | 类别 | 推演 | 强势观察 | 弱势观察 | 核心提示 |
@@ -33,16 +33,16 @@
 | A股/港股 | 创业板指 | 2,189.33 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 沪深300 | 3,902.84 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 恒生指数 | 22,697.41 | +0.46% | +3.77% | +3.33% | +14.19% | 中性偏强 | 中等 |
-| 虚拟货币 | 比特币 | 49,558.03 | +0.75% | +6.79% | +9.26% | +60.32% | 中性偏强 | 中等 |
-| 虚拟货币 | 以太坊 | 1,572.00 | +0.77% | +2.07% | +11.30% | +56.78% | 中性偏强 | 中等 |
-| 虚拟货币 | Solana | 60.66 | -0.98% | +2.05% | +5.34% | +57.43% | 中性偏强 | 中等 |
+| 虚拟货币 | 比特币 | 48,955.87 | -1.81% | +8.83% | +13.80% | +54.84% | 中性偏强 | 中等 |
+| 虚拟货币 | 以太坊 | 1,564.05 | -1.50% | +5.28% | +17.78% | +51.36% | 中性偏强 | 中等 |
+| 虚拟货币 | Solana | 59.90 | -2.38% | +3.26% | +5.94% | +49.86% | 中性偏强 | 中等 |
 | 黄金/贵金属 | 黄金期货 | 3,646.70 | +0.78% | -2.35% | +2.38% | +23.89% | 中性偏弱 | 中等 |
 | 黄金/贵金属 | SPDR黄金ETF | 332.44 | +0.34% | -1.99% | +2.15% | +25.03% | 中性偏弱 | 中等 |
 | 黄金/贵金属 | 白银期货 | 42.42 | +2.32% | -2.07% | +4.08% | +48.82% | 中性偏弱 | 中等 |
 | 商品 | WTI原油期货 | 80.93 | -0.44% | -0.71% | -1.37% | +40.73% | 中性偏弱 | 中等 |
 | 宏观变量 | 美元指数 | 106.06 | -0.29% | +0.01% | +2.17% | +5.88% | 中性偏强 | 中等 |
 | 宏观变量 | 美国10年期收益率 | 5.0280% | 0.00% | +1.15% | +2.53% | +15.70% | 震荡/中性 | 中等 |
-| 宏观变量 | 美元/人民币 | 6.6713 | -0.51% | -0.51% | +0.11% | +2.43% | 震荡/中性 | 中等 |
+| 宏观变量 | 美元/人民币 | 6.6803 | -0.37% | -0.37% | +0.24% | +2.08% | 震荡/中性 | 中等 |
 
 ## 黄金观察结论
 - 当前判断：黄金期货 为 **中性偏弱**，置信度 中等。
@@ -57,11 +57,11 @@
 ## 新闻线索
 | 主题 | 情绪均值 | 代表标题 | 来源 |
 | --- | ---: | --- | --- |
-| 全球宏观 | -0.20 | Dollar heads for best year since 2022 on Fed rate outlook, yuan gains - Reuters | Reuters |
-| 美股 | 0.20 | Stocks close higher in shortened session, fueling hopes for Santa Claus rally into year-end - CNBC | CNBC |
+| 全球宏观 | -0.30 | Gold hits more than three-week low as energy-driven inflation fears lift yields - Reuters | Reuters |
+| 美股 | 0.30 | Wall St Week Ahead Investors eye Fed minutes to close out volatile US stocks year - Reuters | Reuters |
 | A股/中国 | 0.80 | China’s Two-Speed Economy Spurs Yawning Gap Between Stocks, Yuan - Bloomberg.com | Bloomberg.com |
 | 虚拟货币 | 0.00 | Bitcoin surge toward $80K points to liquidity-driven momentum shift as ETF flows rebound: Bernstein - The Block | The Block |
-| 黄金/贵金属 | -0.30 | Gold near one-month low as US rate-hike bets persist despite soft inflation data - Reuters | Reuters |
+| 黄金/贵金属 | -0.80 | Gold Outlook 2027: Navigating the bends - World Gold Council | World Gold Council |
 | 商品 | -0.10 | Crude Calculations: Why the Iran War Hasn’t Yet Caused an Oil Shock - Council on Foreign Relations | Council on Foreign Relations |
 
 ## 下一步看什么
