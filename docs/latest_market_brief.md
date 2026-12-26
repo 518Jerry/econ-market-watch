@@ -1,6 +1,6 @@
 # 实时经济走势系统简报
 
-- 更新时间：2026-12-26 16:17:03 UTC
+- 更新时间：2026-12-26 20:48:44 UTC
 - 风险状态：风险偏好较强
 - 风险提示：本系统只做信息整理、情景推演和风险提示，不构成个性化投资建议。实际交易前应结合你的资金期限、风险承受能力、仓位、税费和本地监管要求。
 
@@ -26,16 +26,16 @@
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- | --- |
 | 美股 | 标普500 | 7,430.93 | +0.71% | +3.26% | +3.19% | +21.08% | 中性偏强 | 中等 |
 | 美股 | 纳斯达克综合指数 | 25,187.15 | +0.63% | +3.14% | +6.12% | +26.85% | 中性偏强 | 中等 |
-| 美股 | 道琼斯工业指数 | 50,539.15 | +0.86% | +3.20% | +1.04% | +18.12% | 震荡/中性 | 中等 |
+| 美股 | 道琼斯工业指数 | 50,539.15 | +0.86% | +3.20% | +1.04% | +18.12% | 中性偏强 | 中等 |
 | 风险指标 | VIX波动率指数 | 14.82 | -5.48% | -27.28% | -47.61% | +168.06% | 短线偏弱 | 中等 |
 | A股/港股 | 上证指数 | 3,557.74 | -0.73% | -1.71% | +2.33% | +10.95% | 中性偏弱 | 中等 |
 | A股/港股 | 深证成指 | 10,310.05 | -1.60% | -3.85% | +2.24% | +22.70% | 中性偏弱 | 中等 |
 | A股/港股 | 创业板指 | 2,189.33 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 沪深300 | 3,902.84 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 恒生指数 | 22,697.41 | +0.46% | +3.77% | +3.33% | +14.19% | 中性偏强 | 中等 |
-| 虚拟货币 | 比特币 | 49,271.94 | -1.17% | +9.53% | +14.54% | +54.56% | 中性偏强 | 中等 |
-| 虚拟货币 | 以太坊 | 1,572.56 | -0.96% | +5.85% | +18.43% | +51.12% | 中性偏强 | 中等 |
-| 虚拟货币 | Solana | 59.90 | -2.38% | +3.26% | +5.94% | +49.86% | 中性偏强 | 中等 |
+| 虚拟货币 | 比特币 | 49,394.94 | -0.93% | +9.80% | +14.82% | +54.47% | 中性偏强 | 中等 |
+| 虚拟货币 | 以太坊 | 1,578.97 | -0.56% | +6.28% | +18.91% | +50.99% | 中性偏强 | 中等 |
+| 虚拟货币 | Solana | 60.24 | -1.83% | +3.85% | +6.54% | +49.56% | 中性偏强 | 中等 |
 | 黄金/贵金属 | 黄金期货 | 3,646.70 | +0.78% | -2.35% | +2.38% | +23.89% | 中性偏弱 | 中等 |
 | 黄金/贵金属 | SPDR黄金ETF | 332.44 | +0.34% | -1.99% | +2.15% | +25.03% | 中性偏弱 | 中等 |
 | 黄金/贵金属 | 白银期货 | 42.42 | +2.32% | -2.07% | +4.08% | +48.82% | 中性偏弱 | 中等 |
@@ -57,12 +57,12 @@
 ## 新闻线索
 | 主题 | 情绪均值 | 代表标题 | 来源 |
 | --- | ---: | --- | --- |
-| 全球宏观 | - | HTTPError: HTTP Error 503: Service Unavailable | Google News RSS |
-| 美股 | - | HTTPError: HTTP Error 503: Service Unavailable | Google News RSS |
-| A股/中国 | - | HTTPError: HTTP Error 503: Service Unavailable | Google News RSS |
-| 虚拟货币 | - | HTTPError: HTTP Error 503: Service Unavailable | Google News RSS |
-| 黄金/贵金属 | - | HTTPError: HTTP Error 503: Service Unavailable | Google News RSS |
-| 商品 | - | HTTPError: HTTP Error 503: Service Unavailable | Google News RSS |
+| 全球宏观 | -0.30 | Gold hits more than three-week low as energy-driven inflation fears lift yields - Reuters | Reuters |
+| 美股 | 0.60 | The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy - Yahoo Finance | Yahoo Finance |
+| A股/中国 | 0.80 | China’s Two-Speed Economy Spurs Yawning Gap Between Stocks, Yuan - Bloomberg.com | Bloomberg.com |
+| 虚拟货币 | 0.00 | Bitcoin surge toward $80K points to liquidity-driven momentum shift as ETF flows rebound: Bernstein - The Block | The Block |
+| 黄金/贵金属 | -0.80 | Gold Outlook 2027: Navigating the bends - World Gold Council | World Gold Council |
+| 商品 | -0.10 | Crude Calculations: Why the Iran War Hasn’t Yet Caused an Oil Shock - Council on Foreign Relations | Council on Foreign Relations |
 
 ## 下一步看什么
 - 黄金：美元指数、美债收益率、地缘风险和央行购金新闻是否同向支持。
