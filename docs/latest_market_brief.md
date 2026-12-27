@@ -1,6 +1,6 @@
 # 实时经济走势系统简报
 
-- 更新时间：2026-12-27 14:30:13 UTC
+- 更新时间：2026-12-27 19:40:21 UTC
 - 风险状态：风险偏好较强
 - 风险提示：本系统只做信息整理、情景推演和风险提示，不构成个性化投资建议。实际交易前应结合你的资金期限、风险承受能力、仓位、税费和本地监管要求。
 
@@ -8,7 +8,7 @@
 - 美元指数5日 +0.01%
 - 美国10年期收益率 5.03%，5日变化 +0.06 个百分点
 - VIX 14.82
-- 美元/人民币5日 -0.36%
+- 美元/人民币5日 -0.37%
 
 ## 跨资产概览
 | 类别 | 推演 | 强势观察 | 弱势观察 | 核心提示 |
@@ -33,16 +33,16 @@
 | A股/港股 | 创业板指 | 2,189.33 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 沪深300 | 3,902.84 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 恒生指数 | 22,697.41 | +0.46% | +3.77% | +3.33% | +14.19% | 中性偏强 | 中等 |
-| 虚拟货币 | 比特币 | 49,743.42 | +0.90% | +3.67% | +7.18% | +54.18% | 中性偏强 | 中等 |
-| 虚拟货币 | 以太坊 | 1,594.55 | +1.04% | +3.21% | +11.41% | +51.03% | 中性偏强 | 中等 |
-| 虚拟货币 | Solana | 60.42 | +0.82% | +0.02% | -1.35% | +48.44% | 震荡/中性 | 中等 |
+| 虚拟货币 | 比特币 | 50,140.98 | +1.71% | +4.50% | +8.04% | +54.37% | 中性偏强 | 中等 |
+| 虚拟货币 | 以太坊 | 1,607.10 | +1.84% | +4.02% | +12.28% | +51.21% | 中性偏强 | 中等 |
+| 虚拟货币 | Solana | 61.10 | +1.95% | +1.15% | -0.24% | +48.82% | 震荡/中性 | 中等 |
 | 黄金/贵金属 | 黄金期货 | 3,651.50 | +0.91% | -2.23% | +2.52% | +23.94% | 中性偏弱 | 中等 |
 | 黄金/贵金属 | SPDR黄金ETF | 332.44 | +0.34% | -1.99% | +2.15% | +25.03% | 中性偏弱 | 中等 |
 | 黄金/贵金属 | 白银期货 | 42.81 | +3.25% | -1.18% | +5.03% | +49.43% | 中性偏弱 | 中等 |
 | 商品 | WTI原油期货 | 80.63 | -0.81% | -1.08% | -1.73% | +40.79% | 中性偏弱 | 中等 |
 | 宏观变量 | 美元指数 | 106.06 | -0.29% | +0.01% | +2.17% | +5.88% | 中性偏强 | 中等 |
 | 宏观变量 | 美国10年期收益率 | 5.0280% | 0.00% | +1.15% | +2.53% | +15.70% | 震荡/中性 | 中等 |
-| 宏观变量 | 美元/人民币 | 6.6808 | -0.36% | -0.36% | +0.25% | +2.06% | 震荡/中性 | 中等 |
+| 宏观变量 | 美元/人民币 | 6.6803 | -0.37% | -0.37% | +0.24% | +2.08% | 震荡/中性 | 中等 |
 
 ## 黄金观察结论
 - 当前判断：黄金期货 为 **中性偏弱**，置信度 中等。
@@ -58,11 +58,11 @@
 | 主题 | 情绪均值 | 代表标题 | 来源 |
 | --- | ---: | --- | --- |
 | 全球宏观 | -0.30 | Gold hits more than three-week low as energy-driven inflation fears lift yields - Reuters | Reuters |
-| 美股 | -0.10 | Investors feel holiday cheer, lifting stocks. But how long will the good times last? - CBS News | CBS News |
+| 美股 | -0.20 | Fed Minutes, Housing Data, and More to Watch This Week - Barron's | Barron's |
 | A股/中国 | 0.80 | China’s Two-Speed Economy Spurs Yawning Gap Between Stocks, Yuan - Bloomberg.com | Bloomberg.com |
-| 虚拟货币 | - | HTTPError: HTTP Error 429: Too Many Requests | Google News RSS |
+| 虚拟货币 | 0.00 | Bitcoin surge toward $80K points to liquidity-driven momentum shift as ETF flows rebound: Bernstein - The Block | The Block |
 | 黄金/贵金属 | -0.80 | Gold Outlook 2027: Navigating the bends - World Gold Council | World Gold Council |
-| 商品 | -0.20 | What Determines Gas Prices? - Investopedia | Investopedia |
+| 商品 | -0.20 | Crude Calculations: Why the Iran War Hasn’t Yet Caused an Oil Shock - Council on Foreign Relations | Council on Foreign Relations |
 
 ## 下一步看什么
 - 黄金：美元指数、美债收益率、地缘风险和央行购金新闻是否同向支持。
