@@ -1,6 +1,6 @@
 # 实时经济走势系统简报
 
-- 更新时间：2026-12-26 20:48:44 UTC
+- 更新时间：2026-12-27 00:38:10 UTC
 - 风险状态：风险偏好较强
 - 风险提示：本系统只做信息整理、情景推演和风险提示，不构成个性化投资建议。实际交易前应结合你的资金期限、风险承受能力、仓位、税费和本地监管要求。
 
@@ -33,9 +33,9 @@
 | A股/港股 | 创业板指 | 2,189.33 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 沪深300 | 3,902.84 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 恒生指数 | 22,697.41 | +0.46% | +3.77% | +3.33% | +14.19% | 中性偏强 | 中等 |
-| 虚拟货币 | 比特币 | 49,394.94 | -0.93% | +9.80% | +14.82% | +54.47% | 中性偏强 | 中等 |
-| 虚拟货币 | 以太坊 | 1,578.97 | -0.56% | +6.28% | +18.91% | +50.99% | 中性偏强 | 中等 |
-| 虚拟货币 | Solana | 60.24 | -1.83% | +3.85% | +6.54% | +49.56% | 中性偏强 | 中等 |
+| 虚拟货币 | 比特币 | 49,338.25 | -1.04% | +9.68% | +14.69% | +54.51% | 中性偏强 | 中等 |
+| 虚拟货币 | 以太坊 | 1,579.42 | -0.53% | +6.31% | +18.94% | +50.98% | 中性偏强 | 中等 |
+| 虚拟货币 | Solana | 59.95 | -2.30% | +3.35% | +6.02% | +49.81% | 中性偏强 | 中等 |
 | 黄金/贵金属 | 黄金期货 | 3,646.70 | +0.78% | -2.35% | +2.38% | +23.89% | 中性偏弱 | 中等 |
 | 黄金/贵金属 | SPDR黄金ETF | 332.44 | +0.34% | -1.99% | +2.15% | +25.03% | 中性偏弱 | 中等 |
 | 黄金/贵金属 | 白银期货 | 42.42 | +2.32% | -2.07% | +4.08% | +48.82% | 中性偏弱 | 中等 |
@@ -58,8 +58,8 @@
 | 主题 | 情绪均值 | 代表标题 | 来源 |
 | --- | ---: | --- | --- |
 | 全球宏观 | -0.30 | Gold hits more than three-week low as energy-driven inflation fears lift yields - Reuters | Reuters |
-| 美股 | 0.60 | The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy - Yahoo Finance | Yahoo Finance |
-| A股/中国 | 0.80 | China’s Two-Speed Economy Spurs Yawning Gap Between Stocks, Yuan - Bloomberg.com | Bloomberg.com |
+| 美股 | 0.50 | The Stock Market Sounds an Alarm as Investors Get Bad News About President Trump’s Economy - Yahoo Finance | Yahoo Finance |
+| A股/中国 | 0.80 | China’s Two-Speed Economy Spurs Yawning Gap Between Stocks, Yuan - Bloomberg | Bloomberg |
 | 虚拟货币 | 0.00 | Bitcoin surge toward $80K points to liquidity-driven momentum shift as ETF flows rebound: Bernstein - The Block | The Block |
 | 黄金/贵金属 | -0.80 | Gold Outlook 2027: Navigating the bends - World Gold Council | World Gold Council |
 | 商品 | -0.10 | Crude Calculations: Why the Iran War Hasn’t Yet Caused an Oil Shock - Council on Foreign Relations | Council on Foreign Relations |
