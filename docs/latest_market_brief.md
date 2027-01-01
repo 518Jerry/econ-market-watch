@@ -1,6 +1,6 @@
 # 实时经济走势系统简报
 
-- 更新时间：2027-01-01 08:08:06 UTC
+- 更新时间：2027-01-01 17:17:44 UTC
 - 风险状态：中性
 - 风险提示：本系统只做信息整理、情景推演和风险提示，不构成个性化投资建议。实际交易前应结合你的资金期限、风险承受能力、仓位、税费和本地监管要求。
 
@@ -8,7 +8,7 @@
 - 美元指数5日 +1.01%
 - 美国10年期收益率 5.20%，5日变化 +0.17 个百分点
 - VIX 17.69
-- 美元/人民币5日 -0.60%
+- 美元/人民币5日 -0.76%
 
 ## 跨资产概览
 | 类别 | 推演 | 强势观察 | 弱势观察 | 核心提示 |
@@ -19,7 +19,7 @@
 | 虚拟货币 | 震荡/中性 | 以太坊、Solana | Solana、比特币 | 加密资产受流动性和监管新闻影响大，趋势信号要配合严格仓位控制。 |
 | 黄金/贵金属 | 短线偏弱 | 白银期货、黄金期货 | 黄金期货、SPDR黄金ETF | 黄金最需要同时看美元、美债收益率和避险新闻；趋势强但利率上行时容易震荡。 |
 | 商品 | 震荡/中性 | WTI原油期货 | WTI原油期货 | 保持跨资产对照，避免只看单一产品价格。 |
-| 宏观变量 | 中性偏强 | 美国10年期收益率、美元指数 | 美元指数、美元/人民币 | 宏观变量本身是解释器，方向变化比单点数值更重要。 |
+| 宏观变量 | 震荡/中性 | 美国10年期收益率、美元指数 | 美元指数、美元/人民币 | 宏观变量本身是解释器，方向变化比单点数值更重要。 |
 
 ## 重点产品走势
 | 类别 | 产品 | 最新 | 1日 | 5日 | 1月 | 波动率 | 推演 | 置信度 |
@@ -33,16 +33,16 @@
 | A股/港股 | 创业板指 | 2,227.20 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 沪深300 | 3,985.80 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 恒生指数 | 22,773.48 | +0.22% | +0.80% | -0.12% | +13.04% | 震荡/中性 | 中等 |
-| 虚拟货币 | 比特币 | 49,320.12 | -0.01% | +0.17% | +5.09% | +44.22% | 震荡/中性 | 中等 |
-| 虚拟货币 | 以太坊 | 1,598.95 | +0.08% | +1.36% | +10.38% | +46.98% | 中性偏强 | 中等 |
-| 虚拟货币 | Solana | 60.12 | +0.60% | +0.62% | +4.97% | +37.62% | 震荡/中性 | 中等 |
+| 虚拟货币 | 比特币 | 49,257.25 | -0.13% | +0.04% | +4.96% | +44.23% | 震荡/中性 | 中等 |
+| 虚拟货币 | 以太坊 | 1,622.74 | +1.57% | +2.86% | +12.02% | +47.10% | 震荡/中性 | 中等 |
+| 虚拟货币 | Solana | 61.06 | +2.17% | +2.20% | +6.61% | +38.21% | 震荡/中性 | 中等 |
 | 黄金/贵金属 | 黄金期货 | 3,596.70 | +1.79% | -0.61% | -0.85% | +22.33% | 短线偏弱 | 中等 |
 | 黄金/贵金属 | SPDR黄金ETF | 326.88 | +1.44% | -1.34% | -1.13% | +24.56% | 短线偏弱 | 中等 |
 | 黄金/贵金属 | 白银期货 | 42.44 | +5.38% | +2.37% | -0.83% | +44.26% | 中性偏弱 | 中等 |
 | 商品 | WTI原油期货 | 80.87 | +5.91% | -0.52% | -6.41% | +44.09% | 震荡/中性 | 中等 |
 | 宏观变量 | 美元指数 | 107.44 | +0.41% | +1.01% | +2.60% | +5.94% | 中性偏强 | 中等 |
 | 宏观变量 | 美国10年期收益率 | 5.2000% | +2.85% | +3.42% | +2.89% | +14.93% | 中性偏强 | 中等 |
-| 宏观变量 | 美元/人民币 | 6.6650 | -0.60% | -0.60% | +0.03% | +2.70% | 震荡/中性 | 中等 |
+| 宏观变量 | 美元/人民币 | 6.6543 | -0.76% | -0.76% | -0.14% | +3.19% | 震荡/中性 | 中等 |
 
 ## 黄金观察结论
 - 当前判断：黄金期货 为 **短线偏弱**，置信度 中等。
@@ -58,12 +58,12 @@
 ## 新闻线索
 | 主题 | 情绪均值 | 代表标题 | 来源 |
 | --- | ---: | --- | --- |
-| 全球宏观 | -0.10 | The US Benchmark Yield Is Set to End the Year at 25-Year Peak - Bloomberg.com | Bloomberg.com |
-| 美股 | -0.10 | Stock market today: Dow, S&P 500, Nasdaq notch single-digit gains in 2026 despite late-year slump - Yahoo Finance | Yahoo Finance |
+| 全球宏观 | -0.50 | The US Benchmark Yield Is Set to End the Year at 25-Year Peak - Bloomberg.com | Bloomberg.com |
+| 美股 | 0.10 | The Stock Market Is Flashing a Rare Warning Heading Into 2027. Here's What History Says Could Happen Next. - Yahoo Finance | Yahoo Finance |
 | A股/中国 | 0.80 | China’s Two-Speed Economy Spurs Yawning Gap Between Stocks, Yuan - Bloomberg | Bloomberg |
-| 虚拟货币 | 0.20 | Bitcoin surge toward $80K points to liquidity-driven momentum shift as ETF flows rebound: Bernstein - The Block | The Block |
-| 黄金/贵金属 | -0.20 | World Gold Council Expects Gold Prices to Hold Steady in 2027. Here's How Investors Can Own Gold in an IRA - Fortune | Fortune |
-| 商品 | 0.10 | Oil top gainer among commodities in 2026, precious metals take a beating - Reuters | Reuters |
+| 虚拟货币 | 0.00 | Bitcoin surge toward $80K points to liquidity-driven momentum shift as ETF flows rebound: Bernstein - The Block | The Block |
+| 黄金/贵金属 | 0.00 | Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg.com | Bloomberg.com |
+| 商品 | 0.20 | Oil prices seen easing in 2027 as supply set to grow - Reuters | Reuters |
 
 ## 下一步看什么
 - 黄金：美元指数、美债收益率、地缘风险和央行购金新闻是否同向支持。
