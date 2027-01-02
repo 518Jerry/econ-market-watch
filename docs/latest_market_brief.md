@@ -1,6 +1,6 @@
 # 实时经济走势系统简报
 
-- 更新时间：2027-01-01 23:30:11 UTC
+- 更新时间：2027-01-02 05:56:35 UTC
 - 风险状态：中性
 - 风险提示：本系统只做信息整理、情景推演和风险提示，不构成个性化投资建议。实际交易前应结合你的资金期限、风险承受能力、仓位、税费和本地监管要求。
 
@@ -8,7 +8,7 @@
 - 美元指数5日 +1.01%
 - 美国10年期收益率 5.20%，5日变化 +0.17 个百分点
 - VIX 17.69
-- 美元/人民币5日 -0.76%
+- 美元/人民币5日 -0.60%
 
 ## 跨资产概览
 | 类别 | 推演 | 强势观察 | 弱势观察 | 核心提示 |
@@ -33,16 +33,16 @@
 | A股/港股 | 创业板指 | 2,227.20 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 沪深300 | 3,985.80 | - | - | - | - | 震荡/中性 | 中等 |
 | A股/港股 | 恒生指数 | 22,773.48 | +0.22% | +0.80% | -0.12% | +13.04% | 震荡/中性 | 中等 |
-| 虚拟货币 | 比特币 | 47,031.55 | -4.65% | -4.48% | +0.22% | +47.47% | 短线偏弱 | 中等 |
-| 虚拟货币 | 以太坊 | 1,542.22 | -3.47% | -2.24% | +6.46% | +49.05% | 震荡/中性 | 中等 |
-| 虚拟货币 | Solana | 58.30 | -2.45% | -2.42% | +1.79% | +38.82% | 短线偏弱 | 中等 |
+| 虚拟货币 | 比特币 | 46,859.50 | -4.99% | -4.83% | -0.15% | +47.94% | 短线偏弱 | 中等 |
+| 虚拟货币 | 以太坊 | 1,524.81 | -4.56% | -3.34% | +5.26% | +50.30% | 震荡/中性 | 中等 |
+| 虚拟货币 | Solana | 57.39 | -3.97% | -3.94% | +0.20% | +40.50% | 短线偏弱 | 中等 |
 | 黄金/贵金属 | 黄金期货 | 3,596.70 | +1.79% | -0.61% | -0.85% | +22.33% | 短线偏弱 | 中等 |
 | 黄金/贵金属 | SPDR黄金ETF | 326.88 | +1.44% | -1.34% | -1.13% | +24.56% | 短线偏弱 | 中等 |
 | 黄金/贵金属 | 白银期货 | 42.44 | +5.38% | +2.37% | -0.83% | +44.26% | 中性偏弱 | 中等 |
 | 商品 | WTI原油期货 | 80.87 | +5.91% | -0.52% | -6.41% | +44.09% | 中性偏弱 | 中等 |
 | 宏观变量 | 美元指数 | 107.44 | +0.41% | +1.01% | +2.60% | +5.94% | 中性偏强 | 中等 |
 | 宏观变量 | 美国10年期收益率 | 5.2000% | +2.85% | +3.42% | +2.89% | +14.93% | 中性偏强 | 中等 |
-| 宏观变量 | 美元/人民币 | 6.6543 | -0.76% | -0.76% | -0.14% | +3.19% | 震荡/中性 | 中等 |
+| 宏观变量 | 美元/人民币 | 6.6650 | -0.60% | -0.60% | +0.03% | +2.70% | 震荡/中性 | 中等 |
 
 ## 黄金观察结论
 - 当前判断：黄金期货 为 **短线偏弱**，置信度 中等。
@@ -58,12 +58,12 @@
 ## 新闻线索
 | 主题 | 情绪均值 | 代表标题 | 来源 |
 | --- | ---: | --- | --- |
-| 全球宏观 | -0.60 | The US Benchmark Yield Is Set to End the Year at 25-Year Peak - Bloomberg | Bloomberg |
-| 美股 | 0.10 | Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6% - CNBC | CNBC |
-| A股/中国 | 0.80 | China’s Two-Speed Economy Spurs Yawning Gap Between Stocks, Yuan - Bloomberg | Bloomberg |
+| 全球宏观 | -0.60 | The US Benchmark Yield Is Set to End the Year at 25-Year Peak - Bloomberg.com | Bloomberg.com |
+| 美股 | 0.30 | Stocks end 2026 on 4-day losing streak, cutting S&P 500's gain for the year to 6% - CNBC | CNBC |
+| A股/中国 | 0.80 | China’s Two-Speed Economy Spurs Yawning Gap Between Stocks, Yuan - Bloomberg.com | Bloomberg.com |
 | 虚拟货币 | 0.10 | Bitcoin surge toward $80K points to liquidity-driven momentum shift as ETF flows rebound: Bernstein - The Block | The Block |
-| 黄金/贵金属 | -0.10 | Gold Holds Decline as Treasury Yields Climb on Inflation Risk - Bloomberg.com | Bloomberg.com |
-| 商品 | -0.30 | Outlook 2027: Crude Oil Price Collapse (Commodity:CL1:COM) - Seeking Alpha | Seeking Alpha |
+| 黄金/贵金属 | -0.50 | Gold Outlook 2027: Navigating the bends - World Gold Council | World Gold Council |
+| 商品 | -0.20 | Outlook 2027: Crude Oil Price Collapse (Commodity:CL1:COM) - Seeking Alpha | Seeking Alpha |
 
 ## 下一步看什么
 - 黄金：美元指数、美债收益率、地缘风险和央行购金新闻是否同向支持。
